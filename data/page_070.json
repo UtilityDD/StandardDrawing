@@ -1,0 +1,108 @@
+{
+  "page": 70,
+  "index_sl": "67 (Sh 4/8)",
+  "drg_no": "RE/SC/21 (SH 4/8)",
+  "title": "B. M.S. ANGLE SECTIONS WITH P.V.C./STEEL CONDUITS (REF. DRG. NO. RE/SC/21 SH 2 OF 8) (SHEET 4 OF 8)",
+  "index_title": "Details of Cables, G.I. Wire, Service Support (Sheet 4 of 8 - Tables IV-VI)",
+  "scale": "-",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "2.7.90",
+  "reproduced_from": "THIS DRG. IS REPRODUCED FROM DRG. NO. RE/SC/21 (4/8) DT. 11.8.76 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._063.jpg",
+  "svg_file": "SVG/070_RE-SC-21_Sh4of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "TABLE IV: M.S. ANGLE SUPPORTS",
+      "headers": [
+        "DESIGNATION",
+        "SIZE (mm)",
+        "THICKNESS (mm)",
+        "WEIGHT (kg/m)",
+        "TYPE OF SERVICE",
+        "MAX. PERMISSIBLE SPAN (m)",
+        "TABLE I LOAD SL NOS."
+      ],
+      "rows": [
+        [
+          "ISA 5050",
+          "50 x 50",
+          "6.0",
+          "4.5",
+          "SINGLE PH (ALL CABLE SIZES)",
+          "22.5",
+          "1, 2 & 4 only"
+        ],
+        [
+          "ISA 6565",
+          "65 x 65",
+          "6.0",
+          "5.8",
+          "THREE PH (-DO-)",
+          "18",
+          "3, 5, 6, 7, 8, 9, 10 & 11 only (as read)"
+        ]
+      ]
+    },
+    {
+      "title": "TABLE V: P.V.C. CONDUITS",
+      "headers": [
+        "TYPE OF SERVICE",
+        "CONDUIT SIZE (mm)",
+        "OUTER DIA MAX (mm)",
+        "OUTER DIA MIN (mm)"
+      ],
+      "rows": [
+        [
+          "SINGLE PH",
+          "25",
+          "25.40",
+          "25.11"
+        ],
+        [
+          "THREE PH",
+          "38",
+          "38.10",
+          "37.80"
+        ]
+      ]
+    },
+    {
+      "title": "TABLE VI: STEEL CONDUITS",
+      "headers": [
+        "TYPE OF SERVICE",
+        "CONDUIT SIZE (mm)",
+        "OUTER DIA MAX (mm)",
+        "OUTER DIA MIN (mm)"
+      ],
+      "rows": [
+        [
+          "SINGLE PH",
+          "25.4 (as read)",
+          "25.425",
+          "25.113"
+        ],
+        [
+          "THREE PH",
+          "38",
+          "38.125",
+          "37.795"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "1. M.S. ANGLE SECTIONS USED AS SERVICE SUPPORTS SHALL CONFORM TO IS 808-1976.",
+    "2. P.V.C. PIPES SHALL CONFORM TO IS 2509-1973.",
+    "3. STEEL CONDUITS MAY BE USED AS AN ALTERNATIVE TO P.V.C. PIPES AND SHALL CONFORM TO IS 1653-1972.",
+    "4. AERIAL SPAN LENGTHS INDICATED ARE BOTH FOR RURAL AND URBAN AREAS.",
+    "A. SINGLE PHASE SERVICE:",
+    "1. FOR SUPPORTS OF STEEL TUBES (40 MM BORE), STEEL CONDUITS AS PER TABLE VI SHALL BE USED THROUGH REDUCERS AND BENDS.",
+    "2. FOR SUPPORTS OF M.S. ANGLE SECTIONS WITH P.V.C./STEEL CONDUITS, THE SAME CONDUIT SHALL BE EXTENDED THROUGH BENDS AND COUPLERS FOR USE INTERNALLY, THE BORE SIZES REMAINING THE SAME.",
+    "B. THREE PHASE SERVICE:",
+    "1. FOR SUPPORTS OF STEEL TUBES (40/50 MM BORE) THE SAME TUBE SHALL BE EXTENDED THROUGH BENDS FOR USE INTERNALLY, THE BORE SIZES REMAINING THE SAME.",
+    "2. FOR SUPPORTS OF M.S. ANGLE SECTIONS WITH P.V.C./STEEL CONDUITS, THE SAME CONDUIT SHALL BE EXTENDED THROUGH BENDS AND COUPLERS FOR USE INTERNALLY, THE BORE SIZES REMAINING THE SAME."
+  ]
+}

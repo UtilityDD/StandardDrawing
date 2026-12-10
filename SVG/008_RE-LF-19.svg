@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 1600" width="1131" height="1600">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1131" height="1600" fill="#ffffff"/>
+  <text x="1103" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 8</text>
+  <rect x="28" y="28" width="1075" height="1544" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1059" height="1528" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="565.5" y1="28" x2="565.5" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="565.5" y1="1564" x2="565.5" y2="1572" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="800.0" x2="36" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1095" y1="800.0" x2="1103" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <rect x="193" y="126" width="52" height="8" class="outline" fill="#cbd5e1"/>
+  <rect x="885" y="126" width="52" height="8" class="outline" fill="#cbd5e1"/>
+  <rect x="245" y="121" width="316" height="18" class="outline" fill="#f8fafc" rx="3"/>
+  <polyline points="248,130 256.61,136.5 265.22,130 273.83,123.5 282.44,130 291.06,136.5 299.67,130 308.28,123.5 316.89,130 325.5,136.5 334.11,130 342.72,123.5 351.33,130 359.94,136.5 368.56,130 377.17,123.5 385.78,130 394.39,136.5 403,130 411.61,123.5 420.22,130 428.83,136.5 437.44,130 446.06,123.5 454.67,130 463.28,136.5 471.89,130 480.5,123.5 489.11,130 497.72,136.5 506.33,130 514.94,123.5 523.56,130 532.17,136.5 540.78,130 549.39,123.5 558,130" class="outline" fill="none"/>
+  <rect x="569" y="121" width="316" height="18" class="outline" fill="#f8fafc" rx="3"/>
+  <polyline points="572,130 580.61,136.5 589.22,130 597.83,123.5 606.44,130 615.06,136.5 623.67,130 632.28,123.5 640.89,130 649.5,136.5 658.11,130 666.72,123.5 675.33,130 683.94,136.5 692.56,130 701.17,123.5 709.78,130 718.39,136.5 727,130 735.61,123.5 744.22,130 752.83,136.5 761.44,130 770.06,123.5 778.67,130 787.28,136.5 795.89,130 804.5,123.5 813.11,130 821.72,136.5 830.33,130 838.94,123.5 847.56,130 856.17,136.5 864.78,130 873.39,123.5 882,130" class="outline" fill="none"/>
+  <line x1="245" y1="82" x2="245" y2="166" class="thin"/>
+  <line x1="350.6" y1="82" x2="350.6" y2="166" class="thin"/>
+  <text x="297.8" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#b45309">1/3 HALF-LEN.*</text>
+  <text x="297.8" y="109" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a">1 TWIST</text>
+  <text x="297.8" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">3RD.</text>
+  <line x1="247" y1="101" x2="348.6" y2="101" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <line x1="350.6" y1="82" x2="350.6" y2="166" class="thin"/>
+  <line x1="456.2" y1="82" x2="456.2" y2="166" class="thin"/>
+  <text x="403.4" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#b45309">1/3 HALF-LEN.*</text>
+  <text x="403.4" y="109" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a">1 1/2 TWISTS</text>
+  <text x="403.4" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">2ND.</text>
+  <line x1="352.6" y1="101" x2="454.2" y2="101" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <line x1="456.2" y1="82" x2="456.2" y2="166" class="thin"/>
+  <line x1="561" y1="82" x2="561" y2="166" class="thin"/>
+  <text x="508.6" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#b45309">1/3 HALF-LEN.*</text>
+  <text x="508.6" y="109" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a">2 TWISTS</text>
+  <text x="508.6" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">1ST.</text>
+  <line x1="458.2" y1="101" x2="559" y2="101" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <line x1="569" y1="82" x2="569" y2="166" class="thin"/>
+  <line x1="673.8" y1="82" x2="673.8" y2="166" class="thin"/>
+  <text x="621.4" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#b45309">1/3 HALF-LEN.*</text>
+  <text x="621.4" y="109" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a">2 TWISTS</text>
+  <text x="621.4" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">4TH.</text>
+  <line x1="571" y1="101" x2="671.8" y2="101" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <line x1="673.8" y1="82" x2="673.8" y2="166" class="thin"/>
+  <line x1="779.4" y1="82" x2="779.4" y2="166" class="thin"/>
+  <text x="726.6" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#b45309">1/3 HALF-LEN.*</text>
+  <text x="726.6" y="109" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a">1 1/2 TWISTS</text>
+  <text x="726.6" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">5TH.</text>
+  <line x1="675.8" y1="101" x2="777.4" y2="101" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <line x1="779.4" y1="82" x2="779.4" y2="166" class="thin"/>
+  <line x1="885" y1="82" x2="885" y2="166" class="thin"/>
+  <text x="832.2" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#b45309">1/3 HALF-LEN.*</text>
+  <text x="832.2" y="109" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a">1 TWIST</text>
+  <text x="832.2" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">6TH.</text>
+  <line x1="781.4" y1="101" x2="883" y2="101" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="70" y="198" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-decoration="underline">FIG. 1 :</text>
+  <text x="140" y="198" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">TWISTING JOINT FOR A.C.S.R. OF DIAMETER OF RANGE FROM 0.594 INCH (15.09 MM)</text>
+  <text x="390" y="215" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">TO 0.300 INCH (7.62 MM)</text>
+  <rect x="218" y="271" width="52" height="8" class="outline" fill="#cbd5e1"/>
+  <rect x="860" y="271" width="52" height="8" class="outline" fill="#cbd5e1"/>
+  <rect x="270" y="266" width="291" height="18" class="outline" fill="#f8fafc" rx="3"/>
+  <polyline points="273,275 281.91,281.5 290.81,275 299.72,268.5 308.62,275 317.53,281.5 326.44,275 335.34,268.5 344.25,275 353.16,281.5 362.06,275 370.97,268.5 379.88,275 388.78,281.5 397.69,275 406.59,268.5 415.5,275 424.41,281.5 433.31,275 442.22,268.5 451.12,275 460.03,281.5 468.94,275 477.84,268.5 486.75,275 495.66,281.5 504.56,275 513.47,268.5 522.38,275 531.28,281.5 540.19,275 549.09,268.5 558,275" class="outline" fill="none"/>
+  <rect x="569" y="266" width="291" height="18" class="outline" fill="#f8fafc" rx="3"/>
+  <polyline points="572,275 580.91,281.5 589.81,275 598.72,268.5 607.62,275 616.53,281.5 625.44,275 634.34,268.5 643.25,275 652.16,281.5 661.06,275 669.97,268.5 678.88,275 687.78,281.5 696.69,275 705.59,268.5 714.5,275 723.41,281.5 732.31,275 741.22,268.5 750.12,275 759.03,281.5 767.94,275 776.84,268.5 785.75,275 794.66,281.5 803.56,275 812.47,268.5 821.38,275 830.28,281.5 839.19,275 848.09,268.5 857,275" class="outline" fill="none"/>
+  <line x1="270" y1="289" x2="270" y2="311" class="thin"/>
+  <line x1="561" y1="289" x2="561" y2="311" class="thin"/>
+  <line x1="272" y1="301" x2="559" y2="301" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="415.5" y="297" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a" class="dim-text">4 TWISTS</text>
+  <line x1="569" y1="289" x2="569" y2="311" class="thin"/>
+  <line x1="860" y1="289" x2="860" y2="311" class="thin"/>
+  <line x1="571" y1="301" x2="858" y2="301" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="714.5" y="297" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a" class="dim-text">4 TWISTS</text>
+  <line x1="270" y1="271" x2="270" y2="245" class="ext-line"/>
+  <line x1="292" y1="271" x2="292" y2="245" class="ext-line"/>
+  <line x1="270" y1="251" x2="292" y2="251" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="281" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">1/4" (6.35 MM)</text>
+  <text x="70" y="338" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-decoration="underline">FIG. 2 :</text>
+  <text x="140" y="338" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">TWISTING JOINT FOR A.C.S.R. OF DIAMETER OF 0.299 INCH (7.60 MM) OR SMALLER AND</text>
+  <text x="140" y="355" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">ALUMINIUM STRANDED CONDUCTOR (i.e. ALL ALUMINIUM)</text>
+  <text x="70" y="388" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTE:</text>
+  <text x="70" y="404" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">(i) THE MAIN FACTOR INFLUENCING EFFICIENCY OF THE JOINT IS THE CLEANLINESS OF THE INSIDE OF THE TUBE AND THE ENDS OF THE CONDUCTOR TO BE INSERTED IN THE TUBE. THESE SHOULD BE CLEANED</text>
+  <text x="70" y="417.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">PRIOR TO APPLICATION. THE ELECTRICAL EFFICIENCY OF TWISTING JOINTS MAY HOWEVER BE IMPROVED WITHOUT IMPAIRING THE MECHANICAL EFFICIENCY BY INCORPORATING AN APPROVED METALLIC ABRASIVE</text>
+  <text x="70" y="431.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">COMPOUND IN THE JOINT.</text>
+  <text x="70" y="447.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">(ii) AT THE ENDS OF THE JOINT THE TWISTING WRENCH SHOULD NOT BE CLOSER THAN 1/4" (6.35 MM) TO THE END OF THE TUBE.</text>
+  <rect x="60" y="520" width="1010" height="50.5" class="outline" fill="#f1f5f9"/>
+  <text x="97" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">TYPE OF</text>
+  <text x="97" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">CONDUCTOR</text>
+  <line x1="134" y1="520" x2="134" y2="570.5" class="thin"/>
+  <text x="180" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">CODE</text>
+  <text x="180" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">WORD</text>
+  <line x1="226" y1="520" x2="226" y2="570.5" class="thin"/>
+  <text x="295" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">NO. OF WIRES &amp;</text>
+  <text x="295" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">STRAND DIA. (mm)</text>
+  <line x1="364" y1="520" x2="364" y2="570.5" class="thin"/>
+  <text x="407" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">DIA. OF</text>
+  <text x="407" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">COND. (mm)</text>
+  <line x1="450" y1="520" x2="450" y2="570.5" class="thin"/>
+  <text x="493" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">NOMINAL CU.</text>
+  <text x="493" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">AREA (sq.mm)</text>
+  <line x1="536" y1="520" x2="536" y2="570.5" class="thin"/>
+  <line x1="536" y1="551" x2="688" y2="551" class="thin"/>
+  <text x="612" y="532" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">APPROX. EQUIV. TO</text>
+  <text x="612" y="543.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">NOM. CU. AREA</text>
+  <text x="574" y="563" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">SQ. INCH</text>
+  <line x1="612" y1="551" x2="612" y2="570.5" class="thin"/>
+  <text x="650" y="563" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">S.W.G. NO.</text>
+  <line x1="688" y1="520" x2="688" y2="570.5" class="thin"/>
+  <text x="775" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">SLEEVE SIZE</text>
+  <text x="775" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">AS PER CAT. NO.</text>
+  <line x1="862" y1="520" x2="862" y2="570.5" class="thin"/>
+  <text x="902" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">NO. OF</text>
+  <text x="902" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">SLEEVES</text>
+  <line x1="942" y1="520" x2="942" y2="570.5" class="thin"/>
+  <text x="1006" y="541.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">REFERENCE</text>
+  <text x="1006" y="553.25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a">FIG. NO.</text>
+  <rect x="60" y="570.5" width="1010" height="32.6" class="thin" fill="#ffffff"/>
+  <text x="97" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">A.C.S.R.</text>
+  <line x1="134" y1="570.5" x2="134" y2="603.1" class="thin"/>
+  <text x="180" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">WEASEL</text>
+  <line x1="226" y1="570.5" x2="226" y2="603.1" class="thin"/>
+  <text x="295" y="583" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6 AL + 1 ST.</text>
+  <text x="295" y="595.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2.59</text>
+  <line x1="364" y1="570.5" x2="364" y2="603.1" class="thin"/>
+  <text x="407" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7.77</text>
+  <line x1="450" y1="570.5" x2="450" y2="603.1" class="thin"/>
+  <text x="493" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">20</text>
+  <line x1="536" y1="570.5" x2="536" y2="603.1" class="thin"/>
+  <text x="574" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.03</text>
+  <line x1="612" y1="570.5" x2="612" y2="603.1" class="thin"/>
+  <text x="650" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6</text>
+  <line x1="688" y1="570.5" x2="688" y2="603.1" class="thin"/>
+  <text x="775" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 42</text>
+  <line x1="862" y1="570.5" x2="862" y2="603.1" class="thin"/>
+  <text x="902" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="942" y1="570.5" x2="942" y2="603.1" class="thin"/>
+  <text x="1006" y="589.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">FIG. NO. 1</text>
+  <rect x="60" y="603.1" width="1010" height="32.6" class="thin" fill="#f8fafc"/>
+  <text x="97" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="603.1" x2="134" y2="635.7" class="thin"/>
+  <text x="180" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">RABBIT</text>
+  <line x1="226" y1="603.1" x2="226" y2="635.7" class="thin"/>
+  <text x="295" y="615.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6 AL + 1 ST.</text>
+  <text x="295" y="627.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">3.35</text>
+  <line x1="364" y1="603.1" x2="364" y2="635.7" class="thin"/>
+  <text x="407" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">10.05</text>
+  <line x1="450" y1="603.1" x2="450" y2="635.7" class="thin"/>
+  <text x="493" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">30</text>
+  <line x1="536" y1="603.1" x2="536" y2="635.7" class="thin"/>
+  <text x="574" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.05</text>
+  <line x1="612" y1="603.1" x2="612" y2="635.7" class="thin"/>
+  <text x="650" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">3</text>
+  <line x1="688" y1="603.1" x2="688" y2="635.7" class="thin"/>
+  <text x="775" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 40</text>
+  <line x1="862" y1="603.1" x2="862" y2="635.7" class="thin"/>
+  <text x="902" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="942" y1="603.1" x2="942" y2="635.7" class="thin"/>
+  <text x="1006" y="621.75" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="635.7" width="1010" height="32.6" class="thin" fill="#ffffff"/>
+  <text x="97" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="635.7" x2="134" y2="668.3" class="thin"/>
+  <text x="180" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">RACCOON</text>
+  <line x1="226" y1="635.7" x2="226" y2="668.3" class="thin"/>
+  <text x="295" y="648.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6 AL + 1 ST.</text>
+  <text x="295" y="660.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">4.09</text>
+  <line x1="364" y1="635.7" x2="364" y2="668.3" class="thin"/>
+  <text x="407" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">12.27</text>
+  <line x1="450" y1="635.7" x2="450" y2="668.3" class="thin"/>
+  <text x="493" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">48</text>
+  <line x1="536" y1="635.7" x2="536" y2="668.3" class="thin"/>
+  <text x="574" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.075</text>
+  <line x1="612" y1="635.7" x2="612" y2="668.3" class="thin"/>
+  <text x="650" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">-</text>
+  <line x1="688" y1="635.7" x2="688" y2="668.3" class="thin"/>
+  <text x="775" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 28</text>
+  <line x1="862" y1="635.7" x2="862" y2="668.3" class="thin"/>
+  <text x="902" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="942" y1="635.7" x2="942" y2="668.3" class="thin"/>
+  <text x="1006" y="654.35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="668.3" width="1010" height="32.6" class="thin" fill="#f8fafc"/>
+  <text x="97" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="668.3" x2="134" y2="700.9" class="thin"/>
+  <text x="180" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#b45309">DOG *</text>
+  <line x1="226" y1="668.3" x2="226" y2="700.9" class="thin"/>
+  <text x="295" y="680.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6 AL + 7 ST.</text>
+  <text x="295" y="693.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">4.72 / 1.57</text>
+  <line x1="364" y1="668.3" x2="364" y2="700.9" class="thin"/>
+  <text x="407" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">14.15</text>
+  <line x1="450" y1="668.3" x2="450" y2="700.9" class="thin"/>
+  <text x="493" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">65</text>
+  <line x1="536" y1="668.3" x2="536" y2="700.9" class="thin"/>
+  <text x="574" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.10</text>
+  <line x1="612" y1="668.3" x2="612" y2="700.9" class="thin"/>
+  <text x="650" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">-</text>
+  <line x1="688" y1="668.3" x2="688" y2="700.9" class="thin"/>
+  <text x="775" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 27</text>
+  <line x1="862" y1="668.3" x2="862" y2="700.9" class="thin"/>
+  <text x="902" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="942" y1="668.3" x2="942" y2="700.9" class="thin"/>
+  <text x="1006" y="686.95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="700.9" width="1010" height="32.6" class="thin" fill="#ffffff"/>
+  <text x="97" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="700.9" x2="134" y2="733.5" class="thin"/>
+  <text x="180" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">SQUIRREL</text>
+  <line x1="226" y1="700.9" x2="226" y2="733.5" class="thin"/>
+  <text x="295" y="713.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6 AL + 1 ST.</text>
+  <text x="295" y="725.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2.11</text>
+  <line x1="364" y1="700.9" x2="364" y2="733.5" class="thin"/>
+  <text x="407" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6.33</text>
+  <line x1="450" y1="700.9" x2="450" y2="733.5" class="thin"/>
+  <text x="493" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">13</text>
+  <line x1="536" y1="700.9" x2="536" y2="733.5" class="thin"/>
+  <text x="574" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.02</text>
+  <line x1="612" y1="700.9" x2="612" y2="733.5" class="thin"/>
+  <text x="650" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">8</text>
+  <line x1="688" y1="700.9" x2="688" y2="733.5" class="thin"/>
+  <text x="775" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 44</text>
+  <line x1="862" y1="700.9" x2="862" y2="733.5" class="thin"/>
+  <text x="902" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="942" y1="700.9" x2="942" y2="733.5" class="thin"/>
+  <text x="1006" y="719.55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">FIG. NO. 2</text>
+  <rect x="60" y="733.5" width="1010" height="20.3" class="thin" fill="#f8fafc"/>
+  <text x="97" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">A.A.C.</text>
+  <line x1="134" y1="733.5" x2="134" y2="753.8" class="thin"/>
+  <text x="180" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">-</text>
+  <line x1="226" y1="733.5" x2="226" y2="753.8" class="thin"/>
+  <text x="295" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7 / 1.96</text>
+  <line x1="364" y1="733.5" x2="364" y2="753.8" class="thin"/>
+  <text x="407" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">5.88</text>
+  <line x1="450" y1="733.5" x2="450" y2="753.8" class="thin"/>
+  <text x="493" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">13</text>
+  <line x1="536" y1="733.5" x2="536" y2="753.8" class="thin"/>
+  <text x="574" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.02</text>
+  <line x1="612" y1="733.5" x2="612" y2="753.8" class="thin"/>
+  <text x="650" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">8</text>
+  <line x1="688" y1="733.5" x2="688" y2="753.8" class="thin"/>
+  <text x="775" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 44</text>
+  <line x1="862" y1="733.5" x2="862" y2="753.8" class="thin"/>
+  <text x="902" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">1</text>
+  <line x1="942" y1="733.5" x2="942" y2="753.8" class="thin"/>
+  <text x="1006" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="753.8" width="1010" height="32.6" class="thin" fill="#ffffff"/>
+  <text x="97" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="753.8" x2="134" y2="786.4" class="thin"/>
+  <text x="180" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">-</text>
+  <line x1="226" y1="753.8" x2="226" y2="786.4" class="thin"/>
+  <text x="295" y="766.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7 / 2.21</text>
+  <text x="295" y="778.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#b45309">&amp; 3 / 3.35 *</text>
+  <line x1="364" y1="753.8" x2="364" y2="786.4" class="thin"/>
+  <text x="407" y="766.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6.63</text>
+  <text x="407" y="778.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#b45309">(7.22 *)</text>
+  <line x1="450" y1="753.8" x2="450" y2="786.4" class="thin"/>
+  <text x="493" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">16</text>
+  <line x1="536" y1="753.8" x2="536" y2="786.4" class="thin"/>
+  <text x="574" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.025</text>
+  <line x1="612" y1="753.8" x2="612" y2="786.4" class="thin"/>
+  <text x="650" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7</text>
+  <line x1="688" y1="753.8" x2="688" y2="786.4" class="thin"/>
+  <text x="775" y="766.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E-43 (3 STRAND) &amp;</text>
+  <text x="775" y="778.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E-44 (7 STRAND)</text>
+  <line x1="862" y1="753.8" x2="862" y2="786.4" class="thin"/>
+  <text x="902" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">1</text>
+  <line x1="942" y1="753.8" x2="942" y2="786.4" class="thin"/>
+  <text x="1006" y="772.45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="786.4" width="1010" height="20.3" class="thin" fill="#f8fafc"/>
+  <text x="97" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="786.4" x2="134" y2="806.7" class="thin"/>
+  <text x="180" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#b45309">WEASEL *</text>
+  <line x1="226" y1="786.4" x2="226" y2="806.7" class="thin"/>
+  <text x="295" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7 / 2.44</text>
+  <line x1="364" y1="786.4" x2="364" y2="806.7" class="thin"/>
+  <text x="407" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7.32</text>
+  <line x1="450" y1="786.4" x2="450" y2="806.7" class="thin"/>
+  <text x="493" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">20</text>
+  <line x1="536" y1="786.4" x2="536" y2="806.7" class="thin"/>
+  <text x="574" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.03</text>
+  <line x1="612" y1="786.4" x2="612" y2="806.7" class="thin"/>
+  <text x="650" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">6</text>
+  <line x1="688" y1="786.4" x2="688" y2="806.7" class="thin"/>
+  <text x="775" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 43</text>
+  <line x1="862" y1="786.4" x2="862" y2="806.7" class="thin"/>
+  <text x="902" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">1</text>
+  <line x1="942" y1="786.4" x2="942" y2="806.7" class="thin"/>
+  <text x="1006" y="798.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="806.7" width="1010" height="20.3" class="thin" fill="#ffffff"/>
+  <text x="97" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <line x1="134" y1="806.7" x2="134" y2="827" class="thin"/>
+  <text x="180" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">ANT</text>
+  <line x1="226" y1="806.7" x2="226" y2="827" class="thin"/>
+  <text x="295" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">7 / 3.10</text>
+  <line x1="364" y1="806.7" x2="364" y2="827" class="thin"/>
+  <text x="407" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">9.30</text>
+  <line x1="450" y1="806.7" x2="450" y2="827" class="thin"/>
+  <text x="493" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">30</text>
+  <line x1="536" y1="806.7" x2="536" y2="827" class="thin"/>
+  <text x="574" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">0.05</text>
+  <line x1="612" y1="806.7" x2="612" y2="827" class="thin"/>
+  <text x="650" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">3</text>
+  <line x1="688" y1="806.7" x2="688" y2="827" class="thin"/>
+  <text x="775" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">E - 41</text>
+  <line x1="862" y1="806.7" x2="862" y2="827" class="thin"/>
+  <text x="902" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">1</text>
+  <line x1="942" y1="806.7" x2="942" y2="827" class="thin"/>
+  <text x="1006" y="819.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DO</text>
+  <rect x="60" y="520" width="1010" height="307" class="outline" fill="none"/>
+  <text x="64" y="845" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">* COMPRESSION JOINT PREFERRED (ROW 4: DOG ACSR); * SEE CONSISTENCY AUDIT FLAGS BELOW.</text>
+  <rect x="60" y="857" width="1010" height="154.5" class="dim-flag" fill="#fffbeb" rx="4"/>
+  <rect x="60" y="857" width="1010" height="22" class="dim-flag" fill="#fef3c7" rx="4"/>
+  <text x="68" y="872" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#92400e">CONSISTENCY AUDIT FLAGS (GEOMETRY CORRECTED IN SVG)</text>
+  <text x="68" y="892" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[1] High (Fraction / Label Error): Fig. 1 labels each of the 6 joint zones as '1/3 LENGTH' (6 x 1/3 = 2.0 lengths). Each zone is actually 1/3 of a half-sleeve (1/6 of total joint length). (Printed:</text>
+  <text x="68" y="904.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">1/3 LENGTH (on all 6 zones) -&gt; Corrected: 1/3 HALF-LEN. (1/6 TOTAL))</text>
+  <text x="68" y="919.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[2] Medium (Title vs Table Construction): Title limits scope to '6/1 A.C.S.R AND 7 STRAND A.A.C.', but Row 4 is Dog ACSR (6 Al + 7 St) and Row 7 references 3-strand AAC (E-43 FOR 3 STRAND). Table</text>
+  <text x="68" y="932" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">also lacks units header clarification. (Printed: 6/1 A.C.S.R AND 7 STRAND A.A.C.; Approx. Equiv. IN SQ. mm. -&gt; SQ. INCH | S.W.G. NO. -&gt; Corrected: 6/1 &amp; 6/7 ACSR, 3 &amp; 7-strand AAC; fixed sub-header</text>
+  <text x="68" y="944.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">under 'APPROX. EQUIV. TO NOM. CU. AREA'.)</text>
+  <text x="68" y="959.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[3] High (Overwritten Stranding / Dia Mismatch): Row 7 (AAC) prints overwritten '7/2.21' &amp; '3/3.35' while listing conductor dia 6.63 mm only (exact 3 x 2.21 = 6.63 mm for 7/2.21; 3/3.35 has</text>
+  <text x="68" y="972" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">circumscribed dia 2.155 x 3.35 = 7.22 mm). (Printed: 7/2.21 &amp; 3/3.35 -&gt; Dia = 6.63 mm -&gt; Corrected: 7/2.21 = 6.63 mm (E-44); 3/3.35 = 7.22 mm (E-43))</text>
+  <text x="68" y="987" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[4] Medium (Code Word &amp; Spelling Errors): Row 8 assigns ACSR code word 'WEASEL' to 7/2.44 AAC (7.32 mm). Note (i) prints 'PERIOR' (PRIOR), 'EFFECIENCY' (EFFICIENCY), 'ON APPROVED METALIC' (AN</text>
+  <text x="68" y="999.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">APPROVED METALLIC). (Printed: AAC -&gt; WEASEL; PERIOR; EFFECIENCY; ON APPROVED METALIC -&gt; Corrected: 7/2.44 AAC (Weasel is 6/1/2.59 ACSR); PRIOR; EFFICIENCY; AN APPROVED METALLIC)</text>
+  <text x="1091" y="1381" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-decoration="underline">DIMENSIONS IN MM &amp; INCHES AS SHOWN.</text>
+  <text x="643" y="1552" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: THIS DRG. IS REPRODUCED FROM DRG. NO. RE/LF/19 DT. 4.7.72 WITH REVISIONS.</text>
+  <rect x="655" y="1389" width="440" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="655" y1="1423" x2="1095" y2="1423" class="outline"/>
+  <text x="875" y="1403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="875" y="1416" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="655" y1="1443" x2="1095" y2="1443" class="outline"/>
+  <text x="875" y="1437" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. (H.Q.)</text>
+  <line x1="655" y1="1505" x2="1095" y2="1505" class="outline"/>
+  <text x="875" y="1465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">MID SPAN TWISTING JOINTS FOR 6/1. A.C.S.R AND</text>
+  <text x="875" y="1480" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">7 STRAND A.A.C.</text>
+  <line x1="919" y1="1505" x2="919" y2="1564" class="outline"/>
+  <line x1="655" y1="1519.75" x2="919" y2="1519.75" class="thin"/>
+  <line x1="655" y1="1534.5" x2="919" y2="1534.5" class="thin"/>
+  <line x1="655" y1="1549.25" x2="919" y2="1549.25" class="thin"/>
+  <text x="661" y="1516" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="661" y="1530.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="661" y="1545.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : -</text>
+  <text x="661" y="1560.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : N.T.S.</text>
+  <line x1="919" y1="1543.35" x2="1095" y2="1543.35" class="outline"/>
+  <text x="1007" y="1518" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1007" y="1535" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/LF/19</text>
+  <text x="925" y="1557.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 19.7.90</text>
+</svg>

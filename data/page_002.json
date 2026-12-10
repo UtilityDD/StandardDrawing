@@ -1,0 +1,90 @@
+{
+  "page": 2,
+  "index_sl": "2",
+  "drg_no": "RE/LF/4",
+  "title": "GALVANISED STAY SET (L.T.)",
+  "index_title": "L.T. Stay-Set",
+  "scale": "1:4",
+  "units": "mm",
+  "date": "2.6.90",
+  "reproduced_from": "RE/LF/4 DT. 7-4-72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._004.jpg",
+  "svg_file": "SVG/002_RE-LF-4.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "Stay Rod (Galvanised M.S.)",
+      "specification": "16 mm dia x 1680 mm long, 300 mm top thread, square neck at base",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/4",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Bow / Turnbuckle Loop",
+      "specification": "12 mm dia M.S. rod bent to 400 mm height, 25R top bend, 115 mm c/c base, riveted to 150x10 mm base bar",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/4",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Bow Base Plate & Collar",
+      "specification": "150 mm x 10 mm riveted bottom bar + 20 mm upper collar",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/4",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Ratchet Nut",
+      "specification": "45 mm height with 6 mm flange, suited to 16 mm dia threaded stay rod",
+      "material": "Galvanised Mild Steel / M.I.",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/4",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "Anchor Plate",
+      "specification": "150 x 150 x 6 mm thick M.S. plate with 18 mm square center hole",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/4",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "Stay Wire Thimble",
+      "specification": "16 mm Galvanised M.S. thimble",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/4",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-002-1",
+      "category": "Date / Annotation",
+      "severity": "Low",
+      "summary": "Date field shows overwritten digit ('4' / '2' in 2.6.90); rod length 1680 mm corresponds to 5'-6\" (1676.4 mm).",
+      "printed": "DATE: 2.6.90 (overwritten); 1680 mm rod",
+      "corrected": "Recorded as 2.6.90 (matches RE/LF/3); exact 1680 mm rod length modeled.",
+      "action_in_svg": "Standardized date & preserved 1680 mm metric length."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/LF/4 dt. 7-4-72 with revisions."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "page": 16,
+  "index_sl": "16",
+  "drg_no": "RE/LF/32",
+  "title": "PIN TYPE & DISC TYPE INSULATOR FOR 33 & 11 KV. LINE",
+  "index_title": "Pin & Disc Insulator for 11 Kv & 33 Kv System",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "5.6.90",
+  "reproduced_from": "RE/LF/32 DT. 14.9.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._028.jpg",
+  "svg_file": "SVG/016_RE-LF-32.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "Type-1",
+      "item_name": "33 kV Pin Insulator",
+      "specification": "33/36 kV, 580 mm creepage, 10 kN min failing load, L.S.H. thimble (ref. RE/LF/33 Fig. 2), 180 kV puncture, 75 kV wet, 170 kV impulse withstand",
+      "material": "Glazed Porcelain",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/32",
+      "bom_source": "Derived from Spec Table"
+    },
+    {
+      "mark_no": "Type-2",
+      "item_name": "11 kV Pin Insulator",
+      "specification": "11/12 kV, 230 mm creepage, 5/10 kN min failing load, S.S.H. thimble (ref. RE/LF/33 Fig. 1), 105 kV puncture, 35 kV wet, 75 kV impulse withstand",
+      "material": "Glazed Porcelain",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/32",
+      "bom_source": "Derived from Spec Table"
+    },
+    {
+      "mark_no": "Type-3",
+      "item_name": "11 kV Disc Insulator (Ball & Socket)",
+      "specification": "254 mm dia x 146 mm spacing, 16 mm B&S gauge, 230 mm creepage, 45/70 kN failing load, 35 kV wet, 75 kV impulse withstand; parts 1-6, 8",
+      "material": "Porcelain + M.C.I. Cap + Forged Ball Pin + Security Clip",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/32",
+      "bom_source": "Derived from Spec Table"
+    },
+    {
+      "mark_no": "Type-4",
+      "item_name": "11 kV Disc Insulator (Clevis Tongue)",
+      "specification": "254 mm dia x 146 mm spacing, 230 mm creepage, 45/70 kN failing load; parts 1-5, 7",
+      "material": "Porcelain + M.C.I. Cap + M.C.I. Tongue",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/32",
+      "bom_source": "Derived from Spec Table"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-016-1",
+      "category": "Unit Error (1000x)",
+      "severity": "High",
+      "summary": "Specification table prints '1/50 MS. WAVE' (and '1/30 MS.' in withstand column) for lightning impulse wave — using 'MS.' (milliseconds) instead of 'μs' (microseconds) for standard 1.2/50 μs (historical 1/50 μs) wave.",
+      "printed": "IMPULSE 1/50 MS. WAVE (and 1/30 MS.)",
+      "corrected": "IMPULSE 1/50 μs WAVE (1.2/50 μs per IS:731)",
+      "action_in_svg": "Corrected units to '1/50 μs*' in table headers and flagged."
+    },
+    {
+      "id": "INC-016-2",
+      "category": "Cross-Reference Mismatch (RE/LF/33)",
+      "severity": "High",
+      "summary": "Pin insulator callouts specify 'TO SUIT FIG.-B' (33 kV) and 'TO SUIT FIG.-A' (11 kV) on RE/LF/33, whereas Page 17 (RE/LF/33) labels them 'FIG.-1' (11 kV, Small Steel Head) and 'FIG.-2' (33 kV, Large Steel Head).",
+      "printed": "FIG.-B (33 kV) / FIG.-A (11 kV)",
+      "corrected": "FIG.-2 (33 kV L.S.H.) / FIG.-1 (11 kV S.S.H.) per RE/LF/33",
+      "action_in_svg": "Updated cross-reference callouts to show corrected Fig. 2 / Fig. 1 alongside printed reference."
+    },
+    {
+      "id": "INC-016-3",
+      "category": "Incomplete Table Entries",
+      "severity": "Medium",
+      "summary": "'1 MINUTE DRY (RMS) KV.' column is completely blank across all rows; 'PUNCTURE WITHSTAND' is blank for 11 kV Disc (~105 kV); Manufacturers row 'W.S.' is entirely blank and multiple l, R, Wt, and Clevis-Tongue cells are omitted.",
+      "printed": "Blank dry withstand column; blank puncture for Disc; blank W.S. row",
+      "corrected": "Marked blank cells clearly with '—' and noted typical values per IS:731-1971.",
+      "action_in_svg": "Preserved original omissions cleanly with '—' markers and flagged."
+    },
+    {
+      "id": "INC-016-4",
+      "category": "Note Typo",
+      "severity": "Low",
+      "summary": "Note 1 prints 'PROPERTIESAS' (missing space).",
+      "printed": "ELECTROMECHANICAL PROPERTIESAS INDICATED",
+      "corrected": "ELECTROMECHANICAL PROPERTIES AS INDICATED",
+      "action_in_svg": "Corrected spacing in Note 1."
+    }
+  ],
+  "notes": [
+    "1. Dimensions and electromechanical properties are for general guidance.",
+    "2. Refer manufacturers catalogue and IS 731-1971.",
+    "3. Reproduced from Drg. No. RE/LF/32 dt. 14.9.72 with revisions."
+  ]
+}

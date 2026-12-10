@@ -1,0 +1,138 @@
+{
+  "page": 8,
+  "index_sl": "8",
+  "drg_no": "RE/LF/19",
+  "title": "MID SPAN TWISTING JOINTS FOR 6/1. A.C.S.R AND 7 STRAND A.A.C.",
+  "index_title": "Mid-Span Twisting of ACSR & AAC Conductor",
+  "scale": "N.T.S.",
+  "units": "mm / inch",
+  "date": "19.7.90",
+  "reproduced_from": "RE/LF/19 DT. 4.7.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._007.jpg",
+  "svg_file": "SVG/008_RE-LF-19.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "E-42",
+      "item_name": "Twisting Joint Sleeve (Weasel ACSR)",
+      "specification": "6 Al + 1 St / 2.59 mm (7.77 mm dia), 20 sq.mm Cu eq., Fig. 1",
+      "material": "Aluminium Alloy",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-40",
+      "item_name": "Twisting Joint Sleeve (Rabbit ACSR)",
+      "specification": "6 Al + 1 St / 3.35 mm (10.05 mm dia), 30 sq.mm Cu eq., Fig. 1",
+      "material": "Aluminium Alloy",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-28",
+      "item_name": "Twisting Joint Sleeve (Raccoon ACSR)",
+      "specification": "6 Al + 1 St / 4.09 mm (12.27 mm dia), 48 sq.mm Cu eq., Fig. 1",
+      "material": "Aluminium Alloy",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-27",
+      "item_name": "Twisting Joint Sleeve (Dog ACSR)",
+      "specification": "6 Al / 4.72 + 7 St / 1.57 mm (14.15 mm dia), 65 sq.mm Cu eq., Fig. 1 (Compression joint preferred)",
+      "material": "Aluminium Alloy",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-44 (ACSR)",
+      "item_name": "Twisting Joint Sleeve (Squirrel ACSR)",
+      "specification": "6 Al + 1 St / 2.11 mm (6.33 mm dia), 13 sq.mm Cu eq., Fig. 2",
+      "material": "Aluminium Alloy",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-44 (AAC)",
+      "item_name": "Twisting Joint Sleeve (7/1.96 & 7/2.21 AAC)",
+      "specification": "7/1.96 mm (5.88 mm dia, 13 sq.mm) or 7/2.21 mm (6.63 mm dia, 16 sq.mm), Fig. 2",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-43",
+      "item_name": "Twisting Joint Sleeve (3/3.35 & 7/2.44 AAC)",
+      "specification": "3/3.35 mm (7.22 mm dia, 16 sq.mm) or 7/2.44 mm (7.32 mm dia, 20 sq.mm), Fig. 2",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "E-41",
+      "item_name": "Twisting Joint Sleeve (Ant AAC)",
+      "specification": "7/3.10 mm (9.30 mm dia), 30 sq.mm Cu eq., Fig. 2",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/19",
+      "bom_source": "Spec/Reference Table"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-008-1",
+      "category": "Fraction / Label Error",
+      "severity": "High",
+      "summary": "Fig. 1 labels each of the 6 joint zones as '1/3 LENGTH' (6 x 1/3 = 2.0 lengths). Each zone is actually 1/3 of a half-sleeve (1/6 of total joint length).",
+      "printed": "1/3 LENGTH (on all 6 zones)",
+      "corrected": "1/3 HALF-LEN. (1/6 TOTAL)",
+      "action_in_svg": "Relabeled Fig. 1 zones to '1/3 HALF-LEN.' and flagged."
+    },
+    {
+      "id": "INC-008-2",
+      "category": "Title vs Table Construction",
+      "severity": "Medium",
+      "summary": "Title limits scope to '6/1 A.C.S.R AND 7 STRAND A.A.C.', but Row 4 is Dog ACSR (6 Al + 7 St) and Row 7 references 3-strand AAC (E-43 FOR 3 STRAND). Table also lacks units header clarification.",
+      "printed": "6/1 A.C.S.R AND 7 STRAND A.A.C.; Approx. Equiv. IN SQ. mm. -> SQ. INCH | S.W.G. NO.",
+      "corrected": "6/1 & 6/7 ACSR, 3 & 7-strand AAC; fixed sub-header under 'APPROX. EQUIV. TO NOM. CU. AREA'.",
+      "action_in_svg": "Corrected table super-headers and flagged scope mismatch."
+    },
+    {
+      "id": "INC-008-3",
+      "category": "Overwritten Stranding / Dia Mismatch",
+      "severity": "High",
+      "summary": "Row 7 (AAC) prints overwritten '7/2.21' & '3/3.35' while listing conductor dia 6.63 mm only (exact 3 x 2.21 = 6.63 mm for 7/2.21; 3/3.35 has circumscribed dia 2.155 x 3.35 = 7.22 mm).",
+      "printed": "7/2.21 & 3/3.35 -> Dia = 6.63 mm",
+      "corrected": "7/2.21 = 6.63 mm (E-44); 3/3.35 = 7.22 mm (E-43)",
+      "action_in_svg": "Listed both diameters accurately (6.63 mm / 7.22 mm*) and flagged."
+    },
+    {
+      "id": "INC-008-4",
+      "category": "Code Word & Spelling Errors",
+      "severity": "Medium",
+      "summary": "Row 8 assigns ACSR code word 'WEASEL' to 7/2.44 AAC (7.32 mm). Note (i) prints 'PERIOR' (PRIOR), 'EFFECIENCY' (EFFICIENCY), 'ON APPROVED METALIC' (AN APPROVED METALLIC).",
+      "printed": "AAC -> WEASEL; PERIOR; EFFECIENCY; ON APPROVED METALIC",
+      "corrected": "7/2.44 AAC (Weasel is 6/1/2.59 ACSR); PRIOR; EFFICIENCY; AN APPROVED METALLIC",
+      "action_in_svg": "Corrected spelling in Note (i) and flagged 'WEASEL' on Row 8."
+    }
+  ],
+  "notes": [
+    "Compression joint preferred for Dog ACSR (6/4.72 + 7/1.57).",
+    "Reproduced from Drg. No. RE/LF/19 dt. 4.7.72 with revisions."
+  ]
+}

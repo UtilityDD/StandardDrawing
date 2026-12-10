@@ -1,0 +1,168 @@
+{
+  "page": 32,
+  "index_sl": "32",
+  "drg_no": "RE/HT/44",
+  "title": "GENERAL ARRANGEMENT OF SALWOOD SUPPORT AT TANGENT LOCATIONS FOR 33 KV OVER HEAD LINES",
+  "index_title": "Single Salwood Pole Support for 33 Kv O.H. Line at Tangent Location",
+  "scale": "N.T.S. (Top Adapter 1:10)",
+  "units": "mm",
+  "date": "8.8.90",
+  "reproduced_from": "RE/HT/44 DATED: 10.10.75 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._039.jpg",
+  "svg_file": "SVG/032_RE-HT-44.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "Wooden Cross Arm (Treated)",
+      "specification": "100 x 100 x 1675 mm treated Salwood cross-arm",
+      "material": "Treated Salwood",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Wooden Cross Bracket / Bracing (Treated)",
+      "specification": "50 x 50 mm treated Salwood V-bracing",
+      "material": "Treated Salwood",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Angle Iron Top Adapter",
+      "specification": "75 x 75 x 6 mm M.S. angle with welded 100 x 50 mm channel & 26 mm dia pin hole",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "F.I. / M.S. Straps",
+      "specification": "40 x 6 mm M.S. flat straps (205 mm & 155 mm)",
+      "material": "Mild Steel",
+      "qty": "4 (2x2)",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "Barbed Wire",
+      "specification": "Type-B IS 278/1978 Size 6 (1225 mm coil length @ 75 mm pitch)",
+      "material": "Galvanised Steel",
+      "qty": "As reqd. (qty blank)",
+      "unit": "m",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "Kicking Block (Treated)",
+      "specification": "125 mm dia x 1220 mm long treated wood kicking block (wherever necessary)",
+      "material": "Treated Wood",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "Hexagonal Bolt & Nut with Standard Washers",
+      "specification": "20 mm dia x 250 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "Hexagonal Bolt & Nut with Standard Washers",
+      "specification": "16 mm dia x 200 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "Hexagonal Bolts & Nuts with Standard Washers",
+      "specification": "12 mm dia x 75 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "8",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "Hexagonal Bolts & Nuts with Standard Washers",
+      "specification": "12 mm dia x 150 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "Hexagonal Bolt & Nut with Standard Washers",
+      "specification": "20 mm dia x 380 mm long (kicking block bolt)",
+      "material": "Mild Steel / Galvd",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/44",
+      "bom_source": "Explicit Table D"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-032-1",
+      "category": "Geometry / Detail Mismatch",
+      "severity": "Medium",
+      "summary": "Main elevation & RE/HT/45 place V-brace bottom bolt (Mark 8, 16 dia in 18 phi hole) 460 mm below cross-arm CL (22 phi hole), whereas Top Adopter detail shows 160 mm + 30 mm / 125 mm offset below 22 phi hole.",
+      "printed": "Main elev: 460 mm below cross-arm; Top Adopter detail: 160 mm + 30 mm (125 mm offset)",
+      "corrected": "Modeled Top Adopter lower bolt at 460 mm below cross-arm CL in main assembly and flagged 160 vs 460 mm detail mismatch.",
+      "action_in_svg": "Highlighted conflicting 160 mm dimension on Top Adopter detail."
+    },
+    {
+      "id": "INC-032-2",
+      "category": "Cross-Sheet Geometry",
+      "severity": "Medium",
+      "summary": "Cross-arm brace hole offset (150 mm inward from outer pin = 225 mm from end) conflicts with RE/HT/45 Fig. 2 (150 mm from arm end); kicking block height 500 mm from butt conflicts with 600 mm on RE/HT/45 & RE/HT/46.",
+      "printed": "Brace offset: 75+150=225 mm from end; Kicking block: 500 mm from butt",
+      "corrected": "Retained 225 mm (75+150) & 500 mm per RE/HT/44 and flagged cross-sheet discrepancies vs RE/HT/45-46.",
+      "action_in_svg": "Flagged 500 mm kicking block offset and cross-sheet brace difference."
+    },
+    {
+      "id": "INC-032-3",
+      "category": "Tabular / Units Error",
+      "severity": "High",
+      "summary": "Table A lists Modulus of Elasticity of green Salwood as 125 kg/cm^2 — missing x10^3 multiplier (standard IS:5978 Sal MOE is 125,000 kg/cm^2).",
+      "printed": "125 kg/cm^2",
+      "corrected": "125 x 10^3 kg/cm^2 (125,000 kg/cm^2)",
+      "action_in_svg": "Corrected to 125 x 10^3 in Table A and highlighted cell."
+    },
+    {
+      "id": "INC-032-4",
+      "category": "BOM / Typographical",
+      "severity": "Low",
+      "summary": "Typos 'ADOPTER' (Adapter), 'STANDERD' (Standard), 'PERCEN', 'MODULOUS'; BOM Mark 5 (Barbed Wire) quantity blank; Marks 6, 8, 11 lacked callout circles on main view.",
+      "printed": "ADOPTER, STANDERD, Mark 5 qty blank, Marks 6/8/11 unnumbered on drawing",
+      "corrected": "Standardized labels, added callouts 6, 8, 11 on elevation, noted 'As reqd.' for Mark 5.",
+      "action_in_svg": "Added missing callout circles 6, 8, 11 and standardized table text."
+    }
+  ],
+  "notes": [
+    "1. All dimensions are in mm.",
+    "2. Reproduced from Drg. No. RE/HT/44 dated 10.10.75 with revisions."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "page": 59,
+  "index_sl": "59",
+  "drg_no": "RE/PCC/28",
+  "title": "GENERAL ARRANGEMENT OF 33 KV LINE ON 9.00 M LONG SINGLE SOLID P.C.C. POLE (WORKING LOAD 400 KG) AT TANGENT LOCATION USING 'DOG' CONDUCTOR",
+  "index_title": "G.A. of 33 Kv Line on 9.00 M Long Single Solid P.C.C. Pole",
+  "scale": "STATED ABOVE",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "16.11.88",
+  "reproduced_from": "",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_006.jpg",
+  "svg_file": "SVG/059_RE-PCC-28.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "'V' BRACKET 100 x 50 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "TOP ADOPTER 100 x 50 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "M.S. CLAMP 75 x 8 MM",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "M.S. CLAMP 75 x 8 MM",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "BARBED WIRE TYPE 'B' SIZE DESIGNATION 6",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "IS 278-1978",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "EARTHING SET",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "HEXAGONAL NUTS & BOLTS WITH STD WASHERS, 20 MM DIA, 75 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "6 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [],
+  "inconsistencies": [
+    {
+      "id": "INC-059-1",
+      "category": "BOM Omission",
+      "severity": "Medium",
+      "summary": "Barbed wire (Mark 5, IS 278-1978, size designation 6) has no quantity entered ('-').",
+      "printed": "Mark 5 - quantity '-'",
+      "corrected": "Retained as printed; quantity required."
+    },
+    {
+      "id": "INC-059-2",
+      "category": "Dimension Legibility",
+      "severity": "Low",
+      "summary": "The bracket and clamp dimensions on the sheet (e.g. 'V' bracket 1525 span, 463 depth) are partly illegible at the scan resolution; the values in this record are not independently verified.",
+      "printed": "1525 / 463 (partly legible)",
+      "corrected": "Verify against original."
+    }
+  ],
+  "notes": [
+    "1. SPECIFICATION OF 9 METER LONG SOLID P.C.C. POLE: REF. DRG. NO. RE/PCC/27.",
+    "2. FACTOR OF SAFETY: 2.0.",
+    "3. CONDUCTOR SIZE: 3 DOG (100 SQ.MM A.C.S.R.).",
+    "4. MAX. PERMISSIBLE SPAN: 108 METER.",
+    "5. WIND PRESSURE: 100 KG PER SQ. METER."
+  ]
+}

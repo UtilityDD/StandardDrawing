@@ -1,0 +1,89 @@
+{
+  "page": 20,
+  "index_sl": "20",
+  "drg_no": "RE/LF/38",
+  "title": "DETAILS OF SHACKLE INSULATOR FITTINGS",
+  "index_title": "Details of Shackle Insulator Fittings",
+  "scale": "FULL SIZE",
+  "units": "mm",
+  "date": "2-6-90",
+  "reproduced_from": "RE/LF/38 DATED 28-2-78 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_002.jpg",
+  "svg_file": "SVG/020_RE-LF-38.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "M.S. Shackle Straps (Horizontal)",
+      "specification": "3 x 30 mm M.S. flat, 185 mm overall (20+145+20 mm), 14 mm dia holes, formed for 75 mm insulator & 50-75 mm cross-arm",
+      "material": "Galvanised Mild Steel",
+      "qty": "2",
+      "unit": "Nos./Set",
+      "ref_drg": "RE/LF/38",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "M.S. U-Strap (Vertical Formation)",
+      "specification": "6 x 30 mm M.S. flat U-strap, 125 mm depth (20+105 mm), 75 mm inner gap, three 14 mm dia holes",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/38",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "M12 Hex Bolt & Nut",
+      "specification": "12 mm dia x 115 mm long under head, 65 mm threaded length, with hex nut",
+      "material": "Galvanised Mild Steel",
+      "qty": "2 (Horiz) / 1 (Vert)",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/38",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Spring Washer",
+      "specification": "3 mm thick spring washer suited to 12 mm bolt",
+      "material": "Galvanised Spring Steel",
+      "qty": "2 (Horiz) / 1 (Vert)",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/38",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-020-1",
+      "category": "Units Note Grammar",
+      "severity": "Low",
+      "summary": "Units note prints singular 'ALL DIMENSION ARE IN MILLIMETRES' instead of 'ALL DIMENSIONS ARE IN MILLIMETRES'.",
+      "printed": "ALL DIMENSION ARE IN MILLIMETRES",
+      "corrected": "ALL DIMENSIONS ARE IN MILLIMETRES.",
+      "action_in_svg": "Corrected plural grammar in units note."
+    },
+    {
+      "id": "INC-020-2",
+      "category": "Dimension & Cross-Arm Note Conflict",
+      "severity": "Medium",
+      "summary": "Cross-arm end of horizontal assembly draws a 50 mm strap gap with 65 mm below (50 + 65 = 115 mm bolt), ignoring the 3 mm top strap thickness; meanwhile Note states max cross-arm size is 75 mm (which leaves 3+75+3+3+11 = 95 mm stack on 115 mm bolt). On the 75 mm insulator bolts, 65 mm denotes the threaded length (50 mm unthreaded shank + 65 mm thread = 115 mm).",
+      "printed": "50 mm cross-arm gap + 65 mm = 115 mm; Note: max cross-arm 75 mm; 65 mm overlaps 75 mm at insulator.",
+      "corrected": "Modeled 115 mm M12 bolts with 50 mm unthreaded shank + 65 mm threaded length (sufficient for 75 mm insulator and 50–75 mm cross-arm); clarified 65 mm as thread length.",
+      "action_in_svg": "Drawn with exact 3 mm / 6 mm straps, 50 mm shank + 65 mm thread, and flagged dimension overlap."
+    },
+    {
+      "id": "INC-020-3",
+      "category": "Bolt Diameter / Nut Annotation",
+      "severity": "Low",
+      "summary": "Left bolt shows both a horizontal '12' (M12 bolt diameter) at tip and a vertical '12' across the hex nut/washer stack (standard M12 hex nut ~10 mm + 3 mm spring washer = 13 mm).",
+      "printed": "Vertical '12' at nut + horizontal '12' at shank.",
+      "corrected": "Retained M12 bolt diameter and clarified 12 mm nut/washer height callout.",
+      "action_in_svg": "Preserved clear M12 shank and nut height dimensions."
+    }
+  ],
+  "notes": [
+    "The length of the bolt 115 mm is fixed on the basis that the maximum size of the cross-arm in use does not exceed 75 mm.",
+    "Reproduced from Drg. No. RE/LF/38 dated 28-2-78 with revisions."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "page": 60,
+  "index_sl": "60",
+  "drg_no": "RE/PCC/29",
+  "title": "GENERAL ARRANGEMENT OF DOUBLE POLE STRUCTURE AT ANGULAR LOCATION WITH 9 METER LONG SOLID P.C.C. POLE",
+  "index_title": "G.A. of 33 Kv Line with 9.00 M Long Double P.C.C. Pole",
+  "scale": "STATED ABOVE",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "20.12.88",
+  "reproduced_from": "",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_007.jpg",
+  "svg_file": "SVG/060_RE-PCC-29.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "100 x 50 C, 2850 LG.",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "65 x 65 x 6 L, 2050 LG.",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "65 x 65 x 6 L, 3050 LG.",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "STAY CLAMPS 75 x 8 (M.S.)",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "TIE PIECE 75 x 8 (M.S.)",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "8 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "BACK CLAMPS 65 x 6 (M.S.)",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "BARBED WIRE TYPE 'B', SIZE DESIGNATION 6",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "-",
+      "item_name": "HEXAGONAL NUTS & BOLTS WITH STANDARD WASHERS:",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "20 MM DIA, 65 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "15 NOS (AS READ)",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "16 MM DIA, 50 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "7 NOS (AS READ)",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "16 MM DIA, 50 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO (AS READ)",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "ROOFING BOLTS & NUTS",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "STAY REQUIREMENT",
+      "headers": [
+        "ITEM",
+        "3 x 30 SQ.MM (AS READ)",
+        "3 x 50 SQ.MM (AS READ)"
+      ],
+      "rows": [
+        [
+          "LINE STAY",
+          "2 x 2",
+          "2 x 2"
+        ],
+        [
+          "RESULTANT STAY",
+          "2",
+          "3"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-060-1",
+      "category": "BOM Omission",
+      "severity": "Medium",
+      "summary": "Barbed wire (Mark 7) has no quantity entered, and no reference is given for any BOM item on this sheet.",
+      "printed": "Mark 7 - quantity '-'; references '-'",
+      "corrected": "Retained as printed; quantity and source references required."
+    },
+    {
+      "id": "INC-060-2",
+      "category": "Duplicate Specification",
+      "severity": "Low",
+      "summary": "Marks 9 and 10 are both 16 mm dia x 50 mm long (7 nos and 1 no as read); confirm whether these are separate items.",
+      "printed": "Mark 9 and Mark 10 identical specification",
+      "corrected": "Retained as printed; confirm."
+    },
+    {
+      "id": "INC-060-3",
+      "category": "Legibility - Stay Table",
+      "severity": "Low",
+      "summary": "The stay-requirement numbers and their column headings (3 x 30 / 3 x 50 sq.mm) are partly illegible on the scan; transcribed as read.",
+      "printed": "Partly illegible",
+      "corrected": "Verify against original."
+    }
+  ],
+  "notes": [
+    "1. MAXIMUM PERMISSIBLE SPAN = 108 M.",
+    "2. WIND PRESSURE = 100 KG PER SQ.M.",
+    "3. MAXIMUM PERMISSIBLE LINE DEVIATION = 45 DEG.",
+    "4. MAXIMUM SIZE OF CONDUCTOR PERMISSIBLE = 100 SQ.MM A.C.S.R. (DOG).",
+    "5. STAY DETAILS:",
+    "(i) STAY WIRE SIZE: IS 2141-1979 (AS READ), 7/4 MM DIA GALVANISED STEEL STAY WIRE, GR. 2, 70 KGF/MM^2.",
+    "(ii) STAY SET (DRG. NO. RE/LF/3): MIN. BREAKING LOAD 7900 KG; STAY ROD SIZE 1.83 M LONG, 20 MM DIA; ONE SET PER STAY.",
+    "(iii) MINIMUM PERMISSIBLE STAY ANGLE: 45 DEG.",
+    "(iv) NO. OF STAYS REQUIRED:"
+  ]
+}

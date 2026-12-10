@@ -1,0 +1,91 @@
+{
+  "page": 37,
+  "index_sl": "37",
+  "drg_no": "RE/HT/49",
+  "title": "GENERAL ARRANGEMENT OF EXTENSION OF RAIL POLE UP TO A HEIGHT OF 4.00 M.",
+  "index_title": "Extension of Rail Pole Upto 4.00 M",
+  "scale": "N.T.S.",
+  "units": "m / mm (mixed)",
+  "date": "23.7.90",
+  "reproduced_from": "RE/HT/49 DT. 10.10.75 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._017.jpg",
+  "svg_file": "SVG/037_RE-HT-49.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "M.S. Channel Extension Posts",
+      "specification": "75 x 40 mm ISMC 75 channel, 5.20 m total length (4.00 m extension + 1.20 m splice overlap)",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/49",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Welded M.S. Flat Battens",
+      "specification": "65 x 6 mm M.S. flat (3.1 kg/m), welded at 0.50 m c/c across 4.00 m extension (9 pairs)",
+      "material": "Mild Steel",
+      "qty": "18 (9 pairs)",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/49",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Splice Bolts & Nuts",
+      "specification": "24 mm dia M.S. bolts in 26 mm dia holes, spaced at 0.24 m (240 mm) pitch over 1.20 m overlap",
+      "material": "Mild Steel",
+      "qty": "4",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/49",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Existing Rail Pole",
+      "specification": "90 lb/yd (44.64 kg/m) flat-bottom railway rail",
+      "material": "Rail Steel",
+      "qty": "1 (existing)",
+      "unit": "No.",
+      "ref_drg": "RE/HT/50",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-037-1",
+      "category": "Section Callout Error",
+      "severity": "High",
+      "summary": "Lower plan cross-section labels the extension channels as '75 x 10 CHANNEL', contradicting '75 x 40 M.M. M.S. CHANNEL' in both elevation views (ISMC 75 is 75x40 mm; 75x10 channel does not exist).",
+      "printed": "75 x 10 CHANNEL (Cross-Section)",
+      "corrected": "75 x 40 M.S. CHANNEL (ISMC 75)",
+      "action_in_svg": "Corrected callout to 75x40 M.S. CHANNEL* in cross-section and flagged."
+    },
+    {
+      "id": "INC-037-2",
+      "category": "Geometry / Web Clearance",
+      "severity": "Medium",
+      "summary": "Side elevation dimensions overall width as 40 mm + 40 mm = 80 mm, neglecting the 13.9 mm web thickness of a 90 lb/yd (44.64 kg/m) BS rail; true back-to-back outer flange width is ~94 mm.",
+      "printed": "40 M/M + 40 M/M (= 80 mm total)",
+      "corrected": "Modeled channels straddling 13.9 mm rail web and flagged 80 mm vs ~94 mm actual outer width.",
+      "action_in_svg": "Highlighted 40 mm + 40 mm width dimension in amber."
+    },
+    {
+      "id": "INC-037-3",
+      "category": "Units & Linear Mass",
+      "severity": "Medium",
+      "summary": "Callout '65 x 6 M.M x 3.1 KG. M.S. FLAT. WELDED' omits '/M' (3.06 kg/m unit linear mass, not total weight); drawing mixes metres (4.00 M, 1.2 M, 0.5, 0.24) and mm (40, 75x40, 26, 24) with no units note.",
+      "printed": "3.1 KG (missing /M); mixed m and mm without units note",
+      "corrected": "Annotated '3.1 KG/M*' and standardized dual metric callouts.",
+      "action_in_svg": "Annotated 3.1 KG/M* and flagged mixed units."
+    }
+  ],
+  "notes": [
+    "1. Arrangement shown is tentative only.",
+    "2. Length of extension may be adjusted to suit requirement.",
+    "3. No deviation permissible.",
+    "4. Reproduced from Drg. No. RE/HT/49 dt. 10.10.75 with revisions."
+  ]
+}

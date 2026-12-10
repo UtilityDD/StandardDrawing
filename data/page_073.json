@@ -1,0 +1,62 @@
+{
+  "page": 73,
+  "index_sl": "67 (Sh 7/8)",
+  "drg_no": "RE/SC/21 (SH 7/8)",
+  "title": "DETAILS OF DISTRIBUTION BOARD AT SERVICE TEE-OFF POLE (SHEET 7 OF 8)",
+  "index_title": "Details of Distribution Board at Service Tee-Off Pole (Sheet 7 of 8)",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "10.7.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/SC/21 SHEET NO. 7 OF 8 DATED 11.8.76 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_009.jpg",
+  "svg_file": "SVG/073_RE-SC-21_Sh7of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "DISTRIBUTION BOARD ASSEMBLY (AS CALLED OUT)",
+      "headers": [
+        "VIEW",
+        "COMPONENT",
+        "DIMENSIONS (mm)"
+      ],
+      "rows": [
+        [
+          "1",
+          "Distribution board at service tee-off pole",
+          "Width 225; height 100; depth 25 (board); 150 (side); 20 edges; roofing-bolt hole"
+        ],
+        [
+          "2",
+          "Cut-outs on distribution board",
+          "Width 225; 3 cut-out positions; 100 height; 25 depth"
+        ],
+        [
+          "3",
+          "Hood for distribution board",
+          "Width 225; 75 / 75 offsets; 25 depth; 50 / 75 side; wood-screw hole"
+        ],
+        [
+          "4",
+          "Complete assembly - distribution board, cut-out and hood",
+          "Board 225 x 150; 3 cut-outs; 20 edges; 25 offset"
+        ],
+        [
+          "5a",
+          "Clamping arrangement - to suit wood pole",
+          "Clamp to suit pole size at fixing point; 225 base; 25 / 20 offsets"
+        ],
+        [
+          "5b",
+          "Clamping arrangement - to suit concrete pole",
+          "225 base; 25 / 20 offsets"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "THIS DRG. REPRODUCED FROM DRG. NO. RE/SC/21 SHEET NO. 7 OF 8 DATED 11.8.76 WITH REVISIONS.",
+    "ALL DIMENSIONS ARE IN MM."
+  ]
+}

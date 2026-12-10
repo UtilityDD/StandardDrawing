@@ -1,0 +1,119 @@
+{
+  "page": 12,
+  "index_sl": "12",
+  "drg_no": "RE/LF/23",
+  "title": "ARMOURING OF DOUBLE PIN INSULATORS (AND SINGLE) AS USED IN 33 KV. LINE.",
+  "index_title": "Armouring of Pin Insulators for 33 Kv System",
+  "scale": "N.T.S.",
+  "units": "inch / lb",
+  "date": "2-6-90",
+  "reproduced_from": "RE/LF/23 DATED 9-8-72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._010.jpg",
+  "svg_file": "SVG/012_RE-LF-23.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "Sl.1",
+      "item_name": "Straight Armour Rod Set (Single / Double)",
+      "specification": "Cond. 0.247-0.253\"; Single A115 (8x0.149\"x40\", E=20\", 0.54 lb); Double A-165 (8x0.149\"x52\", E=25\", 0.70 lb); Ferrule/Die K-120 (B); Wrench Die D-203 (C)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/23",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "Sl.2",
+      "item_name": "Straight Armour Rod Set (Single / Double)",
+      "specification": "Cond. 0.276-0.284\"; Single A119 (10x0.120\"x45\", E=22\", 0.50 lb); Double A-169 (10x0.120\"x57\", E=28\", 0.63 lb); Ferrule/Die K-120 (B); Wrench Die D-207 (C)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/23",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "Sl.3",
+      "item_name": "Straight Armour Rod Set (Single / Double)",
+      "specification": "Cond. 0.301-0.309\"; Single A-122 (10x0.131\"x45\", E=22\", 0.58 lb); Double A-172 (10x0.131\"x57\", E=28\", 0.76 lb); Ferrule/Die K-120 (B); Wrench Die D-207 (C)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/23",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "Sl.4",
+      "item_name": "Tapered Armour Rod Set (Single Support)",
+      "specification": "Cond. 0.391-0.409\"; Cat. A-237 (10 rods, 0.173\" center / 0.058\" end, 46-1/4\" total / 24-1/4\" center / 11\" taper, 0.802 lb); Ferrule K-120, Die K-120-1 (B); Wrench D-207 (C)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/23",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "Sl.5",
+      "item_name": "Tapered Armour Rod Set (Single Support)",
+      "specification": "Cond. 0.473-0.485\"; Cat. A-243 (10 rods, 0.206\" center / 0.069\" end, 55-3/4\" total / 29-1/4\" center / 13-1/4\" taper, 1.37 lb); Ferrule K-120, Die K-120-1 (B); Wrench D-208 (C)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/23",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "Sl.6",
+      "item_name": "Tapered Armour Rod Set (Single Support)",
+      "specification": "Cond. 0.545-0.559\"; Cat. A-248 (10 rods, 0.237\" center / 0.079\" end, 57\" total / 26-1/2\" center / 15-1/4\" taper, 1.78 lb); Ferrule K-121, Die K-121 (printed X-121) (B); Wrench D-209 (C)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/23",
+      "bom_source": "Spec/Reference Table"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-012-1",
+      "category": "Table Column Swap & Typos",
+      "severity": "High",
+      "summary": "In Detail Dimensions of Rows 4-6 (Tapered Rods), Length (46-1/4, 55-3/4, 57) and Dia. (0.173/0.058 etc.) values are swapped under 'Dia.' and 'Legth.' headers; Row 6 Die Cat. prints 'X-121' instead of 'K-121'.",
+      "printed": "Dia.='46 1/4', Legth.='0.173'; Die Cat.='X-121'",
+      "corrected": "Swapped back so Dia.=(max/min) & Length=(total/center/taper); Die Cat.='K-121 *'",
+      "action_in_svg": "Corrected column alignment in Rows 4-6 and Die Cat. K-121 *; flagged."
+    },
+    {
+      "id": "INC-012-2",
+      "category": "Orphan Heading & Misspelling",
+      "severity": "Medium",
+      "summary": "Top banner reads \"VALUE OF 'E' STRAIGHT ARMOER RODS... 0.156\\\" TO 0.398\\\" INCLUSIVE\" (misspelled 'ARMOER'), referencing a missing 0.156\"-0.398\" schedule (bottom table starts at 0.247\" up to 0.559\" incl. tapered rods).",
+      "printed": "ARMOER RODS; 0.156\" TO 0.398\" INCLUSIVE",
+      "corrected": "ARMOUR RODS; bottom table covers 0.247\" to 0.559\".",
+      "action_in_svg": "Corrected spelling to ARMOUR RODS and flagged missing 0.156\"-0.246\" data."
+    },
+    {
+      "id": "INC-012-3",
+      "category": "Contradictory Caption & Missing Data",
+      "severity": "Medium",
+      "summary": "Note under Fig. 1 (Double Pin Insulator) prints 'FOR SINGLE SUPPORT WITH DOUBLE PIN INSULATOR' and '6/1 A.C.S.R.' (excludes 6/7 Dog in Sl. 6). Double Support & 'E approx.' are left blank for Sl. 4-6; SCALE & units omitted.",
+      "printed": "Single support with double pin; Sl. 4-6 E & Double Support blank; Scale blank",
+      "corrected": "Double pin insulator support (6/1 & 6/7 ACSR / AAC); added N.T.S. & inches units.",
+      "action_in_svg": "Clarified Fig. 1 caption, added N.T.S. scale and inch/lb units note."
+    },
+    {
+      "id": "INC-012-4",
+      "category": "Cross-Reference Rod Count",
+      "severity": "Low",
+      "summary": "Table specifies 8 rods/set (Sl. 1: A115/A-165) and 10 rods/set (Sl. 2-6), conflicting with RE/LF/20 (Page 9) Note 3 which states '10 to 12 rods per assembly'.",
+      "printed": "8 or 10 rods/set (RE/LF/23) vs 10 to 12 rods (RE/LF/20)",
+      "corrected": "Verified 8 or 10 rods/set via weight check (e.g., 8 x A115 x 40\" = 0.54 lb).",
+      "action_in_svg": "Preserved verified rod counts & weights and cross-flagged RE/LF/20."
+    }
+  ],
+  "notes": [
+    "This drawing is applicable only for 33 kV line and when span exceeds 350 ft.",
+    "Sl. Nos. 1, 2 & 3 are straight armour rod & Sl. Nos. 4, 5 & 6 are tapered armour rod.",
+    "Reproduced from Drg. No. RE/LF/23 dated 9-8-72 with revisions."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "page": 31,
+  "index_sl": "31",
+  "drg_no": "RE/HT/36",
+  "title": "HORN GAP FUSE FOR TRANSFORMER PROTECTION",
+  "index_title": "Horn Gap Fuse for Transformer Protection",
+  "scale": "N.T.S.",
+  "units": "inch",
+  "date": "25.7.90",
+  "reproduced_from": "RE/HT/36 DT. 12.12.73 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._037.jpg",
+  "svg_file": "SVG/031_RE-HT-36.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Horn Rod",
+      "item_name": "Horn Gap Rod (3/8\" dia)",
+      "specification": "3/8\" dia rod; 6&11 kV (A=8\", B=24\", C=15\"), 33 kV (A=14\", B=30\"*, C=24\"), 66 kV (A=20\", B=36\", C=30\")",
+      "material": "Copper / G.I.",
+      "qty": "2",
+      "unit": "Nos./Phase",
+      "ref_drg": "RE/HT/36",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "1",
+      "item_name": "Clamp Mark (1) & Screw",
+      "specification": "3/32\" thick strap with #6 S.W.G. brass screw (note: sheet conflicts between Galv. M.S. Sheet and Brass)",
+      "material": "Brass / Galv. M.S. (Conflict)",
+      "qty": "2",
+      "unit": "Nos./Phase",
+      "ref_drg": "RE/HT/36",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Fuse Terminal Boss Mark (2) & Screw",
+      "specification": "1/4\" dia x 5/8\" long machine screw, nut with one washer for fuse wire",
+      "material": "Brass",
+      "qty": "2",
+      "unit": "Sets/Phase",
+      "ref_drg": "RE/HT/36",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "P.G. Clamp",
+      "item_name": "Parallel Groove (P.G.) Clamp",
+      "specification": "2-bolt P.G. clamp connecting line conductor to 3/8\" horn lead",
+      "material": "Aluminium / M.S.",
+      "qty": "1",
+      "unit": "No./Phase",
+      "ref_drg": "RE/HT/36",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Insulator",
+      "item_name": "H.T. Pin Insulator & U-Clamp",
+      "specification": "2-shed H.T. pin insulator with 2-bolt neck U-clamp",
+      "material": "Porcelain / Galv. M.S.",
+      "qty": "2",
+      "unit": "Nos./Phase",
+      "ref_drg": "RE/HT/36",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-031-1",
+      "category": "Clearance Table Error / Missing Cell",
+      "severity": "High",
+      "summary": "In 33 kV row, 'A' omits inch mark ('14'), and 'B' prints smudged '21\"' (or '31\"'). Since (B - A)/2 = 8\" horn-to-insulator offset holds for both 6/11 kV (24-8=16) and 66 kV (36-20=16), 33 kV with A=14\" requires B = 30\" (21\" is physically impossible as horns collide with insulator sheds; 31\" is marginally oversized). 66 kV column 'D' (rod dia) is blank.",
+      "printed": "33 kV: A=14, B=21\"/31\"; 66 kV: D=[blank]",
+      "corrected": "33 kV: A=14\", B=30\" (geom. consistent, or 31\" if rounded); 66 kV D unstated (typically 3/8\" or 1/2\").",
+      "action_in_svg": "Highlighted 33 kV B='30\" *' (printed 21\"/31\") and blank 66 kV D in table."
+    },
+    {
+      "id": "INC-031-2",
+      "category": "Material Contradiction & Spelling",
+      "severity": "High",
+      "summary": "Clamp Mark (1) top callout states '3/32\" THICK M.S. SHEET GAV.' (typo for GALV.), contradicting title directly below it: 'DETAIL OF CLAMP MARK-(1) METERIAL BRASS' (typo for MATERIAL). Also screw is labeled '6\" S.W.G. BRASS SCREW' (erroneous inch mark on S.W.G. gauge #6).",
+      "printed": "3/32\" THICK M.S. SHEET GAV. vs METERIAL BRASS; 6\" S.W.G.",
+      "corrected": "MATERIAL BRASS / GALV. M.S. SHEET (ambiguous clamp body vs brass #6 S.W.G. screw); 6 S.W.G.",
+      "action_in_svg": "Corrected spelling ('MATERIAL', 'GALV.', '6 S.W.G.') and flagged material conflict."
+    },
+    {
+      "id": "INC-031-3",
+      "category": "Missing Units & Blank Sign-off",
+      "severity": "Medium",
+      "summary": "General units note ('ALL DIMENSIONS ARE IN INCHES.') is omitted on the sheet; Mark (2) screw omits inch mark on '1/4 DIA x 5/8 LONG'; DRAWN BY / CHECKED BY / D.E(TECH) fields are blank.",
+      "printed": "Units omitted; 1/4 DIA x 5/8 LONG",
+      "corrected": "Added ALL DIMENSIONS ARE IN INCHES. and inch marks on 1/4\" DIA x 5/8\" LONG.",
+      "action_in_svg": "Added imperial units note and standardized screw callout."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/HT/36 dt. 12.12.73 with revisions."
+  ]
+}

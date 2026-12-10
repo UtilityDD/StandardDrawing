@@ -1,0 +1,71 @@
+{
+  "page": 67,
+  "index_sl": "67 (Sh 1/8)",
+  "drg_no": "RE/SC/21 (SH 1/8)",
+  "title": "GENERAL ARRANGEMENT FOR 3 PH & 1 PH SERVICE CONNECTIONS WITH STEEL PIPE SERVICE SUPPORT (SHEET 1 OF 8)",
+  "index_title": "G.A. of Service Connections (Sheet 1 of 8 - Steel Pipe Support)",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "20.7.90",
+  "reproduced_from": "THIS DRAWING IS REPRODUCED FROM DRG. NO. RE/SC/21 DT. 11.8.76 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._060.jpg",
+  "svg_file": "SVG/067_RE-SC-21_Sh1of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "DIMENSIONS CALLED OUT (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Height of support 'A' - single phase",
+          "3000 (max.)"
+        ],
+        [
+          "Height of support 'A' - three phase",
+          "3500 (max.)"
+        ],
+        [
+          "Ground clearance at service tee-off (min.)",
+          "5800"
+        ],
+        [
+          "Height of consumer's point of suspension (min.)",
+          "4000 (case D reference)"
+        ],
+        [
+          "Internal conduit height above G.L. (min.)",
+          "1500"
+        ],
+        [
+          "Base / ground level line",
+          "600"
+        ],
+        [
+          "Span between supports (PPX)",
+          "3000"
+        ],
+        [
+          "Span length",
+          "As per Table III (sheet 3)"
+        ],
+        [
+          "Reel insulator height at consumer's premises",
+          "1600 (min.)"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "1. DETAILS ARE GIVEN IN SHEETS 3, 4, 5, 6, 7 & 8.",
+    "2. ALL DIMENSIONS ARE IN MM.",
+    "3. THIS DRAWING IS REPRODUCED FROM DRG. NO. RE/SC/21 DT. 11.8.76 WITH REVISIONS.",
+    "CASE A - SERVICE SYSTEM WITH ROAD CROSSING INVOLVED: G.I. stay size 3.15 mm; steel pipe support as per Table III; cap bend at support.",
+    "CASE B - SERVICE SYSTEM WITHOUT ANY ROAD CROSSING. Where adequate ground clearance at the point of suspension at consumer's premises cannot be maintained, the system in Case D (Sh 2) may be adopted.",
+    "G.I. bearer wire as per Table II; thermoplastic insulated weatherproof cable as per Table I; reel insulators and first run / second run of cable as shown."
+  ]
+}

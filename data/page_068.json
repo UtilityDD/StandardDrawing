@@ -1,0 +1,77 @@
+{
+  "page": 68,
+  "index_sl": "67 (Sh 2/8)",
+  "drg_no": "RE/SC/21 (SH 2/8)",
+  "title": "GENERAL ARRANGEMENT FOR 3 PH & 1 PH SERVICE CONNECTIONS WITH M.S. ANGLE SECTION SUPPORT (SHEET 2 OF 8)",
+  "index_title": "G.A. of Service Connections (Sheet 2 of 8 - MS Angle Support)",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "26.7.90",
+  "reproduced_from": "THIS DRAWING IS REPRODUCED FROM DRG. NO. RE/SC/21 DT. 11.8.76 SH 2 OF 8 WITH REVISION.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._061.jpg",
+  "svg_file": "SVG/068_RE-SC-21_Sh2of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "DIMENSIONS CALLED OUT (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Height of support 'A' - single phase",
+          "3000"
+        ],
+        [
+          "Height of support 'A' - three phase",
+          "3500"
+        ],
+        [
+          "Ground clearance (min.)",
+          "5800"
+        ],
+        [
+          "Consumer's point of suspension (case D reference)",
+          "4000"
+        ],
+        [
+          "Internal conduit height (min.)",
+          "1500"
+        ],
+        [
+          "Clamp/bracket offsets",
+          "100; 150; 600; 150"
+        ],
+        [
+          "Steel pipe support - bore (as printed, verify)",
+          "10 MM BORE (BOTH 1 PH & 3 PH)"
+        ],
+        [
+          "Span between supports",
+          "3000"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-068-1",
+      "category": "Dimension Legibility / Consistency",
+      "severity": "Medium",
+      "summary": "The steel pipe support for Case E is printed as '10 MM BORE' on this sheet, whereas Sheet 3 (Table III) and Sheet 4 specify 40 mm (single phase) and 40/50 mm (three phase) bore steel tubes.",
+      "printed": "STEEL PIPE SUPPORT 10 MM BORE BOTH FOR 1PH AND 3PH",
+      "corrected": "Retained as printed; verify the bore size (40 / 50 mm per Sheets 3-4 is likely)."
+    }
+  ],
+  "notes": [
+    "1. DETAILS ARE GIVEN IN SHEETS 3, 4, 5, 6, 7 & 8.",
+    "2. SERVICE TEE OFF FOR SYSTEMS WITH DIRECT EARTHING AND AERIAL EARTH WIRE SHALL BE AS PER DRAWING IN SH-1 (RIGHT HAND BOTTOM DRAWING).",
+    "3. ALL DIMENSIONS ARE IN MM.",
+    "4. THIS DRAWING IS REPRODUCED FROM DRG. NO. RE/SC/21 DT. 11.8.76 SH 2 OF 8 WITH REVISION.",
+    "CASE C - SERVICE SYSTEM WITH ROAD CROSSING INVOLVED: M.S. angle section support as per Table IV; G.I. stay size 3.15 mm.",
+    "CASE D - SERVICE SYSTEM WITHOUT ANY ROAD CROSSING; may be used as an alternative to Case B (Sh 1) where adequate ground clearance of 4000 cannot be maintained.",
+    "CASE E - SERVICE SYSTEM FOR MULTI-STORIED BUILDINGS (steel pipe support)."
+  ]
+}

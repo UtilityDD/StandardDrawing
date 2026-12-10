@@ -1,0 +1,64 @@
+{
+  "page": 53,
+  "index_sl": "53",
+  "drg_no": "RE/HT/66",
+  "title": "DETAILS OF CROSS BRACING FOR DOUBLE CIRCUIT SUPPORTING STRUCTURE",
+  "index_title": "Cross Bracings Etc. for 33 Kv Double Circuit",
+  "scale": "3/4\" = 1'-0\"",
+  "units": "DIMENSIONS IN FEET-INCHES (AS PRINTED).",
+  "date": "24-8-90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. AX/207 DATED 1.8.79 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._021.jpg",
+  "svg_file": "SVG/053_RE-HT-66.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PT. NO. 1 - F.I. CROSS BRACING",
+      "headers": [
+        "ITEM",
+        "DIMENSION (AS PRINTED)"
+      ],
+      "rows": [
+        [
+          "Length of F.I. cross brace (overall)",
+          "8'-4\""
+        ],
+        [
+          "End offset, top and bottom",
+          "4\""
+        ],
+        [
+          "End hole dia",
+          "11/16\" dia"
+        ],
+        [
+          "Clamp spacing (M.S. clamps)",
+          "9\" each side"
+        ],
+        [
+          "Cross-arm angle",
+          "2 x 2 x 1/4\" L, 3'-0\" c/c"
+        ],
+        [
+          "Overall width",
+          "3'-11 1/2\""
+        ],
+        [
+          "Bracing height (between cross members)",
+          "8'-0\""
+        ],
+        [
+          "Bottom fixing bolt",
+          "5/8\" dia x 2\" long hex bolt & nut"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "1. THIS DRG. REPRODUCED FROM DRG. NO. AX/207 DATED 1.8.79 WITH REVISIONS.",
+    "2. FOR GENERAL ARRANGEMENT SEE DRG. NO. HT/64.",
+    "3. FOR DETAIL SEE DRG. NO. RE/LF/10, FIG-1."
+  ]
+}

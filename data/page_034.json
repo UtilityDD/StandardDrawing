@@ -1,0 +1,111 @@
+{
+  "page": 34,
+  "index_sl": "34",
+  "drg_no": "RE/HT/46",
+  "title": "GENERAL ARRANGEMENT OF SAL WOOD SUPPORT AT INTERMEDIATE CORNER LOCATION FOR 33 KV OVER HEAD LINE",
+  "index_title": "Single Salwood Pole Support for 33 Kv O.H. Line at Intermediate Corner Location",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "10.8.90",
+  "reproduced_from": "RE/HT/46 DATED 10.10.75 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._041.jpg",
+  "svg_file": "SVG/034_RE-HT-46.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "Treated Salwood Pole (Stoutest)",
+      "specification": "8000 mm long treated Salwood pole with higher top & bottom dia for corner support, 1500 mm pit + 100 mm 1:3:6 C.C. slab",
+      "material": "Treated Salwood",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/44, 45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Galvanised Stay Set (H.T.)",
+      "specification": "20 mm dia x 1830 mm (1.83 m) stay rod, min. breaking load 7900 kg, 230x230x6 mm anchor plate (Text B states 225x225x6), 450 mm bow",
+      "material": "Galvanised Mild Steel",
+      "qty": "1 or 2 (per Table F)",
+      "unit": "Set",
+      "ref_drg": "RE/LF/3",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Galvanised Stay Wire",
+      "specification": "7/4.00 mm (for 100 & 80 sq.mm ACSR) or 7/3.15 mm (for 50 sq.mm ACSR), Grade 2, 70 kgf/mm^2 (IS 2141-1979)",
+      "material": "Galvanised Steel",
+      "qty": "As reqd.",
+      "unit": "m",
+      "ref_drg": "RE/HT/46",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "33 kV Insulator Pin (L300N)",
+      "specification": "IS 2486 Pt-II, L300N, min. failing load 1080 kg",
+      "material": "Forged Steel (Galvd)",
+      "qty": "3",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/33",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "G.I. Earthing Pipe & Earth Wire",
+      "specification": "5 mm G.I. earth wire (2000 mm horizontal at 600 mm depth) + G.I. earthing pipe (top 1000 mm below GL)",
+      "material": "Galvanised Iron",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "Stay Foundation Concrete Block",
+      "specification": "1:2:4 C.C. block: 450x1050x150 mm (7/4.00 stay) or 300x1000x150 mm (7/3.15 stay)",
+      "material": "Cement Concrete 1:2:4",
+      "qty": "1 or 2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/46",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-034-1",
+      "category": "Internal Contradiction",
+      "severity": "High",
+      "summary": "Text B(ii) specifies Anchor Plate '225 mm x 225 mm (9\"x9\") x 6 mm', contradicting the drawing callout 'STAY PLATE SIZE: 230 x 230 x 6' (and RE/LF/3 Page 1: 230 x 230 x 6 mm).",
+      "printed": "Text B(ii): 225x225x6 mm; Drawing callout: 230x230x6 mm",
+      "corrected": "Retained 230 x 230 x 6 mm per RE/LF/3 & drawing callout; flagged 225 vs 230 mm discrepancy.",
+      "action_in_svg": "Highlighted conflicting 225 vs 230 mm stay plate dimensions in amber."
+    },
+    {
+      "id": "INC-034-2",
+      "category": "Cross-Sheet Geometry",
+      "severity": "Low",
+      "summary": "Stay bow height is dimensioned as 450 mm on RE/HT/46 vs 400 mm in RE/LF/3 (Page 1); kicking block is 600 mm from butt vs 500 mm on RE/HT/44.",
+      "printed": "Stay bow: 450 mm; Kicking block: 600 mm",
+      "corrected": "Modeled 450 mm & 600 mm per RE/HT/46 and flagged cross-sheet differences vs RE/LF/3 & RE/HT/44.",
+      "action_in_svg": "Flagged 450 mm bow dimension and 600 mm kicking block offset."
+    },
+    {
+      "id": "INC-034-3",
+      "category": "Annotation / Typo",
+      "severity": "Low",
+      "summary": "Section A(i) prints '7/400 mm' missing decimal point (7/4.00 mm per Table G); typos 'ANCHER PLATE' (Anchor Plate) and 'NOM AL AREA' (Nominal Area).",
+      "printed": "7/400 mm, ANCHER PLATE, NOM AL AREA",
+      "corrected": "7/4.00 mm, ANCHOR PLATE, NOMINAL AREA",
+      "action_in_svg": "Standardized text in specification blocks."
+    }
+  ],
+  "notes": [
+    "1. For further details see Drg. Nos. RE/HT/44 & 45.",
+    "2. For corner support use stoutest poles.",
+    "3. All dimensions are in mm. Not to scale.",
+    "4. Reproduced from Drawing No. RE/HT/46 dated 10.10.75 with revisions."
+  ]
+}

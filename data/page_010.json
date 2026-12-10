@@ -1,0 +1,68 @@
+{
+  "page": 10,
+  "index_sl": "10",
+  "drg_no": "RE/LF/21",
+  "title": "HOOD FOR I.C. SWITCH IN O.D. SUB-STATION.",
+  "index_title": "M.S. Hood for ICTPN Switch",
+  "scale": "N.T.S.",
+  "units": "mm (with inch equiv.)",
+  "date": "24.5.90.",
+  "reproduced_from": "RE/LF/21 DT. 27.11.79 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._027.jpg",
+  "svg_file": "SVG/010_RE-LF-21.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "M.S. Protective Hood Body & Canopy",
+      "specification": "20 SWG M.S. sheet, 914 mm (36\") wide x 305 mm (12\") body height, 45 deg sloped roof 115 mm (4-1/2\") with 19 mm drip lip & 38 mm cheeks, 32 mm (1-1/4\") 45 deg bottom/side skirts",
+      "material": "20 SWG Mild Steel Sheet",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/21",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Top Mounting Flange (Integral)",
+      "specification": "914 mm wide top flange with three 14 mm dia (9/16\") holes at 76-381-381-76 mm centers",
+      "material": "20 SWG Mild Steel Sheet",
+      "qty": "1",
+      "unit": "Part",
+      "ref_drg": "RE/LF/21",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-010-1",
+      "category": "Section Projection Omission",
+      "severity": "High",
+      "summary": "Front Elevation clearly shows a top vertical mounting flange containing three 14 mm dia (9/16\") holes, but SECTION ON 'AA' omits this upper mounting flange completely.",
+      "printed": "Mounting flange shown in Elevation, omitted in Section AA",
+      "corrected": "Added 50 mm upper mounting flange in Section AA aligned with Elevation.",
+      "action_in_svg": "Projected upper mounting flange & bolt hole centerline into Section AA."
+    },
+    {
+      "id": "INC-010-2",
+      "category": "Dimension / Geometry Ambiguity",
+      "severity": "Medium",
+      "summary": "Section AA top canopy labels outer length '115 (4 1/2\")', inner length '108 (4 1/4\")' (difference 7 mm), front return lip '19', and cheek depth '38 (1 1/2\")' without matching step relation (115 - 19 = 96 != 108); Elevation also lacks overall height dimension.",
+      "printed": "115 (4 1/2\") / 108 (4 1/4\") / 19 / 38 (1 1/2\"); height omitted on Front View",
+      "corrected": "115 mm sloped canopy, 19 mm return lip, 38 mm canopy cheek depth; 305 mm body height.",
+      "action_in_svg": "Drawn geometrically exact 45 deg canopy & 32 mm bottom/side flanges."
+    },
+    {
+      "id": "INC-010-3",
+      "category": "Title vs Index Mismatch",
+      "severity": "Low",
+      "summary": "Index Sl. 10 lists 'M.S. Hood for ICTPN Switch', while Title Block reads 'HOOD FOR I.C. SWITCH IN O.D. SUB-STATION.'",
+      "printed": "HOOD FOR I.C. SWITCH IN O.D. SUB-STATION.",
+      "corrected": "M.S. HOOD FOR I.C. (ICTPN) SWITCH IN OUTDOOR SUB-STATION",
+      "action_in_svg": "Preserved official title and cross-referenced ICTPN switch in notes."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/LF/21 dt. 27.11.79 with revisions."
+  ]
+}

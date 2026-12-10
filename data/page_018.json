@@ -1,0 +1,155 @@
+{
+  "page": 18,
+  "index_sl": "18",
+  "drg_no": "RE/LF/34",
+  "title": "STRAIN HARDWARE SUITABLE FOR 33/11 KV. O.H. LINE",
+  "index_title": "Strain Clamp for HV Line",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "27.10.90",
+  "reproduced_from": "RE/LF/34 DT. 27.12.80 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._029.jpg",
+  "svg_file": "SVG/018_RE-LF-34.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "Ball Clevis (with Pin, Washer & Split Pin)",
+      "specification": "16 mm ball & shank, 17.5 mm eye, 18.3 mm slot, 50.8x15.9 mm pin, 3.18 mm washer, 4.76 mm split pin; 45 kN min failing load",
+      "material": "Forged Steel (Hot-Dip Galvd)",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Socket Tongue (16 mm B Socket)",
+      "specification": "16B socket with security clip slot, 44.5 mm wide x 15.9 mm thick tongue, 17.5 mm hole; 45 kN min failing load",
+      "material": "Malleable Cast Iron / Forged Steel (Galvd)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.3",
+      "item_name": "Clevis & Tongue Coupling Profile",
+      "specification": "16 mm pin (16.00±0.40), 17.50±0.80 hole, 17.50 +1.00/-1.50 clevis slot, 13.00 +1.50/-0.00 tongue",
+      "material": "Galvanised Steel / M.C.I.",
+      "qty": "Ref.",
+      "unit": "Spec",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.4",
+      "item_name": "16 mm Pin Ball Profile",
+      "specification": "d1=17.0 (+0/-1.2), d2=33.5 (+0/-1.5), h1=13.4 (+0/-1.3), r1=23, r2=50, r3=3, r4=3",
+      "material": "Forged Steel (Galvd)",
+      "qty": "Ref.",
+      "unit": "Spec",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.5",
+      "item_name": "16 mm Socket Cavity (Alt. A & B)",
+      "specification": "D1=19.2 (+1.6/-0), D2/D3 min=34.5, H1=14.5 (16A) / 17.0 (16B), H2 min=20.5/25.0",
+      "material": "Malleable Cast Iron (Galvd)",
+      "qty": "Ref.",
+      "unit": "Spec",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.6",
+      "item_name": "Cross-Arm Straps (with M16 Bolt & Split Pin)",
+      "specification": "35 x 6 mm M.S. flat twisted straps; Type 1 (A=100, C=140, H=145 M16 bolt) or Type 2 (A=75, C=115, H=120); spring washer & 4 mm split pin",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.7",
+      "item_name": "Security Clip (16A / 16B)",
+      "specification": "W-shaped locking clip, 50±1.5 mm high x 32 mm wide; T=5.5 (16A) or 7.9 (16B)",
+      "material": "Phosphor Bronze / Stainless Spring Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.8",
+      "item_name": "Split Pin (16A / 16B)",
+      "specification": "R-type locking split pin, L1=65±1.5 mm, S=3.2±0.1 mm, T=5.5 (16A) or 7.9 (16B)",
+      "material": "Phosphor Bronze / Stainless Spring Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/34",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-018-1",
+      "category": "Index vs Sheet Title & Blank Dept",
+      "severity": "Medium",
+      "summary": "Index lists 'Strain Clamp for HV Line', whereas sheet depicts 'STRAIN HARDWARE SUITABLE FOR 33/11 KV. O.H. LINE' (insulator string hardware, not conductor dead-end clamp). Title block Dept field is blank.",
+      "printed": "Index: Strain Clamp for HV Line; Dept: [blank]",
+      "corrected": "STRAIN HARDWARE SUITABLE FOR 33/11 KV. O.H. LINE.; Dept: R.E. (H.Q.)",
+      "action_in_svg": "Used accurate sheet title and noted index mismatch."
+    },
+    {
+      "id": "INC-018-2",
+      "category": "Truncated Numbers & Typo (Fig. 1)",
+      "severity": "Medium",
+      "summary": "Fig. 1 prints 'NO E :-' missing 'T' ('NOTE :-'); neck half-width prints '3.6' (missing leading '1' -> 13.6 mm); pin tip overhang prints '.35' (missing '6' -> 6.35 mm beyond 6.35 dia hole).",
+      "printed": "NO E :-; 3.6; .35",
+      "corrected": "NOTE :-; 13.6*; 6.35*",
+      "action_in_svg": "Corrected typo and restored truncated digits 13.6* and 6.35* in Fig. 1."
+    },
+    {
+      "id": "INC-018-3",
+      "category": "Cross-Figure Clearance Conflict (Fig. 3 vs Fig. 1/2)",
+      "severity": "Medium",
+      "summary": "Fig. 3 prints tongue thickness 13.00 (+1.50/-0.00) inside clevis slot 17.50 (+1.00/-1.50), whereas Fig. 2 shows 15.9 mm (5/8\") tongue and Fig. 1 shows 18.3 mm (23/32\") clevis gap.",
+      "printed": "Fig.2 tongue 15.9 / Fig.1 slot 18.3 vs Fig.3 tongue 13.00+1.50 / slot 17.50-1.50",
+      "corrected": "Flagged tolerance difference between imperial-derived Figs 1-2 and IEC-120 limits in Fig 3.",
+      "action_in_svg": "Preserved both drawing sets faithfully and flagged mismatch."
+    },
+    {
+      "id": "INC-018-4",
+      "category": "Tolerance Sign Inversion (Fig. 5)",
+      "severity": "Low",
+      "summary": "Fig. 5 (SOCKETS) table prints D1 = 19.2 (-0.0 / +1.6) and H1 = 14.5 & 17.0 (-0.0 / +1.6) with negative limit placed above positive limit.",
+      "printed": "-0.0 above +1.6",
+      "corrected": "+1.6 above -0.0 (standard upper/lower tolerance placement)",
+      "action_in_svg": "Standardized +1.6 / -0.0 placement in Fig. 5 table."
+    },
+    {
+      "id": "INC-018-5",
+      "category": "Axis / Table Variable Mismatch (Fig. 6)",
+      "severity": "High",
+      "summary": "Fig. 6 elevation labels vertical hole c/c distance 'U', while table omits 'U' and provides 'C' (140, 115 = A+40) absent from drawing (U is rotated/misread C). Also H (145, 120 = A+45) is overall under-head bolt length, not strap width (A+2E).",
+      "printed": "Drawing: U; Table: C (no U); H = 145 / 120",
+      "corrected": "Labeled vertical c/c as C* (printed U) and verified H = bolt length (A + 45).",
+      "action_in_svg": "Corrected Fig. 6 label to C* (printed U) and flagged."
+    },
+    {
+      "id": "INC-018-6",
+      "category": "Table Tolerance & Unit Errors (Fig. 8)",
+      "severity": "High",
+      "summary": "Fig. 8 (Split Pin) 16B row prints T = '+7.9 / -0.2' (contradicting T min = 7.9 in Fig. 5 and 7.9 +0.2/-0 in Fig. 7); bent tip V is a linear dimension (12 mm) yet printed '12°' in table.",
+      "printed": "16B T = +7.9 / -0.2; V = 12°",
+      "corrected": "16B T = 7.9 +0.2/-0.0*; V = 12 mm*",
+      "action_in_svg": "Corrected T and V in Fig. 8 table and flagged."
+    }
+  ],
+  "notes": [
+    "1. Reproduced from Drg. No. RE/LF/34 dt. 27.12.80 with revisions. 2. All dimensions in mm."
+  ]
+}

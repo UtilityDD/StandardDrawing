@@ -1,0 +1,171 @@
+{
+  "page": 36,
+  "index_sl": "36",
+  "drg_no": "RE/HT/48",
+  "title": "GENERAL ARRANGEMENT OF SALWOOD TERMINAL D.P. SUPPORT FOR 33 KV. OVER HEAD LINE",
+  "index_title": "Salwood D.P. Support for 33 Kv O.H. Line at Terminal Location",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "13.10.90",
+  "reproduced_from": "RE/HT/48 DATED 15.11.75 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._043.jpg",
+  "svg_file": "SVG/036_RE-HT-48.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "M.S. Channel Cross-Arm",
+      "specification": "100 x 50 mm, 2890 mm long",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "M.S. Angle Iron (Horizontal Bracing)",
+      "specification": "65 x 65 x 6 mm, 2180 mm long",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "M.S. Angle Iron (Diagonal X-Bracing)",
+      "specification": "65 x 65 x 6 mm, 3200 mm long",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Stay Clamps",
+      "specification": "75 x 8 mm M.S. flat clamp",
+      "material": "Mild Steel",
+      "qty": "4",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "Tie Piece for D.P. X-Arm",
+      "specification": "75 x 8 mm M.S. flat, 240 mm long",
+      "material": "Mild Steel",
+      "qty": "6",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "Barbed Wire",
+      "specification": "Type-B IS 278/1978 Size 6",
+      "material": "Galvanised Steel",
+      "qty": "As reqd. (qty blank)",
+      "unit": "m",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "Hexagonal Bolts & Nuts with Std. Washers",
+      "specification": "20 mm dia, 200 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "4",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "Hexagonal Bolts & Nuts with Std. Washers",
+      "specification": "16 mm dia, 250 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "8",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "Hexagonal Bolt & Nut with Std. Washers",
+      "specification": "16 mm dia, 50 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/48",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "Hexagonal Bolts & Nuts with Std. Washers",
+      "specification": "16 mm dia, 70 mm long",
+      "material": "Mild Steel / Galvd",
+      "qty": "8",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table C"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "Earthing Set",
+      "specification": "With 4 mm G.I. wire (flagged vs 5 mm on RE/HT/46)",
+      "material": "Galvanised Iron",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Explicit Table C"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-036-1",
+      "category": "Trigonometry / Pole Height Conflict",
+      "severity": "High",
+      "summary": "Clause A.3.2 specifies 7.800 m ground stay distance at 50 deg stay angle for a 7.925 m (26') pole — copied verbatim from RE/HT/47 (8.535 m pole). At 1.5 m planting depth (6.425 m above GL, stay fixing ~6.0 m), tan(50 deg) yields ~7.15 m (max 7.66 m < 7.800 m); Section B.2 (<=7.925 m) also conflicts with 8000 mm poles on RE/HT/44-46.",
+      "printed": "7.925 m (26') pole -> 7.800 m stay distance at 50 deg",
+      "corrected": "Flagged 7.800 m as copied from RE/HT/47 (requires ~6.55 m stay height, exceeding 7.925 m pole above GL).",
+      "action_in_svg": "Highlighted Clause A.3.2 & Section B.2 in SVG and Flag Box."
+    },
+    {
+      "id": "INC-036-2",
+      "category": "BOM Omission",
+      "severity": "High",
+      "summary": "BOM Mark 5 lists Tie Piece (75x8 mm, 6 nos. per RE/HT/47) but omits the vertical clamping bolts securing the tie pieces to the 100x50 channels; Mark 6 (Barbed Wire) quantity is blank.",
+      "printed": "Tie piece bolts omitted; Mark 6 qty blank",
+      "corrected": "Flagged missing tie-piece bolts and noted 'As reqd.' for Mark 6.",
+      "action_in_svg": "Annotated BOM rows Marks 5 and 6."
+    },
+    {
+      "id": "INC-036-3",
+      "category": "Cross-Sheet Earthing Mismatch",
+      "severity": "Medium",
+      "summary": "Note 2 references RE/HT/46 for earthing details (5 mm G.I. earth wire), whereas BOM Mark 11 specifies 4 mm G.I. wire (and misspells 'EARTNING').",
+      "printed": "EARTNING SET WITH 4 mm G.I. WIRE; RE/HT/46 uses 5 mm",
+      "corrected": "Corrected spelling to EARTHING and flagged 4 mm vs 5 mm wire discrepancy.",
+      "action_in_svg": "Corrected spelling and highlighted 4 mm in BOM Mark 11."
+    },
+    {
+      "id": "INC-036-4",
+      "category": "Annotation / Smudge",
+      "severity": "Low",
+      "summary": "Clause A.1 prints '7/400 mm' missing decimal point (should be 7/4.00 mm); '100' in Clause A.3.2 has smeared '0'.",
+      "printed": "7/400 mm; smeared 100 SQ.MM",
+      "corrected": "7/4.00 mm; 100 SQ.MM",
+      "action_in_svg": "Standardized text in Section A."
+    }
+  ],
+  "notes": [
+    "1. For stay foundation refer to Drg. No. RE/HT/46.",
+    "2. All metallic parts & stays earthed (RE/HT/46).",
+    "3. For further details of fittings refer to Drg. No. RE/HT/47.",
+    "4. Reproduced from Drg. No. RE/HT/48 dated 15.11.75 with revisions.",
+    "5. All dimensions are in mm."
+  ]
+}

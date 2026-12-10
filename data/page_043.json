@@ -1,0 +1,141 @@
+{
+  "page": 43,
+  "index_sl": "43",
+  "drg_no": "RE/HT/54",
+  "title": "GENERAL ARRANGEMENT OF SALWOOD D.P. SUPPORTS AT INTERMEDIATE CORNER LOCATIONS FOR 11 KV OVERHEAD LINE",
+  "index_title": "G.A. of Salwood D.P. Support at Intermediate Corner Location for 11 Kv Line",
+  "scale": "AS NOTED",
+  "units": "ALL DIMENSIONS ARE IN mm.",
+  "date": "8.7.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/54 DATED 8.7.78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._049.jpg",
+  "svg_file": "SVG/043_RE-HT-54.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PRINCIPAL DIMENSIONS (AS PRINTED)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Cross-arm bay spacing (between pole centres)",
+          "610 (both bays)"
+        ],
+        [
+          "Outer bay spacing",
+          "455 (each end)"
+        ],
+        [
+          "End allowance on cross-arm",
+          "75"
+        ],
+        [
+          "Height: top to first horizontal member",
+          "1220"
+        ],
+        [
+          "Height: between horizontal members",
+          "1450"
+        ],
+        [
+          "Height: lower horizontal member to base",
+          "3030"
+        ],
+        [
+          "Top adopter / locating dimension at pole top",
+          "230"
+        ],
+        [
+          "Spacer channel (item 4) overall length, end offsets",
+          "300; 25 each end"
+        ],
+        [
+          "Tie piece (item 8) overall length, hole centres",
+          "240; 175 c/c"
+        ],
+        [
+          "Tie piece end offsets / holes",
+          "32.5 each end; 22 dia hole; 18 x 23 slot"
+        ],
+        [
+          "Two-way stay clamp (item 6)",
+          "40 x 40; to suit pole dia at fixing point"
+        ],
+        [
+          "Res. stay spacing (plan)",
+          "180; end 26"
+        ]
+      ]
+    },
+    {
+      "title": "COMPONENTS (ITEM NUMBERS AS CALLED OUT ON SHEET)",
+      "headers": [
+        "ITEM",
+        "COMPONENT"
+      ],
+      "rows": [
+        [
+          "1",
+          "Salwood D.P. poles (two verticals)"
+        ],
+        [
+          "2",
+          "Horizontal member (cross-arm) across top"
+        ],
+        [
+          "3",
+          "Lower horizontal member (base bracing)"
+        ],
+        [
+          "4",
+          "Spacer channel, 300 long with 25 mm ends"
+        ],
+        [
+          "5",
+          "Diagonal X-bracing members"
+        ],
+        [
+          "6",
+          "Two-way stay clamp (scale 20 cm = 1 m)"
+        ],
+        [
+          "7",
+          "Three-way stay clamp (scale 20 cm = 1 m)"
+        ],
+        [
+          "8",
+          "Tie piece for D.P. X-arm"
+        ],
+        [
+          "9",
+          "Detail at 'X' (scale 10 cm = 1 m)"
+        ],
+        [
+          "15",
+          "Earth electrode, as shown in RE/LF/31"
+        ],
+        [
+          "16",
+          "Pole legs"
+        ],
+        [
+          "17",
+          "Number plate"
+        ],
+        [
+          "21-24",
+          "Fittings / nuts & bolts (see BOM, RE/HT/54A)"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "1. THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/54 DATED 8.7.78 WITH REVISIONS.",
+    "2. ALL DIMENSIONS ARE IN MM.",
+    "3. FOR BILL OF MATERIALS SEE DRG. NO. RE/HT/54A DATED 3.8.90."
+  ]
+}

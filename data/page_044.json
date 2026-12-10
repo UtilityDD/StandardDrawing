@@ -1,0 +1,430 @@
+{
+  "page": 44,
+  "index_sl": "44",
+  "drg_no": "RE/HT/54A",
+  "title": "BILL OF MATERIALS AND OTHER PARTICULARS OF SALWOOD D.P. AT CORNER LOCATIONS FOR 11 KV. O.H. LINE",
+  "index_title": "Bill of Materials for Salwood D.P. 11 Kv (RE/HT/54)",
+  "scale": "N.T.S.",
+  "units": "QUANTITIES AS PRINTED",
+  "date": "3.8.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/54A DT. 28-3-80 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._018.jpg",
+  "svg_file": "SVG/044_RE-HT-54A.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "TREATED SAL WOOD POLE",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "R.E./H.T./51, FIG-1",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "M.S.C. 75 x 40, 2.28 M LONG, WT 13.0 KG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "IS:808",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "M.S.L. 50 x 50 x 6 MM, 1.57 M LONG, WT 7.1 KG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "-Do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "BACK PIECE, M.S.L. 50 x 50 x 6 MM, 0.35 M LONG, WT 1.6 KG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "4 NOS.",
+      "unit": "",
+      "ref_drg": "-Do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "M.S.L. 50 x 50 x 6 MM, 1.770 M LONG, WT 8.0 KG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "-Do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "TWO-WAY STAY CLAMPS, 75 x 8 MM MS, WT 3.1 KG (APPROX.)",
+      "specification": "",
+      "material": "",
+      "qty": "1 OR 2",
+      "unit": "",
+      "ref_drg": "IS:1731",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "THREE-WAY STAY CLAMPS, 75 x 8 MM MS, WT 3.7 KG (APPROX.)",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "-Do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "TIE PIECE, 65 x 8 MM MS, WT 1 KG",
+      "specification": "",
+      "material": "",
+      "qty": "6 NOS.",
+      "unit": "",
+      "ref_drg": "-Do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "WOODEN PIN",
+      "specification": "",
+      "material": "",
+      "qty": "8 NOS.",
+      "unit": "",
+      "ref_drg": "-Do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "DISC INSULATOR WITH HARDWARES",
+      "specification": "",
+      "material": "",
+      "qty": "6 SETS",
+      "unit": "",
+      "ref_drg": "R.E./LF/32, 34",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "11 KV PIN INSULATOR WITH SPINDLE",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "R.E./LF/32, 33",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "12",
+      "item_name": "STAY SET, 20 MM DIA, 1.83 M LONG",
+      "specification": "",
+      "material": "",
+      "qty": "AS ABOVE",
+      "unit": "",
+      "ref_drg": "R.E./LF/32",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "13",
+      "item_name": "GALV. STEEL STAY WIRE 7/3.15 MM, GRADE II",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "-DO-",
+      "unit": "",
+      "ref_drg": "R.E./LF/18",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "14",
+      "item_name": "G.I. EARTH SPIKE",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "R.E./LF/31",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "15",
+      "item_name": "5 MM DIA G.I. WIRE",
+      "specification": "",
+      "material": "",
+      "qty": "4.5 KG",
+      "unit": "",
+      "ref_drg": "IS:280",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "16",
+      "item_name": "BARBED WIRE, SIZE DESIGNATION 6 TYPE B",
+      "specification": "",
+      "material": "",
+      "qty": "4.0 KG",
+      "unit": "",
+      "ref_drg": "IS:278",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "17",
+      "item_name": "NUMBER PLATE",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "R.E./LF/42",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "18",
+      "item_name": "50 MM NAILS",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "19",
+      "item_name": "P.G. CLAMP (TO SUIT CONDUCTOR)",
+      "specification": "",
+      "material": "",
+      "qty": "6 NOS.",
+      "unit": "",
+      "ref_drg": "R.E./LF/22",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "20",
+      "item_name": "ROUND TIE WIRE",
+      "specification": "",
+      "material": "",
+      "qty": "0.26 KG",
+      "unit": "",
+      "ref_drg": "R.E./LF/20",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "21",
+      "item_name": "20 MM DIA, 200 MM LONG HEX NUTS & BOLTS WITH STD WASHERS",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "22",
+      "item_name": "16 MM DIA, 250 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "8 NOS.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "23",
+      "item_name": "12 MM DIA, 50 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "24",
+      "item_name": "16 MM DIA, 75 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "25",
+      "item_name": "DANGER PLATE",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "26",
+      "item_name": "HOOP IRON CLAMP (OF 25 MM x 2 MM STRAP)",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "27",
+      "item_name": "ROOFING BOLTS AND NUTS",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "28",
+      "item_name": "PRECAST STAY BAULK 700 x 400 x 75",
+      "specification": "",
+      "material": "",
+      "qty": "AS TABLE-A",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "29",
+      "item_name": "PRECAST C.C. BLOCK 450 x 450 x 75",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "30",
+      "item_name": "RED OXIDE PAINT",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "31",
+      "item_name": "AL. PAINT",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "TABLE A: NUMBERS OF STAY REQUIRED (7 COLUMNS AS PRINTED)",
+      "headers": [
+        "ITEM",
+        "50 SQ.MM / 30 DEG / UP TO 20 DEG",
+        "50 SQ.MM / 30 DEG / 21-60 DEG",
+        "50 SQ.MM / 45 DEG / UP TO 30 DEG",
+        "50 SQ.MM / 45 DEG / 31-60 DEG",
+        "30 SQ.MM / 30 DEG / UP TO 50 DEG",
+        "30 SQ.MM / 30 DEG / 51-60 DEG",
+        "30 SQ.MM / 45 DEG / UP TO 60 DEG"
+      ],
+      "rows": [
+        [
+          "Line stays (2 x 2)",
+          "2x2",
+          "2x2",
+          "2x2",
+          "2x2",
+          "2x2",
+          "2x2",
+          "2x2"
+        ],
+        [
+          "Resultant stay (nos.)",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        [
+          "Total 7/3.15 mm stay wire (approx. kg)",
+          "20",
+          "24",
+          "24",
+          "29",
+          "20",
+          "24",
+          "24"
+        ]
+      ]
+    },
+    {
+      "title": "TABLE C: FOUNDATION MATERIALS",
+      "headers": [
+        "MATERIALS",
+        "DP FOUNDATION",
+        "PER CC BLOCK 450x450x75",
+        "PER STAY BAULK 700x400x75"
+      ],
+      "rows": [
+        [
+          "JHAMA KHOA (cum)",
+          "0.46",
+          "0.014",
+          "0.018"
+        ],
+        [
+          "COARSE SAND (cum)",
+          "-",
+          "0.007",
+          "0.009"
+        ],
+        [
+          "CEMENT (MT)",
+          "-",
+          "0.004",
+          "0.007"
+        ],
+        [
+          "RATIO",
+          "J.K : SOIL = 60 : 40",
+          "1 : 3 : 6",
+          "1 : 2 : 4"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-044-1",
+      "category": "Cross-Sheet Reference Date",
+      "severity": "Low",
+      "summary": "Note 2 cites DRG. NO. RE/HT/54 dated 8-7-90, but the RE/HT/54 sheet (page 43) states it is reproduced from a drawing dated 8.7.78. Confirm the intended issue of RE/HT/54.",
+      "printed": "FOR DETAILS SEE DRG. NO. RE/HT/54, DT. 8-7-90",
+      "corrected": "Retained as printed; flagged for cross-check."
+    },
+    {
+      "id": "INC-044-2",
+      "category": "Legibility - Table A",
+      "severity": "Low",
+      "summary": "Table A column headings are partly illegible on the scan (stay-angle / permissible-deviation sub-columns); the column labels here are a best reading.",
+      "printed": "Column sub-headings partly illegible",
+      "corrected": "Best-reading labels used; verify against original."
+    }
+  ],
+  "notes": [
+    "1. THIS DRG. IS REPRODUCED FROM DRG. NO. RE/HT/54A DT. 28-3-80 WITH REVISIONS.",
+    "2. FOR DETAILS SEE DRG. NO. RE/HT/54, DT. 8-7-90."
+  ]
+}

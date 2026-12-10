@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 1600" width="1131" height="1600">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1131" height="1600" fill="#ffffff"/>
+  <text x="1103" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 17</text>
+  <rect x="28" y="28" width="1075" height="1544" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1059" height="1528" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="565.5" y1="28" x2="565.5" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="565.5" y1="1564" x2="565.5" y2="1572" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="800.0" x2="36" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1095" y1="800.0" x2="1103" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <polygon points="216,86 234,86 237,134 213,134" class="hidden" fill="none"/>
+  <line x1="216" y1="86" x2="234" y2="86" class="outline"/>
+  <rect x="214" y="134" width="22" height="75" class="outline" fill="#f8fafc"/>
+  <path d="M 210 209 L 219 209 L 223 204 L 227 214 L 231 209 L 240 209" class="thin" fill="none"/>
+  <path d="M 208 244 L 219 244 L 223 239 L 227 249 L 231 244 L 242 244" class="thin" fill="none"/>
+  <polygon points="212,244 238,244 238,320 249,336 249,346 201,346 201,336 212,320" class="outline" fill="#f8fafc"/>
+  <rect x="216" y="346" width="18" height="42" class="outline" fill="#ffffff"/>
+  <path d="M 212 388 L 219 388 L 223 383 L 227 393 L 231 388 L 238 388" class="thin" fill="none"/>
+  <rect x="216" y="400" width="18" height="35" class="outline" fill="#ffffff"/>
+  <line x1="216" y1="403.8" x2="234" y2="402.3" class="thin"/>
+  <line x1="216" y1="407.6" x2="234" y2="406.1" class="thin"/>
+  <line x1="216" y1="411.4" x2="234" y2="409.9" class="thin"/>
+  <line x1="216" y1="415.2" x2="234" y2="413.7" class="thin"/>
+  <line x1="216" y1="419" x2="234" y2="417.5" class="thin"/>
+  <line x1="216" y1="422.8" x2="234" y2="421.3" class="thin"/>
+  <line x1="216" y1="426.6" x2="234" y2="425.1" class="thin"/>
+  <line x1="216" y1="430.4" x2="234" y2="428.9" class="thin"/>
+  <rect x="203" y="400" width="44" height="7" class="outline" fill="#cbd5e1"/>
+  <rect x="207" y="410" width="36" height="22" class="outline" fill="#ffffff"/>
+  <line x1="216" y1="410" x2="216" y2="432" class="thin"/>
+  <line x1="234" y1="410" x2="234" y2="432" class="thin"/>
+  <line x1="225" y1="72" x2="225" y2="451" class="center"/>
+  <line x1="214" y1="164" x2="214" y2="176" class="ext-line"/>
+  <line x1="236" y1="164" x2="236" y2="176" class="ext-line"/>
+  <line x1="214" y1="170" x2="236" y2="170" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="183" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">C</text>
+  <line x1="201" y1="300" x2="201" y2="288" class="ext-line"/>
+  <line x1="249" y1="300" x2="249" y2="288" class="ext-line"/>
+  <line x1="201" y1="294" x2="249" y2="294" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="290" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">B</text>
+  <line x1="212" y1="320" x2="212" y2="308" class="ext-line"/>
+  <line x1="238" y1="320" x2="238" y2="308" class="ext-line"/>
+  <line x1="212" y1="314" x2="238" y2="314" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="309" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">D</text>
+  <line x1="216" y1="366" x2="216" y2="378" class="ext-line"/>
+  <line x1="234" y1="366" x2="234" y2="378" class="ext-line"/>
+  <line x1="216" y1="372" x2="234" y2="372" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="385" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">E</text>
+  <line x1="253" y1="336" x2="271" y2="336" class="ext-line"/>
+  <line x1="253" y1="346" x2="271" y2="346" class="ext-line"/>
+  <line x1="265" y1="336" x2="265" y2="346" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="271" y="345" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">F</text>
+  <line x1="238" y1="86" x2="303" y2="86" class="ext-line"/>
+  <line x1="253" y1="346" x2="303" y2="346" class="ext-line"/>
+  <line x1="297" y1="86" x2="297" y2="346" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="310" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 310 216)" class="dim-text">A</text>
+  <line x1="253" y1="346" x2="303" y2="346" class="ext-line"/>
+  <line x1="238" y1="435" x2="303" y2="435" class="ext-line"/>
+  <line x1="297" y1="346" x2="297" y2="435" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="310" y="390.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 310 390.5)" class="dim-text">X</text>
+  <polyline points="208,330 173,318 155,318" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="151" y="321" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">G</text>
+  <polyline points="231,86 280,72 298,72" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="302" y="75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">SMALL STEEL HEAD</text>
+  <text x="225" y="469" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-decoration="underline">FIG.-1 (FOR 11 KV.)</text>
+  <polygon points="654,86 652.79,86.69 651.67,87.39 650.69,88.08 649.94,88.78 649.45,89.47 649.25,90.17 649.36,90.86 649.77,91.56 650.44,92.25 651.33,92.94 652.38,93.64 653.5,94.33 654.62,95.03 655.67,95.72 656.56,96.42 657.23,97.11 657.64,97.81 657.75,98.5 657.55,99.19 657.06,99.89 656.31,100.58 655.33,101.28 654.21,101.97 653,102.67 651.79,103.36 650.67,104.06 649.69,104.75 648.94,105.44 648.45,106.14 648.25,106.83 648.36,107.53 648.77,108.22 649.44,108.92 650.33,109.61 651.38,110.31 652.5,111 653.62,111.69 654.67,112.39 655.56,113.08 656.23,113.78 656.64,114.47 656.75,115.17 656.55,115.86 656.06,116.56 655.31,117.25 654.33,117.94 653.21,118.64 652,119.33 650.79,120.03 649.67,120.72 648.69,121.42 647.94,122.11 647.45,122.81 647.25,123.5 647.36,124.19 647.77,124.89 648.44,125.58 649.33,126.28 650.38,126.97 651.5,127.67 652.62,128.36 653.67,129.06 654.56,129.75 655.23,130.44 655.64,131.14 655.75,131.83 655.55,132.53 655.06,133.22 654.31,133.92 653.33,134.61 652.21,135.31 651,136 649.79,136.69 648.67,137.39 647.69,138.08 646.94,138.78 646.45,139.47 646.25,140.17 646.36,140.86 646.77,141.56 647.44,142.25 648.33,142.94 649.38,143.64 650.5,144.33 651.62,145.03 652.67,145.72 653.56,146.42 654.23,147.11 654.64,147.81 654.75,148.5 654.55,149.19 654.06,149.89 653.31,150.58 652.33,151.28 651.21,151.97 650,152.67 648.79,153.36 647.67,154.06 646.69,154.75 645.94,155.44 645.45,156.14 645.25,156.83 645.36,157.53 645.77,158.22 646.44,158.92 647.33,159.61 648.38,160.31 649.5,161 650.62,161.69 651.67,162.39 652.56,163.08 653.23,163.78 653.64,164.47 653.75,165.17 653.55,165.86 653.06,166.56 652.31,167.25 651.33,167.94 650.21,168.64 649,169.33 647.79,170.03 646.67,170.72 645.69,171.42 644.94,172.11 644.45,172.81 644.25,173.5 644.36,174.19 644.77,174.89 645.44,175.58 646.33,176.28 647.38,176.97 648.5,177.67 649.62,178.36 650.67,179.06 651.56,179.75 652.23,180.44 652.64,181.14 652.75,181.83 652.55,182.53 652.06,183.22 651.31,183.92 650.33,184.61 649.21,185.31 648,186 646.79,186.69 645.67,187.39 644.69,188.08 643.94,188.78 643.45,189.47 643.25,190.17 643.36,190.86 643.77,191.56 644.44,192.25 645.33,192.94 646.38,193.64 647.5,194.33 648.62,195.03 649.67,195.72 650.56,196.42 651.23,197.11 651.64,197.81 651.75,198.5 651.55,199.19 651.06,199.89 650.31,200.58 649.33,201.28 648.21,201.97 647,202.67 645.79,203.36 644.67,204.06 643.69,204.75 642.94,205.44 642.45,206.14 642.25,206.83 642.36,207.53 642.77,208.22 643.44,208.92 644.33,209.61 645.38,210.31 646.5,211 647.62,211.69 648.67,212.39 649.56,213.08 650.23,213.78 650.64,214.47 650.75,215.17 650.55,215.86 650.06,216.56 649.31,217.25 648.33,217.94 647.21,218.64 646,219.33 644.79,220.03 643.67,220.72 642.69,221.42 641.94,222.11 641.45,222.81 641.25,223.5 641.36,224.19 641.77,224.89 642.44,225.58 643.33,226.28 644.38,226.97 645.5,227.67 646.62,228.36 647.67,229.06 648.56,229.75 649.23,230.44 649.64,231.14 649.75,231.83 649.55,232.53 649.06,233.22 648.31,233.92 647.33,234.61 646.21,235.31 645,236 725,236 723.79,235.31 722.67,234.61 721.69,233.92 720.94,233.22 720.45,232.53 720.25,231.83 720.36,231.14 720.77,230.44 721.44,229.75 722.33,229.06 723.38,228.36 724.5,227.67 725.62,226.97 726.67,226.28 727.56,225.58 728.23,224.89 728.64,224.19 728.75,223.5 728.55,222.81 728.06,222.11 727.31,221.42 726.33,220.72 725.21,220.03 724,219.33 722.79,218.64 721.67,217.94 720.69,217.25 719.94,216.56 719.45,215.86 719.25,215.17 719.36,214.47 719.77,213.78 720.44,213.08 721.33,212.39 722.38,211.69 723.5,211 724.62,210.31 725.67,209.61 726.56,208.92 727.23,208.22 727.64,207.53 727.75,206.83 727.55,206.14 727.06,205.44 726.31,204.75 725.33,204.06 724.21,203.36 723,202.67 721.79,201.97 720.67,201.28 719.69,200.58 718.94,199.89 718.45,199.19 718.25,198.5 718.36,197.81 718.77,197.11 719.44,196.42 720.33,195.72 721.38,195.03 722.5,194.33 723.62,193.64 724.67,192.94 725.56,192.25 726.23,191.56 726.64,190.86 726.75,190.17 726.55,189.47 726.06,188.78 725.31,188.08 724.33,187.39 723.21,186.69 722,186 720.79,185.31 719.67,184.61 718.69,183.92 717.94,183.22 717.45,182.53 717.25,181.83 717.36,181.14 717.77,180.44 718.44,179.75 719.33,179.06 720.38,178.36 721.5,177.67 722.62,176.97 723.67,176.28 724.56,175.58 725.23,174.89 725.64,174.19 725.75,173.5 725.55,172.81 725.06,172.11 724.31,171.42 723.33,170.72 722.21,170.03 721,169.33 719.79,168.64 718.67,167.94 717.69,167.25 716.94,166.56 716.45,165.86 716.25,165.17 716.36,164.47 716.77,163.78 717.44,163.08 718.33,162.39 719.38,161.69 720.5,161 721.62,160.31 722.67,159.61 723.56,158.92 724.23,158.22 724.64,157.53 724.75,156.83 724.55,156.14 724.06,155.44 723.31,154.75 722.33,154.06 721.21,153.36 720,152.67 718.79,151.97 717.67,151.28 716.69,150.58 715.94,149.89 715.45,149.19 715.25,148.5 715.36,147.81 715.77,147.11 716.44,146.42 717.33,145.72 718.38,145.03 719.5,144.33 720.62,143.64 721.67,142.94 722.56,142.25 723.23,141.56 723.64,140.86 723.75,140.17 723.55,139.47 723.06,138.78 722.31,138.08 721.33,137.39 720.21,136.69 719,136 717.79,135.31 716.67,134.61 715.69,133.92 714.94,133.22 714.45,132.53 714.25,131.83 714.36,131.14 714.77,130.44 715.44,129.75 716.33,129.06 717.38,128.36 718.5,127.67 719.62,126.97 720.67,126.28 721.56,125.58 722.23,124.89 722.64,124.19 722.75,123.5 722.55,122.81 722.06,122.11 721.31,121.42 720.33,120.72 719.21,120.03 718,119.33 716.79,118.64 715.67,117.94 714.69,117.25 713.94,116.56 713.45,115.86 713.25,115.17 713.36,114.47 713.77,113.78 714.44,113.08 715.33,112.39 716.38,111.69 717.5,111 718.62,110.31 719.67,109.61 720.56,108.92 721.23,108.22 721.64,107.53 721.75,106.83 721.55,106.14 721.06,105.44 720.31,104.75 719.33,104.06 718.21,103.36 717,102.67 715.79,101.97 714.67,101.28 713.69,100.58 712.94,99.89 712.45,99.19 712.25,98.5 712.36,97.81 712.77,97.11 713.44,96.42 714.33,95.72 715.38,95.03 716.5,94.33 717.62,93.64 718.67,92.94 719.56,92.25 720.23,91.56 720.64,90.86 720.75,90.17 720.55,89.47 720.06,88.78 719.31,88.08 718.33,87.39 717.21,86.69 716,86" class="outline" fill="#f8fafc"/>
+  <line x1="649.75" y1="90.17" x2="714.75" y2="98.5" class="thin"/>
+  <line x1="648.75" y1="106.83" x2="715.75" y2="115.17" class="thin"/>
+  <line x1="647.75" y1="123.5" x2="716.75" y2="131.83" class="thin"/>
+  <line x1="646.75" y1="140.17" x2="717.75" y2="148.5" class="thin"/>
+  <line x1="645.75" y1="156.83" x2="718.75" y2="165.17" class="thin"/>
+  <line x1="644.75" y1="173.5" x2="719.75" y2="181.83" class="thin"/>
+  <line x1="643.75" y1="190.17" x2="720.75" y2="198.5" class="thin"/>
+  <line x1="642.75" y1="206.83" x2="721.75" y2="215.17" class="thin"/>
+  <line x1="641.75" y1="223.5" x2="722.75" y2="231.83" class="thin"/>
+  <polygon points="645,236 725,236 718.6,252 651.4,252" class="outline" fill="url(#hatch-steel)"/>
+  <line x1="685" y1="70" x2="685" y2="262" class="center"/>
+  <line x1="654" y1="82" x2="654" y2="64" class="ext-line"/>
+  <line x1="716" y1="82" x2="716" y2="64" class="ext-line"/>
+  <line x1="654" y1="70" x2="716" y2="70" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="685" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">18.29 φ</text>
+  <line x1="645" y1="258" x2="645" y2="276" class="ext-line"/>
+  <line x1="725" y1="258" x2="725" y2="276" class="ext-line"/>
+  <line x1="645" y1="270" x2="725" y2="270" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="685" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">23.37 φ</text>
+  <line x1="720" y1="86" x2="759" y2="86" class="ext-line"/>
+  <line x1="729" y1="236" x2="759" y2="236" class="ext-line"/>
+  <line x1="753" y1="86" x2="753" y2="236" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="766" y="161" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 766 161)" class="dim-text">44</text>
+  <line x1="650" y1="90.17" x2="622" y2="90.17" class="ext-line"/>
+  <line x1="650" y1="106.83" x2="622" y2="106.83" class="ext-line"/>
+  <line x1="628" y1="90.17" x2="628" y2="106.83" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="623" y="98.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 623 98.5)" class="dim-text">5.08</text>
+  <polyline points="650,158 608,153.5 590,153.5" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="586" y="156.5" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">1.57</text>
+  <polyline points="652,197 608,200 590,200" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="586" y="203" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">1.27 R</text>
+  <text x="725" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-decoration="underline">DETAILS OF SMALL STEEL HEAD (IS:2486 PART-II 1974)  [REF. S]</text>
+  <text x="420" y="316" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">DETAILS OF FIG.-1</text>
+  <rect x="420" y="322" width="598" height="32.4" class="outline" fill="#f1f5f9"/>
+  <text x="472.5" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">MIN. FAILING LOAD</text>
+  <text x="472.5" y="346.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">(KN)</text>
+  <line x1="525" y1="322" x2="525" y2="354.4" class="thin"/>
+  <text x="567.5" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">REF.</text>
+  <line x1="610" y1="322" x2="610" y2="354.4" class="thin"/>
+  <text x="634" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">A</text>
+  <line x1="658" y1="322" x2="658" y2="354.4" class="thin"/>
+  <text x="682" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">B</text>
+  <line x1="706" y1="322" x2="706" y2="354.4" class="thin"/>
+  <text x="730" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">C</text>
+  <line x1="754" y1="322" x2="754" y2="354.4" class="thin"/>
+  <text x="778" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">D</text>
+  <line x1="802" y1="322" x2="802" y2="354.4" class="thin"/>
+  <text x="826" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">E</text>
+  <line x1="850" y1="322" x2="850" y2="354.4" class="thin"/>
+  <text x="874" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">F</text>
+  <line x1="898" y1="322" x2="898" y2="354.4" class="thin"/>
+  <text x="922" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">G</text>
+  <line x1="946" y1="322" x2="946" y2="354.4" class="thin"/>
+  <text x="982" y="334.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">X</text>
+  <rect x="420" y="354.4" width="598" height="21" class="thin" fill="#ffffff"/>
+  <text x="472.5" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">5  (P)</text>
+  <line x1="525" y1="354.4" x2="525" y2="375.4" class="thin"/>
+  <text x="567.5" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">S165P</text>
+  <line x1="610" y1="354.4" x2="610" y2="375.4" class="thin"/>
+  <text x="634" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">165</text>
+  <line x1="658" y1="354.4" x2="658" y2="375.4" class="thin"/>
+  <text x="682" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">40</text>
+  <line x1="706" y1="354.4" x2="706" y2="375.4" class="thin"/>
+  <text x="730" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">24</text>
+  <line x1="754" y1="354.4" x2="754" y2="375.4" class="thin"/>
+  <text x="778" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">25</text>
+  <line x1="802" y1="354.4" x2="802" y2="375.4" class="thin"/>
+  <text x="826" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">20</text>
+  <line x1="850" y1="354.4" x2="850" y2="375.4" class="thin"/>
+  <text x="874" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">5</text>
+  <line x1="898" y1="354.4" x2="898" y2="375.4" class="thin"/>
+  <text x="922" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">12</text>
+  <line x1="946" y1="354.4" x2="946" y2="375.4" class="thin"/>
+  <text x="982" y="367.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">50 OR 150</text>
+  <rect x="420" y="375.4" width="598" height="21" class="thin" fill="#f8fafc"/>
+  <text x="472.5" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">10 (N)</text>
+  <line x1="525" y1="375.4" x2="525" y2="396.4" class="thin"/>
+  <text x="567.5" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">S165N</text>
+  <line x1="610" y1="375.4" x2="610" y2="396.4" class="thin"/>
+  <text x="634" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">165</text>
+  <line x1="658" y1="375.4" x2="658" y2="396.4" class="thin"/>
+  <text x="682" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">45</text>
+  <line x1="706" y1="375.4" x2="706" y2="396.4" class="thin"/>
+  <text x="730" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">24</text>
+  <line x1="754" y1="375.4" x2="754" y2="396.4" class="thin"/>
+  <text x="778" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">32</text>
+  <line x1="802" y1="375.4" x2="802" y2="396.4" class="thin"/>
+  <text x="826" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">20</text>
+  <line x1="850" y1="375.4" x2="850" y2="396.4" class="thin"/>
+  <text x="874" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">6</text>
+  <line x1="898" y1="375.4" x2="898" y2="396.4" class="thin"/>
+  <text x="922" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">12</text>
+  <line x1="946" y1="375.4" x2="946" y2="396.4" class="thin"/>
+  <text x="982" y="388.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">50 OR 150</text>
+  <rect x="420" y="322" width="598" height="74.4" class="outline" fill="none"/>
+  <line x1="55" y1="505" x2="1075" y2="505" class="thin"/>
+  <polygon points="214,550 236,550 240,598 210,598" class="hidden" fill="none"/>
+  <line x1="214" y1="550" x2="236" y2="550" class="outline"/>
+  <rect x="214" y="598" width="22" height="75" class="outline" fill="#f8fafc"/>
+  <path d="M 210 673 L 219 673 L 223 668 L 227 678 L 231 673 L 240 673" class="thin" fill="none"/>
+  <path d="M 204 708 L 219 708 L 223 703 L 227 713 L 231 708 L 246 708" class="thin" fill="none"/>
+  <polygon points="208,708 242,708 242,819 254,835 254,845 196,845 196,835 208,819" class="outline" fill="#f8fafc"/>
+  <rect x="214" y="845" width="22" height="42" class="outline" fill="#ffffff"/>
+  <path d="M 210 887 L 219 887 L 223 882 L 227 892 L 231 887 L 240 887" class="thin" fill="none"/>
+  <rect x="214" y="899" width="22" height="35" class="outline" fill="#ffffff"/>
+  <line x1="214" y1="902.8" x2="236" y2="901.3" class="thin"/>
+  <line x1="214" y1="906.6" x2="236" y2="905.1" class="thin"/>
+  <line x1="214" y1="910.4" x2="236" y2="908.9" class="thin"/>
+  <line x1="214" y1="914.2" x2="236" y2="912.7" class="thin"/>
+  <line x1="214" y1="918" x2="236" y2="916.5" class="thin"/>
+  <line x1="214" y1="921.8" x2="236" y2="920.3" class="thin"/>
+  <line x1="214" y1="925.6" x2="236" y2="924.1" class="thin"/>
+  <line x1="214" y1="929.4" x2="236" y2="927.9" class="thin"/>
+  <rect x="203" y="899" width="44" height="7" class="outline" fill="#cbd5e1"/>
+  <rect x="207" y="909" width="36" height="22" class="outline" fill="#ffffff"/>
+  <line x1="216" y1="909" x2="216" y2="931" class="thin"/>
+  <line x1="234" y1="909" x2="234" y2="931" class="thin"/>
+  <line x1="225" y1="536" x2="225" y2="950" class="center"/>
+  <line x1="214" y1="628" x2="214" y2="640" class="ext-line"/>
+  <line x1="236" y1="628" x2="236" y2="640" class="ext-line"/>
+  <line x1="214" y1="634" x2="236" y2="634" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="647" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">C</text>
+  <line x1="196" y1="799" x2="196" y2="787" class="ext-line"/>
+  <line x1="254" y1="799" x2="254" y2="787" class="ext-line"/>
+  <line x1="196" y1="793" x2="254" y2="793" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="789" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">B</text>
+  <line x1="208" y1="819" x2="208" y2="807" class="ext-line"/>
+  <line x1="242" y1="819" x2="242" y2="807" class="ext-line"/>
+  <line x1="208" y1="813" x2="242" y2="813" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="808" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">D</text>
+  <line x1="214" y1="865" x2="214" y2="877" class="ext-line"/>
+  <line x1="236" y1="865" x2="236" y2="877" class="ext-line"/>
+  <line x1="214" y1="871" x2="236" y2="871" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="225" y="884" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">E</text>
+  <line x1="258" y1="835" x2="276" y2="835" class="ext-line"/>
+  <line x1="258" y1="845" x2="276" y2="845" class="ext-line"/>
+  <line x1="270" y1="835" x2="270" y2="845" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="276" y="844" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">F</text>
+  <line x1="240" y1="550" x2="308" y2="550" class="ext-line"/>
+  <line x1="258" y1="845" x2="308" y2="845" class="ext-line"/>
+  <line x1="302" y1="550" x2="302" y2="845" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="315" y="697.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 315 697.5)" class="dim-text">A</text>
+  <line x1="258" y1="845" x2="308" y2="845" class="ext-line"/>
+  <line x1="240" y1="934" x2="308" y2="934" class="ext-line"/>
+  <line x1="302" y1="845" x2="302" y2="934" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="315" y="889.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 315 889.5)" class="dim-text">X</text>
+  <polyline points="204,829 173,817 155,817" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="151" y="820" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">G</text>
+  <polyline points="231,550 280,536 298,536" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="302" y="539" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">LARGE STEEL HEAD</text>
+  <text x="225" y="968" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-decoration="underline">FIG.-2 (FOR 33 KV.)</text>
+  <polygon points="646,548 644.8,548.86 643.68,549.72 642.71,550.58 641.96,551.44 641.47,552.3 641.28,553.16 641.4,554.02 641.81,554.88 642.49,555.73 643.39,556.59 644.43,557.45 645.56,558.31 646.69,559.17 647.74,560.03 648.64,560.89 649.31,561.75 649.73,562.61 649.84,563.47 649.65,564.33 649.17,565.19 648.42,566.05 647.45,566.91 646.33,567.77 645.12,568.62 643.92,569.48 642.8,570.34 641.83,571.2 641.08,572.06 640.6,572.92 640.41,573.78 640.52,574.64 640.94,575.5 641.61,576.36 642.51,577.22 643.56,578.08 644.69,578.94 645.82,579.8 646.86,580.66 647.76,581.52 648.44,582.38 648.85,583.23 648.97,584.09 648.78,584.95 648.29,585.81 647.54,586.67 646.57,587.53 645.45,588.39 644.25,589.25 643.05,590.11 641.93,590.97 640.96,591.83 640.21,592.69 639.72,593.55 639.53,594.41 639.65,595.27 640.06,596.12 640.74,596.98 641.64,597.84 642.68,598.7 643.81,599.56 644.94,600.42 645.99,601.28 646.89,602.14 647.56,603 647.98,603.86 648.09,604.72 647.9,605.58 647.42,606.44 646.67,607.3 645.7,608.16 644.58,609.02 643.38,609.88 642.17,610.73 641.05,611.59 640.08,612.45 639.33,613.31 638.85,614.17 638.66,615.03 638.77,615.89 639.19,616.75 639.86,617.61 640.76,618.47 641.81,619.33 642.94,620.19 644.07,621.05 645.11,621.91 646.01,622.77 646.69,623.62 647.1,624.48 647.22,625.34 647.03,626.2 646.54,627.06 645.79,627.92 644.82,628.78 643.7,629.64 642.5,630.5 641.3,631.36 640.18,632.22 639.21,633.08 638.46,633.94 637.97,634.8 637.78,635.66 637.9,636.52 638.31,637.38 638.99,638.23 639.89,639.09 640.93,639.95 642.06,640.81 643.19,641.67 644.24,642.53 645.14,643.39 645.81,644.25 646.23,645.11 646.34,645.97 646.15,646.83 645.67,647.69 644.92,648.55 643.95,649.41 642.83,650.27 641.62,651.12 640.42,651.98 639.3,652.84 638.33,653.7 637.58,654.56 637.1,655.42 636.91,656.28 637.02,657.14 637.44,658 638.11,658.86 639.01,659.72 640.06,660.58 641.19,661.44 642.32,662.3 643.36,663.16 644.26,664.02 644.94,664.88 645.35,665.73 645.47,666.59 645.28,667.45 644.79,668.31 644.04,669.17 643.07,670.03 641.95,670.89 640.75,671.75 639.55,672.61 638.43,673.47 637.46,674.33 636.71,675.19 636.22,676.05 636.03,676.91 636.15,677.77 636.56,678.62 637.24,679.48 638.14,680.34 639.18,681.2 640.31,682.06 641.44,682.92 642.49,683.78 643.39,684.64 644.06,685.5 644.48,686.36 644.59,687.22 644.4,688.08 643.92,688.94 643.17,689.8 642.2,690.66 641.08,691.52 639.88,692.38 638.67,693.23 637.55,694.09 636.58,694.95 635.83,695.81 635.35,696.67 635.16,697.53 635.27,698.39 635.69,699.25 636.36,700.11 637.26,700.97 638.31,701.83 639.44,702.69 640.57,703.55 641.61,704.41 642.51,705.27 643.19,706.12 643.6,706.98 643.72,707.84 643.53,708.7 643.04,709.56 642.29,710.42 641.32,711.28 640.2,712.14 639,713 731,713 729.8,712.14 728.68,711.28 727.71,710.42 726.96,709.56 726.47,708.7 726.28,707.84 726.4,706.98 726.81,706.12 727.49,705.27 728.39,704.41 729.43,703.55 730.56,702.69 731.69,701.83 732.74,700.97 733.64,700.11 734.31,699.25 734.73,698.39 734.84,697.53 734.65,696.67 734.17,695.81 733.42,694.95 732.45,694.09 731.33,693.23 730.12,692.38 728.92,691.52 727.8,690.66 726.83,689.8 726.08,688.94 725.6,688.08 725.41,687.22 725.52,686.36 725.94,685.5 726.61,684.64 727.51,683.78 728.56,682.92 729.69,682.06 730.82,681.2 731.86,680.34 732.76,679.48 733.44,678.62 733.85,677.77 733.97,676.91 733.78,676.05 733.29,675.19 732.54,674.33 731.57,673.47 730.45,672.61 729.25,671.75 728.05,670.89 726.93,670.03 725.96,669.17 725.21,668.31 724.72,667.45 724.53,666.59 724.65,665.73 725.06,664.88 725.74,664.02 726.64,663.16 727.68,662.3 728.81,661.44 729.94,660.58 730.99,659.72 731.89,658.86 732.56,658 732.98,657.14 733.09,656.28 732.9,655.42 732.42,654.56 731.67,653.7 730.7,652.84 729.58,651.98 728.38,651.12 727.17,650.27 726.05,649.41 725.08,648.55 724.33,647.69 723.85,646.83 723.66,645.97 723.77,645.11 724.19,644.25 724.86,643.39 725.76,642.53 726.81,641.67 727.94,640.81 729.07,639.95 730.11,639.09 731.01,638.23 731.69,637.38 732.1,636.52 732.22,635.66 732.03,634.8 731.54,633.94 730.79,633.08 729.82,632.22 728.7,631.36 727.5,630.5 726.3,629.64 725.18,628.78 724.21,627.92 723.46,627.06 722.97,626.2 722.78,625.34 722.9,624.48 723.31,623.62 723.99,622.77 724.89,621.91 725.93,621.05 727.06,620.19 728.19,619.33 729.24,618.47 730.14,617.61 730.81,616.75 731.23,615.89 731.34,615.03 731.15,614.17 730.67,613.31 729.92,612.45 728.95,611.59 727.83,610.73 726.62,609.88 725.42,609.02 724.3,608.16 723.33,607.3 722.58,606.44 722.1,605.58 721.91,604.72 722.02,603.86 722.44,603 723.11,602.14 724.01,601.28 725.06,600.42 726.19,599.56 727.32,598.7 728.36,597.84 729.26,596.98 729.94,596.12 730.35,595.27 730.47,594.41 730.28,593.55 729.79,592.69 729.04,591.83 728.07,590.97 726.95,590.11 725.75,589.25 724.55,588.39 723.43,587.53 722.46,586.67 721.71,585.81 721.22,584.95 721.03,584.09 721.15,583.23 721.56,582.38 722.24,581.52 723.14,580.66 724.18,579.8 725.31,578.94 726.44,578.08 727.49,577.22 728.39,576.36 729.06,575.5 729.48,574.64 729.59,573.78 729.4,572.92 728.92,572.06 728.17,571.2 727.2,570.34 726.08,569.48 724.88,568.62 723.67,567.77 722.55,566.91 721.58,566.05 720.83,565.19 720.35,564.33 720.16,563.47 720.27,562.61 720.69,561.75 721.36,560.89 722.26,560.03 723.31,559.17 724.44,558.31 725.57,557.45 726.61,556.59 727.51,555.73 728.19,554.88 728.6,554.02 728.72,553.16 728.53,552.3 728.04,551.44 727.29,550.58 726.32,549.72 725.2,548.86 724,548" class="outline" fill="#f8fafc"/>
+  <line x1="641.78" y1="553.16" x2="722.66" y2="563.47" class="thin"/>
+  <line x1="640.91" y1="573.78" x2="723.53" y2="584.09" class="thin"/>
+  <line x1="640.03" y1="594.41" x2="724.41" y2="604.72" class="thin"/>
+  <line x1="639.16" y1="615.03" x2="725.28" y2="625.34" class="thin"/>
+  <line x1="638.28" y1="635.66" x2="726.16" y2="645.97" class="thin"/>
+  <line x1="637.41" y1="656.28" x2="727.03" y2="666.59" class="thin"/>
+  <line x1="636.53" y1="676.91" x2="727.91" y2="687.22" class="thin"/>
+  <line x1="635.66" y1="697.53" x2="728.78" y2="707.84" class="thin"/>
+  <polygon points="639,713 731,713 723.64,729 646.36,729" class="outline" fill="url(#hatch-steel)"/>
+  <line x1="685" y1="532" x2="685" y2="739" class="center"/>
+  <line x1="646" y1="544" x2="646" y2="526" class="ext-line"/>
+  <line x1="724" y1="544" x2="724" y2="526" class="ext-line"/>
+  <line x1="646" y1="532" x2="724" y2="532" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="685" y="528" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">27.78 φ</text>
+  <line x1="639" y1="735" x2="639" y2="753" class="ext-line"/>
+  <line x1="731" y1="735" x2="731" y2="753" class="ext-line"/>
+  <line x1="639" y1="747" x2="731" y2="747" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="685" y="759" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">30.96 φ</text>
+  <line x1="728" y1="548" x2="765" y2="548" class="ext-line"/>
+  <line x1="735" y1="713" x2="765" y2="713" class="ext-line"/>
+  <line x1="759" y1="548" x2="759" y2="713" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="772" y="630.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 772 630.5)" class="dim-text">47</text>
+  <line x1="642" y1="553.16" x2="614" y2="553.16" class="ext-line"/>
+  <line x1="642" y1="573.78" x2="614" y2="573.78" class="ext-line"/>
+  <line x1="620" y1="553.16" x2="620" y2="573.78" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="615" y="563.47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" transform="rotate(-90 615 563.47)" class="dim-text-flag">6.00*</text>
+  <polyline points="642,627.2 600,622.25 582,622.25" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="578" y="625.25" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">2.29</text>
+  <polyline points="644,670.1 600,673.4 582,673.4" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="578" y="676.4" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">1.50 R</text>
+  <text x="725" y="768" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-decoration="underline">DETAILS OF LARGE STEEL HEAD (IS:2486 PART-II 1974)  [REF. L]</text>
+  <text x="420" y="790" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">DETAILS OF FIG.-2</text>
+  <rect x="420" y="796" width="598" height="32.4" class="outline" fill="#f1f5f9"/>
+  <text x="472.5" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">MIN. FAILING LOAD</text>
+  <text x="472.5" y="820.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">(KN)</text>
+  <line x1="525" y1="796" x2="525" y2="828.4" class="thin"/>
+  <text x="567.5" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">REF.</text>
+  <line x1="610" y1="796" x2="610" y2="828.4" class="thin"/>
+  <text x="634" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">A</text>
+  <line x1="658" y1="796" x2="658" y2="828.4" class="thin"/>
+  <text x="682" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">B</text>
+  <line x1="706" y1="796" x2="706" y2="828.4" class="thin"/>
+  <text x="730" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">C</text>
+  <line x1="754" y1="796" x2="754" y2="828.4" class="thin"/>
+  <text x="778" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">D</text>
+  <line x1="802" y1="796" x2="802" y2="828.4" class="thin"/>
+  <text x="826" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">E</text>
+  <line x1="850" y1="796" x2="850" y2="828.4" class="thin"/>
+  <text x="874" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">F</text>
+  <line x1="898" y1="796" x2="898" y2="828.4" class="thin"/>
+  <text x="922" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">G</text>
+  <line x1="946" y1="796" x2="946" y2="828.4" class="thin"/>
+  <text x="982" y="808.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">X</text>
+  <rect x="420" y="828.4" width="598" height="21" class="thin" fill="#ffffff"/>
+  <text x="472.5" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">5  (P)</text>
+  <line x1="525" y1="828.4" x2="525" y2="849.4" class="thin"/>
+  <text x="567.5" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">L300P</text>
+  <line x1="610" y1="828.4" x2="610" y2="849.4" class="thin"/>
+  <text x="634" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">300</text>
+  <line x1="658" y1="828.4" x2="658" y2="849.4" class="thin"/>
+  <text x="682" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">50</text>
+  <line x1="706" y1="828.4" x2="706" y2="849.4" class="thin"/>
+  <text x="730" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">24</text>
+  <line x1="754" y1="828.4" x2="754" y2="849.4" class="thin"/>
+  <text x="778" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">35</text>
+  <line x1="802" y1="828.4" x2="802" y2="849.4" class="thin"/>
+  <text x="826" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">24</text>
+  <line x1="850" y1="828.4" x2="850" y2="849.4" class="thin"/>
+  <text x="874" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">6</text>
+  <line x1="898" y1="828.4" x2="898" y2="849.4" class="thin"/>
+  <text x="922" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">12</text>
+  <line x1="946" y1="828.4" x2="946" y2="849.4" class="thin"/>
+  <text x="982" y="841.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">50 OR 150</text>
+  <rect x="420" y="849.4" width="598" height="21" class="thin" fill="#f8fafc"/>
+  <text x="472.5" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">10 (N)</text>
+  <line x1="525" y1="849.4" x2="525" y2="870.4" class="thin"/>
+  <text x="567.5" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">L300N</text>
+  <line x1="610" y1="849.4" x2="610" y2="870.4" class="thin"/>
+  <text x="634" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">300</text>
+  <line x1="658" y1="849.4" x2="658" y2="870.4" class="thin"/>
+  <text x="682" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">67</text>
+  <line x1="706" y1="849.4" x2="706" y2="870.4" class="thin"/>
+  <text x="730" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">27</text>
+  <line x1="754" y1="849.4" x2="754" y2="870.4" class="thin"/>
+  <text x="778" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">44</text>
+  <line x1="802" y1="849.4" x2="802" y2="870.4" class="thin"/>
+  <text x="826" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">24</text>
+  <line x1="850" y1="849.4" x2="850" y2="870.4" class="thin"/>
+  <text x="874" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">6</text>
+  <line x1="898" y1="849.4" x2="898" y2="870.4" class="thin"/>
+  <text x="922" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">12</text>
+  <line x1="946" y1="849.4" x2="946" y2="870.4" class="thin"/>
+  <text x="982" y="862.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0f172a">50 OR 150</text>
+  <rect x="420" y="796" width="598" height="74.4" class="outline" fill="none"/>
+  <rect x="60" y="1000" width="1010" height="139.5" class="dim-flag" fill="#fffbeb" rx="4"/>
+  <rect x="60" y="1000" width="1010" height="22" class="dim-flag" fill="#fef3c7" rx="4"/>
+  <text x="68" y="1015" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#92400e">CONSISTENCY AUDIT FLAGS (GEOMETRY CORRECTED IN SVG)</text>
+  <text x="68" y="1035" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[1] Low (Typographical Errors): Table captions print 'DETAIL'S OF FIG-1' and 'DETAIL'S OF FIG-2' (erroneous apostrophe); Note 1 prints 'ISTO' (missing space), Note 2 prints 'PREFEERED', Note 3</text>
+  <text x="68" y="1047.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">prints 'PRESURE'. (Printed: DETAIL'S; ISTO; PREFEERED; PRESURE -&gt; Corrected: DETAILS; IS TO; PREFERRED; PRESSURE)</text>
+  <text x="68" y="1062.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[2] Medium (Cross-Reference &amp; Thread Pitch Check): Page 16 (RE/LF/32) calls these figures 'FIG.-A' &amp; 'FIG.-B' instead of 'FIG.-1' &amp; 'FIG.-2'. Also Large Steel Head pitch is printed '6.00' mm</text>
+  <text x="68" y="1075" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">whereas IS:2486 Part-II (1974) specifies 4 TPI = 6.35 mm (27.78 = 1-3/32", 30.96 = 1-7/32"). (Printed: Large Steel Head pitch 6.00; RE/LF/32 calls Fig. A/B -&gt; Corrected: Preserved printed 6.00</text>
+  <text x="68" y="1087.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">(IS:2486 nominal 6.35 mm / 4 TPI) and noted RE/LF/32 Fig.1/2 cross-ref.)</text>
+  <text x="68" y="1102.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[3] Low (Head Neck &amp; Fillet Geometry): In L300P/L300N, neck dia C (24/27 mm) is smaller than Large Steel Head base dia (30.96 mm), indicating a lead-alloy/stepped head seated over neck C; fillet</text>
+  <text x="68" y="1115" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">G=12R exceeds radial flange step (B-D)/2 = 7.5 mm (S165P) so arc meets flange chamfer. (Printed: C=24/27 vs Head 30.96 dia; G=12 vs (B-D)/2 = 6.5..11.5 -&gt; Corrected: Modeled stepped steel/lead head</text>
+  <text x="68" y="1127.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">profile above C and smooth G=12R transition fillet.)</text>
+  <text x="60" y="1225" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTES:</text>
+  <text x="60" y="1241" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">1. SPRING WASHER IS TO BE USED FOR STEEL CROSS-ARM AND FLAT WASHER FOR WOODEN CROSS-ARM.</text>
+  <text x="60" y="1256.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">2. "X" MAY VARY FROM 50 TO 150 MM. FOR GENERAL USE IN STEEL &amp; WOODEN CROSS-ARM, 150 MM FOR "X" IS</text>
+  <text x="60" y="1270.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">PREFERRED.</text>
+  <text x="60" y="1286.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">3. SELECTION OF FAILING LOAD MAY BE MADE ON BASIS OF LINE DEVIATION, WIND PRESSURE &amp; CONDUCTOR SIZE.</text>
+  <text x="60" y="1302.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">4. ALL DIMENSIONS ARE IN MM.   5. FIG.-1 IS SUITABLE FOR 11 KV &amp; FIG.-2 FOR 33 KV.</text>
+  <text x="60" y="1318" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">6. DIMENSION 'X' TO BE 150 MM (SCREWED 100 MM) OR 50 MM (SCREWED 45 MM).</text>
+  <text x="60" y="1333.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="normal" fill="#1e293b">7. REPRODUCED FROM DRG. NO. RE/LF/33 DT. 4.3.83 WITH REVISIONS.</text>
+  <text x="1091" y="1381" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-decoration="underline">ALL DIMENSIONS ARE IN MM.</text>
+  <text x="643" y="1552" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: THIS DRAWING REPRODUCED FROM DRG. NO. RE/LF/33 DATED 4.3.83 WITH REVISIONS.</text>
+  <rect x="655" y="1389" width="440" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="655" y1="1423" x2="1095" y2="1423" class="outline"/>
+  <text x="875" y="1403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="875" y="1416" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="655" y1="1443" x2="1095" y2="1443" class="outline"/>
+  <text x="875" y="1437" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. HQ.</text>
+  <line x1="655" y1="1505" x2="1095" y2="1505" class="outline"/>
+  <text x="875" y="1465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">PIN FOR 33 &amp; 11 KV. PIN TYPE INSULATOR</text>
+  <line x1="919" y1="1505" x2="919" y2="1564" class="outline"/>
+  <line x1="655" y1="1519.75" x2="919" y2="1519.75" class="thin"/>
+  <line x1="655" y1="1534.5" x2="919" y2="1534.5" class="thin"/>
+  <line x1="655" y1="1549.25" x2="919" y2="1549.25" class="thin"/>
+  <text x="661" y="1516" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="661" y="1530.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="661" y="1545.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : -</text>
+  <text x="661" y="1560.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : N.T.S.</text>
+  <line x1="919" y1="1543.35" x2="1095" y2="1543.35" class="outline"/>
+  <text x="1007" y="1518" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1007" y="1535" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/LF/33</text>
+  <text x="925" y="1557.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 23-10-90</text>
+</svg>

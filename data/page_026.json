@@ -1,0 +1,98 @@
+{
+  "page": 26,
+  "index_sl": "26",
+  "drg_no": "RE/LF/50",
+  "title": "GENERAL ARRANGEMENT OF M.S. ANGLE IRON BRACKET FOR DRAWING 3 PH. 4 WIRE (PMEN) L.T. O.H. LINE ON 8 M. P.C.C. POLE",
+  "index_title": "M.S. Bracket for L.T. Line on P.C.C. Pole",
+  "scale": "Fig.1 & 2 ~ 1:10; Clamp Detail ~ 1:3",
+  "units": "mm",
+  "date": "2.11.89",
+  "reproduced_from": "THIS DRAWING SUPERSEDES DRG. NO. RE/LF/50 DT. 13.12.85.",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_001.jpg",
+  "svg_file": "SVG/026_RE-LF-50.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1-1",
+      "item_name": "M.S. Angle Bracket (Fig. 1 - Village Electrification + Street Light)",
+      "specification": "65 x 65 x 6 mm M.S. Angle, 1200 mm long; 5 holes (50/250/250/250/250/150) & 2 clamp holes (700/400/100)",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/50",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-1",
+      "item_name": "M.S. Angle Bracket (Fig. 2 - Cross-Country Pump Set Line)",
+      "specification": "65 x 65 x 6 mm M.S. Angle, 1050 mm long; 4 holes (75/300/300/300/75) & 2 clamp holes (225/600/225)",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/50",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "X/Y/Z",
+      "item_name": "M.S. Pole Clamp (2-Piece Flat Strap)",
+      "specification": "50 x 6 mm M.S. flat, 20 mm dia holes; Pos X (A=152, B=155), Pos Y (A=158, B=160), Pos Z (A=162, B=165)",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Sets/Pole",
+      "ref_drg": "RE/LF/50",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "D-Clamp",
+      "item_name": "D-Iron Clamps (for L.T. Shackle Insulators)",
+      "specification": "Standard L.T. D-iron clamp mounted at 250 mm c/c (Fig.1: 5 Nos.) or 300 mm c/c (Fig.2: 4 Nos.)",
+      "material": "Galvanised Mild Steel",
+      "qty": "5 (Fig.1) / 4 (Fig.2)",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/50",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fasteners",
+      "item_name": "M.S. Hex. Standard Bolt & Nut",
+      "specification": "18 mm dia M.S. hex bolt & nut for 20 mm dia clamp holes",
+      "material": "Mild Steel",
+      "qty": "4",
+      "unit": "Nos./Pole",
+      "ref_drg": "RE/LF/50",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-026-1",
+      "category": "Spelling / Typos",
+      "severity": "Low",
+      "summary": "Multiple spelling errors on sheet: 'SUPERSEEDES' (bottom note), 'CONTRY' (Note 2), and 'CLEARENCE' (Note 5).",
+      "printed": "SUPERSEEDES; CROSS CONTRY LINE; GROUND CLEARENCE",
+      "corrected": "SUPERSEDES; CROSS COUNTRY LINE; GROUND CLEARANCE",
+      "action_in_svg": "Corrected spelling in notes and supersession text."
+    },
+    {
+      "id": "INC-026-2",
+      "category": "Geometry / Reference Clarification",
+      "severity": "Low",
+      "summary": "Left-side '50' mm dimension above pole top refers to the adjacent D-iron clamp (6550 mm above G.L. assuming 1500 mm burial of 8000 mm pole), NOT the bracket top (7100 mm in Fig. 1; 6625 mm in Fig. 2). 'FROM G.L. 6050' (Fig. 1) and '5650' (Fig. 2) measure to the lowest D-iron clamp.",
+      "printed": "50 above pole top; FROM G.L. 6050 / 5650",
+      "corrected": "Modeled exact 1500 mm burial (6500 mm above G.L.): Fig.1 bottom D-iron = 6050 mm, top of bracket = 7100 mm; Fig.2 bottom D-iron = 5650 mm, top of bracket = 6625 mm.",
+      "action_in_svg": "Drawn to exact proportional 1:10 geometry with clear extension lines."
+    },
+    {
+      "id": "INC-026-3",
+      "category": "Title vs Index Mismatch",
+      "severity": "Low",
+      "summary": "Sheet title specifies 'GENERAL ARRANGEMENT OF M.S. ANGLE IRON BRACKET FOR DRAWING 3 PH. 4 WIRE (PMEN) LT. OH. LINE ON 8 M. P.C.C. POLE', whereas Index states 'M.S. Bracket for L.T. Line on P.C.C. Pole'.",
+      "printed": "Sheet: ... (PMEN) LT. OH. LINE ON 8 M. P.C.C. POLE",
+      "corrected": "Preserved full drawing title and noted Index title in metadata.",
+      "action_in_svg": "Retained full descriptive title in title block."
+    }
+  ],
+  "notes": [
+    "Supersedes Drg. No. RE/LF/50 dt. 13.12.85."
+  ]
+}

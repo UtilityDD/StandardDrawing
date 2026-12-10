@@ -1,0 +1,84 @@
+{
+  "page": 39,
+  "index_sl": "39",
+  "drg_no": "RE/HT/50/1",
+  "title": "INDIAN RAILWAY RAILS R-105",
+  "index_title": "Indian Railway Rails R-105",
+  "scale": "1:1",
+  "units": "ALL DIMENSIONS ARE IN mm.",
+  "date": "23.8.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/50/1 DT. 31.7.79 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._045.jpg",
+  "svg_file": "SVG/039_RE-HT-50-1.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PRINCIPAL DIMENSIONS (AS PRINTED ON DRAWING)",
+      "headers": [
+        "ITEM",
+        "VALUE (mm)"
+      ],
+      "rows": [
+        [
+          "Overall width of rail head (top)",
+          "67"
+        ],
+        [
+          "Head width at centre",
+          "18.0"
+        ],
+        [
+          "Head height",
+          "38.92"
+        ],
+        [
+          "Overall rail height",
+          "156"
+        ],
+        [
+          "Web thickness at centre",
+          "15.5"
+        ],
+        [
+          "Overall width of base",
+          "136"
+        ],
+        [
+          "Base (foot) thickness at edge",
+          "9"
+        ],
+        [
+          "Foot step thickness",
+          "13"
+        ],
+        [
+          "Bolt hole diameter",
+          "32 dia"
+        ],
+        [
+          "Bolt hole pitch",
+          "166"
+        ],
+        [
+          "Bolt hole end distance",
+          "80"
+        ],
+        [
+          "Bolt hole centre to edge",
+          "66.5"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "1. AREA OF SECTION = 66.18 cm^2.",
+    "2. MOMENT OF INERTIA (H.A.) I = 2158.00 cm^4.",
+    "3. SECTION MODULUS (H.A.) Z = 268.5 cm^3.",
+    "4. YIELD STRESS: MIN. TENSILE STRENGTH 72 KG/SQ.MM MIN.; ELONGATION 14 %.",
+    "5. THIS DRG. IS REPRODUCED FROM DRG. NO. RE/HT/50/1 DT. 31.7.79 WITH REVISIONS.",
+    "CALCULATED WEIGHT: 51.89 KG PER METRE (104.6 LB PER YARD).",
+    "TRACED FROM ROLL PASS DESIGN BUREAU, BHILAI STEEL PLANT, DRG NO. RS 75005."
+  ]
+}

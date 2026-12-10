@@ -1,0 +1,60 @@
+{
+  "page": 5,
+  "index_sl": "5",
+  "drg_no": "RE/LF/11",
+  "title": "DETAILS OF WOOD POLE SUPPORT AND FITTING FOR 33 K.V. & 11 K.V. LINE",
+  "index_title": "Stay Clamp & Eye-Bolt For Wood Pole",
+  "scale": "3/8\" = 1'-0\"",
+  "units": "inch",
+  "date": "2.7.90",
+  "reproduced_from": "RE/LF/11 DATED 5.6.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._024.jpg",
+  "svg_file": "SVG/005_RE-LF-11.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "M.S. Stay Clamp (2 halves)",
+      "specification": "2-1/2\" x 3/8\" M.S. flat formed for 6\" dia. wood pole, 8-1/2\" bolt c/c, 10-1/2\" overall",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/11",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.1-B",
+      "item_name": "Hex Bolts, Nuts & Std. Washers",
+      "specification": "3/4\" dia. x 3-1/2\" long hex bolt & nut with 1 std. washer",
+      "material": "Galvanised Mild Steel",
+      "qty": "2",
+      "unit": "Sets",
+      "ref_drg": "RE/LF/11",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Double Ended Eye Bolt",
+      "specification": "3/4\" dia. shank with 9\" Whitworth thread, 1-1/4\" dia. welded eye, 3/4\" + 1-1/2\" clevis, std. washer",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/11",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-005-1",
+      "category": "Title Typo & Missing Units",
+      "severity": "Low",
+      "summary": "Title block prints 'DETAILSS OF WOOD POLE SUPPORT AND. FITTING'; general units note ('INCHES') is omitted.",
+      "printed": "DETAILSS ... AND. FITTING",
+      "corrected": "DETAILS OF WOOD POLE SUPPORT AND FITTING FOR 33 K.V. & 11 K.V. LINE.",
+      "action_in_svg": "Corrected spelling in title block and added ALL DIMENSIONS ARE IN INCHES."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/LF/11 dated 5.6.72 with revisions."
+  ]
+}

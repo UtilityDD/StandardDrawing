@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 1600" width="1131" height="1600">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1131" height="1600" fill="#ffffff"/>
+  <text x="1103" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 14</text>
+  <rect x="28" y="28" width="1075" height="1544" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1059" height="1528" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="565.5" y1="28" x2="565.5" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="565.5" y1="1564" x2="565.5" y2="1572" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="800.0" x2="36" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1095" y1="800.0" x2="1103" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <rect x="200" y="95" width="30" height="28" class="outline" fill="#e2e8f0"/>
+  <line x1="200" y1="100" x2="230" y2="100" class="hidden"/>
+  <rect x="206" y="123" width="18" height="322" class="outline" fill="#f8fafc"/>
+  <rect x="206" y="525" width="18" height="480" class="outline" fill="#f8fafc"/>
+  <path d="M 202 445 L 209 445 L 213 440 L 217 450 L 221 445 L 228 445" class="thin" fill="none"/>
+  <path d="M 202 525 L 209 525 L 213 520 L 217 530 L 221 525 L 228 525" class="thin" fill="none"/>
+  <rect x="193" y="135" width="44" height="12" class="outline" fill="#cbd5e1"/>
+  <circle cx="235" cy="141" r="5" class="outline" fill="#94a3b8"/>
+  <line x1="235" y1="141" x2="270" y2="73" class="outline-bold"/>
+  <polyline points="259,85 303,73 321,73" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="325" y="76" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">EARTH LEAD</text>
+  <circle cx="217" cy="123" r="42" class="hidden" fill="none"/>
+  <text x="171" y="89" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">'A'</text>
+  <polygon points="205,1005 225,1005 215,1093" class="outline" fill="#cbd5e1"/>
+  <line x1="215" y1="80" x2="215" y2="1111" class="center"/>
+  <line x1="234" y1="95" x2="264" y2="95" class="ext-line"/>
+  <line x1="241" y1="141" x2="264" y2="141" class="ext-line"/>
+  <line x1="258" y1="95" x2="258" y2="141" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="271" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 271 118)" class="dim-text">75</text>
+  <line x1="234" y1="95" x2="298" y2="95" class="ext-line"/>
+  <line x1="228" y1="1005" x2="298" y2="1005" class="ext-line"/>
+  <line x1="292" y1="95" x2="292" y2="1005" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="305" y="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 305 550)" class="dim-text">1753</text>
+  <line x1="228" y1="1005" x2="298" y2="1005" class="ext-line"/>
+  <line x1="219" y1="1093" x2="298" y2="1093" class="ext-line"/>
+  <line x1="292" y1="1005" x2="292" y2="1093" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="305" y="1049" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 305 1049)" class="dim-text">100</text>
+  <line x1="234" y1="95" x2="338" y2="95" class="ext-line"/>
+  <line x1="219" y1="1093" x2="338" y2="1093" class="ext-line"/>
+  <line x1="332" y1="95" x2="332" y2="1093" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="345" y="594" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" transform="rotate(-90 345 594)" class="dim-text-flag">1853*</text>
+  <polyline points="224,260 360,250 378,250" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="382" y="253" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">20 DIA. G.I. PIPE</text>
+  <text x="382" y="266.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">WALL THICKNESS 3.25 mm</text>
+  <polyline points="206,1005 173,971 155,971" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="151" y="974" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">CONTINUOUSLY</text>
+  <text x="151" y="987.5" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">WELDED</text>
+  <polyline points="211,1069 179,1115 197,1115" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="201" y="1118" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">TEMPERED STEEL CONE</text>
+  <text x="235" y="1145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-decoration="underline">G.I. EARTHING PIPE ASSEMBLY</text>
+  <text x="235" y="1161" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">SCALE : 1:2 (SHOWN BROKEN)</text>
+  <rect x="664" y="105" width="112" height="128" class="outline" fill="#e2e8f0"/>
+  <line x1="677.6" y1="124.2" x2="762.4" y2="124.2" class="hidden"/>
+  <line x1="677.6" y1="124.2" x2="677.6" y2="233" class="hidden"/>
+  <line x1="762.4" y1="124.2" x2="762.4" y2="233" class="hidden"/>
+  <line x1="688" y1="124.2" x2="688" y2="233" class="hidden"/>
+  <line x1="752" y1="124.2" x2="752" y2="233" class="hidden"/>
+  <rect x="677.6" y="245" width="84.8" height="162" class="outline" fill="#f8fafc"/>
+  <line x1="688" y1="245" x2="688" y2="407" class="hidden"/>
+  <line x1="752" y1="245" x2="752" y2="407" class="hidden"/>
+  <path d="M 673.6 245 L 714 245 L 718 240 L 722 250 L 726 245 L 766.4 245" class="thin" fill="none"/>
+  <rect x="752.8" y="305" width="25.6" height="80" class="outline" fill="#cbd5e1"/>
+  <rect x="778.4" y="327" width="9.6" height="36" class="outline" fill="#94a3b8"/>
+  <rect x="655.6" y="319" width="22" height="52" class="outline" fill="#e2e8f0"/>
+  <rect x="677.6" y="329" width="208" height="32" class="hidden" fill="none"/>
+  <rect x="788" y="329" width="97.6" height="32" class="outline" fill="#ffffff"/>
+  <rect x="790" y="319" width="28" height="52" class="outline" fill="#ffffff"/>
+  <line x1="797" y1="319" x2="797" y2="371" class="thin"/>
+  <line x1="811" y1="319" x2="811" y2="371" class="thin"/>
+  <line x1="720" y1="89" x2="720" y2="423" class="center"/>
+  <line x1="641.6" y1="345" x2="903.6" y2="345" class="center"/>
+  <line x1="660" y1="105" x2="636" y2="105" class="ext-line"/>
+  <line x1="660" y1="124.2" x2="636" y2="124.2" class="ext-line"/>
+  <line x1="642" y1="105" x2="642" y2="124.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="636" y="118.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">6</text>
+  <line x1="660" y1="105" x2="610" y2="105" class="ext-line"/>
+  <line x1="660" y1="233" x2="610" y2="233" class="ext-line"/>
+  <line x1="616" y1="105" x2="616" y2="233" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="611" y="169" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 611 169)" class="dim-text">40</text>
+  <line x1="660" y1="105" x2="578" y2="105" class="ext-line"/>
+  <line x1="651.6" y1="345" x2="578" y2="345" class="ext-line"/>
+  <line x1="584" y1="105" x2="584" y2="345" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="579" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 579 225)" class="dim-text">75</text>
+  <line x1="688" y1="411" x2="688" y2="429" class="ext-line"/>
+  <line x1="752" y1="411" x2="752" y2="429" class="ext-line"/>
+  <line x1="688" y1="423" x2="752" y2="423" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="720" y="435" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">20</text>
+  <line x1="677.6" y1="411" x2="677.6" y2="451" class="ext-line"/>
+  <line x1="762.4" y1="411" x2="762.4" y2="451" class="ext-line"/>
+  <line x1="677.6" y1="445" x2="762.4" y2="445" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="720" y="457" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">26.5</text>
+  <circle cx="720" cy="502" r="42.4" class="outline" fill="#e2e8f0"/>
+  <circle cx="720" cy="502" r="32" class="outline" fill="#ffffff"/>
+  <rect x="752.8" y="462" width="25.6" height="80" class="outline" fill="#cbd5e1"/>
+  <rect x="778.4" y="484" width="9.6" height="36" class="outline" fill="#94a3b8"/>
+  <rect x="655.6" y="478" width="22" height="48" class="outline" fill="#e2e8f0"/>
+  <rect x="788" y="486" width="97.6" height="32" class="outline" fill="#ffffff"/>
+  <rect x="790" y="478" width="28" height="48" class="outline" fill="#ffffff"/>
+  <line x1="797" y1="478" x2="797" y2="526" class="thin"/>
+  <line x1="811" y1="478" x2="811" y2="526" class="thin"/>
+  <line x1="622.6" y1="502" x2="817.4" y2="502" class="center"/>
+  <line x1="720" y1="443.6" x2="720" y2="560.4" class="center"/>
+  <polyline points="776,109 835,101 853,101" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="857" y="104" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">WELDED CONTINUOUSLY</text>
+  <polyline points="776,165 835,157 853,157" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="857" y="160" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">STD. G.I. SOCKET / CAP</text>
+  <polyline points="765.6,305 835,230 853,230" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="857" y="233" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">C.I. WASHER</text>
+  <polyline points="796.4,369 835,391 853,391" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="857" y="394" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">10 DIA. x 65 LONG HEX. BOLT &amp; NUT</text>
+  <text x="857" y="407.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">WITH SPRING WASHER (MIN. 35 THREAD)</text>
+  <polyline points="782.4,520 835,544 853,544" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="857" y="547" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">STAINLESS STEEL SPRING WASHER</text>
+  <text x="857" y="560.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">3 mm THICK</text>
+  <text x="760" y="584" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-decoration="underline">DETAIL AT "A"</text>
+  <text x="760" y="600" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">SCALE : 1:1</text>
+  <path d="M 635.00,682.50 L 668.60,682.50 L 668.60,787.50 L 635.00,787.50 L 635.00,770.26 A 55.65,55.65 0 0 0 635.00,699.74 Z" class="outline" fill="url(#hatch-steel)"/>
+  <rect x="647.6" y="709.8" width="21" height="50.4" class="outline" fill="#ffffff"/>
+  <line x1="621" y1="735" x2="684.6" y2="735" class="center"/>
+  <line x1="635" y1="678.5" x2="635" y2="660.5" class="ext-line"/>
+  <line x1="668.6" y1="678.5" x2="668.6" y2="660.5" class="ext-line"/>
+  <line x1="635" y1="666.5" x2="668.6" y2="666.5" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="651.8" y="661.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">8</text>
+  <line x1="647.6" y1="791.5" x2="647.6" y2="809.5" class="ext-line"/>
+  <line x1="668.6" y1="791.5" x2="668.6" y2="809.5" class="ext-line"/>
+  <line x1="647.6" y1="803.5" x2="668.6" y2="803.5" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="658.1" y="816.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">5</text>
+  <line x1="672.6" y1="709.8" x2="690.6" y2="709.8" class="ext-line"/>
+  <line x1="672.6" y1="760.2" x2="690.6" y2="760.2" class="ext-line"/>
+  <line x1="684.6" y1="709.8" x2="684.6" y2="760.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="690.6" y="739" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">12 DIA.</text>
+  <line x1="672.6" y1="682.5" x2="732.6" y2="682.5" class="ext-line"/>
+  <line x1="672.6" y1="787.5" x2="732.6" y2="787.5" class="ext-line"/>
+  <line x1="726.6" y1="682.5" x2="726.6" y2="787.5" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="739.6" y="735" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 739.6 735)" class="dim-text">25</text>
+  <polyline points="643,723 600,707 582,707" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="578" y="710" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">13.25 R</text>
+  <rect x="832.5" y="682.5" width="105" height="105" class="outline" fill="#f8fafc"/>
+  <circle cx="885" cy="735" r="25.2" class="outline" fill="#ffffff"/>
+  <line x1="832.5" y1="699.74" x2="937.5" y2="699.74" class="hidden"/>
+  <line x1="832.5" y1="770.26" x2="937.5" y2="770.26" class="hidden"/>
+  <line x1="818.5" y1="735" x2="951.5" y2="735" class="center"/>
+  <line x1="885" y1="668.5" x2="885" y2="801.5" class="center"/>
+  <line x1="832.5" y1="678.5" x2="832.5" y2="660.5" class="ext-line"/>
+  <line x1="937.5" y1="678.5" x2="937.5" y2="660.5" class="ext-line"/>
+  <line x1="832.5" y1="666.5" x2="937.5" y2="666.5" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="885" y="662.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">25</text>
+  <polyline points="902.64,752.64 957,760 975,760" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="979" y="763" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0f172a">12 DIA. HOLE</text>
+  <text x="770" y="839.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-decoration="underline">DETAIL OF C.I. WASHER</text>
+  <text x="770" y="855.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">SCALE : 1:1</text>
+  <rect x="495" y="895" width="580" height="214.5" class="dim-flag" fill="#fffbeb" rx="4"/>
+  <rect x="495" y="895" width="580" height="22" class="dim-flag" fill="#fef3c7" rx="4"/>
+  <text x="503" y="910" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#92400e">CONSISTENCY AUDIT FLAGS (GEOMETRY CORRECTED IN SVG)</text>
+  <text x="503" y="930" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[1] High (Mathematical Dimension Conflict): Vertical sub-dimensions on main assembly conflict: 1753 mm (cap top</text>
+  <text x="503" y="942.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">to cone weld) + 100 mm (cone) = 1853 mm, whereas overall length is printed as 1826 mm (27 mm mismatch).</text>
+  <text x="503" y="955" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">Originates from imperial 5'-9" (1752.6 mm) + 3" (76 mm) = 6'-0" (1828.8 mm) where cone was updated to 100 mm</text>
+  <text x="503" y="967.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">without updating 1826. (Printed: 1753 + 100 vs overall 1826 -&gt; Corrected: 1753 + 100 = 1853 mm overall</text>
+  <text x="503" y="980" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">(consistent sum of parts))</text>
+  <text x="503" y="995" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[2] Low (Typo &amp; Scale Notation): Note 1 prints 'CONFIRM' instead of 'CONFORM' (IS-1239-1968); Note 3 prints</text>
+  <text x="503" y="1007.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">'WELDINGS' instead of 'WELDS'. Title block scale '1/2 &amp; 1 mm = 1 mm' shows overwritten digit and non-standard</text>
+  <text x="503" y="1020" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">format. (Printed: CONFIRM TO IS-1239-1968; SCALE 1/2 &amp; 1 mm = 1 mm -&gt; Corrected: CONFORM TO IS-1239-1968; SCALE</text>
+  <text x="503" y="1032.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">1:2 (Assembly) &amp; 1:1 (Details))</text>
+  <text x="503" y="1047.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[3] Low (Saddle Geometry Verification): C.I. Washer concave radius '13.25 R' matches 26.5 mm pipe OD (20 ID +</text>
+  <text x="503" y="1060" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">2x3.25 wall). With 8 mm block thickness and 5 mm min. web (3 mm groove depth), saddle height is 16.8 mm</text>
+  <text x="503" y="1072.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">centered on 25 mm face leaving 4.1 mm top/bottom lands. (Printed: 13.25 R (partially overwritten over 15.25 R),</text>
+  <text x="503" y="1085" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">8 thick, 5 web, 25 square -&gt; Corrected: Modeled exact R13.25 mm x 3 mm deep saddle (16.8 mm arc chord) on</text>
+  <text x="503" y="1097.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">25x25x8 mm C.I. washer.)</text>
+  <text x="60" y="1305" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTES:</text>
+  <text x="60" y="1321" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#1e293b">1. G.I. PIPE SHALL CONFORM TO IS-1239-1968 (PRINTED 'CONFIRM').</text>
+  <text x="60" y="1337.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#1e293b">2. ALL FERROUS PARTS EXCEPT SPRING WASHER SHALL BE HOT-DIP GALVANISED.</text>
+  <text x="60" y="1354" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#1e293b">3. ALL WELDS SHALL BE SUFFICIENTLY STRONG TO WITHSTAND INTERMITTENT HAMMERING.</text>
+  <text x="60" y="1370.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#1e293b">4. THIS DRG. IS REPRODUCED FROM DRG. NO. RE/LF/31 DT. 22.12.72 WITH REVISIONS.</text>
+  <text x="1091" y="1381" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-decoration="underline">ALL DIMENSIONS ARE IN MM.</text>
+  <text x="643" y="1552" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: THIS DRG. IS REPRODUCED FROM DRG. NO. RE/LF/31 DT. 22.12.72 WITH REVISIONS.</text>
+  <rect x="655" y="1389" width="440" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="655" y1="1423" x2="1095" y2="1423" class="outline"/>
+  <text x="875" y="1403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="875" y="1416" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="655" y1="1443" x2="1095" y2="1443" class="outline"/>
+  <text x="875" y="1437" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. (HQ)</text>
+  <line x1="655" y1="1505" x2="1095" y2="1505" class="outline"/>
+  <text x="875" y="1465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">G.I. EARTHING PIPE</text>
+  <line x1="919" y1="1505" x2="919" y2="1564" class="outline"/>
+  <line x1="655" y1="1519.75" x2="919" y2="1519.75" class="thin"/>
+  <line x1="655" y1="1534.5" x2="919" y2="1534.5" class="thin"/>
+  <line x1="655" y1="1549.25" x2="919" y2="1549.25" class="thin"/>
+  <text x="661" y="1516" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="661" y="1530.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="661" y="1545.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : -</text>
+  <text x="661" y="1560.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : 1:2 &amp; 1:1</text>
+  <line x1="919" y1="1543.35" x2="1095" y2="1543.35" class="outline"/>
+  <text x="1007" y="1518" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1007" y="1535" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/LF/31</text>
+  <text x="925" y="1557.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 11.5.90</text>
+</svg>

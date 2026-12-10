@@ -1,0 +1,118 @@
+{
+  "page": 28,
+  "index_sl": "28",
+  "drg_no": "RE/HT/22",
+  "title": "D.P. STRUCTURE FOR 33 KV. LINE WITH 90 Lb. F.B. RAIL POLE",
+  "index_title": "Rail Pole D.P. Support at Intermediate Location for 33 Kv Line",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "6.11.90",
+  "reproduced_from": "RE/HT/22 DT. 4.10.72 & 14.5.87 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._016.jpg",
+  "svg_file": "SVG/028_RE-HT-22.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Rail Pole",
+      "item_name": "90 lb/yd (44.61 kg/m) B.S.F.B. Rail Pole (90R)",
+      "specification": "9965/10000 mm approx total length (1800 mm buried, 3x2650 mm above G.L.), 1830 mm c/c",
+      "material": "Steel Rail (90R)",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/50",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Cross-Arm",
+      "item_name": "M.S. Channel Cross Arm",
+      "specification": "ISMC 100 x 50 mm, 3810 mm revised total length (75+915+1830+915+75)",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/22",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "A / B",
+      "item_name": "M.S. Rail Pole Clamps (Types A & B)",
+      "specification": "8 mm thick flat; Type A (146 mm inner), Type B (137 mm inner)",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "Sets",
+      "ref_drg": "RE/HT/22",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Tie Piece",
+      "item_name": "M.S. Tie Piece",
+      "specification": "75 x 8 mm flat, 250 mm long, 26 mm center hole, two 18x23 slots",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/22",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Bracing",
+      "item_name": "M.S. Angle Cross & Horizontal Bracing",
+      "specification": "ISA 65 x 65 x 6 mm, 2650 mm vertical bay",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/HT/22",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Stay Set",
+      "item_name": "H.T. Stay Set & 7/4 mm G.I. Stay Wire",
+      "specification": "20 mm dia stay rod, 228x228x6 plate, 750x750x300 conc. block; 4 line stays + 3 resultant stays (IS:2141 Gr.2)",
+      "material": "Galvanised M.S. / G.I.",
+      "qty": "4+3",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/3",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Earthing",
+      "item_name": "G.I. Earthing Pipe & 5 mm G.I. Wire",
+      "specification": "20 mm x 1800 mm G.I. pipe with 5 mm dia G.I. earth lead (ref. RE/LF/31; sheet prints RE/LF/9)",
+      "material": "Galvanised Iron",
+      "qty": "2",
+      "unit": "Sets",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-028-1",
+      "category": "Dimension Contradiction",
+      "severity": "High",
+      "summary": "TIE PIECE detail prints width = '100' mm on the right side while the callout directly below states '75 x 8 mm THICK'. Cross-check with RE/HT/31 Fig. 2 confirms 75 x 8 mm M.S. flat.",
+      "printed": "Width dim: 100 vs Callout: 75 x 8 mm THICK",
+      "corrected": "75 mm width x 8 mm thick M.S. flat (250 mm long).",
+      "action_in_svg": "Corrected Tie Piece width dimension to 75 mm in SVG and flagged."
+    },
+    {
+      "id": "INC-028-2",
+      "category": "Cross-Reference Error",
+      "severity": "Medium",
+      "summary": "Earthing pipe callout references 'DRG. NO. RE/LF/9', which does not exist in the handbook index; G.I. Earthing Pipe is DRG. NO. RE/LF/31 (Page 14).",
+      "printed": "REF. DRG. NO. RE/LF/9",
+      "corrected": "DRG. NO. RE/LF/31 (G.I. Earthing Pipe)",
+      "action_in_svg": "Annotated corrected reference RE/LF/31 alongside original note."
+    },
+    {
+      "id": "INC-028-3",
+      "category": "Missing Units & Sign-off / Text Typos",
+      "severity": "Medium",
+      "summary": "General units note ('ALL DIMENSIONS ARE IN MM.') is omitted and DRN/CKD/DE fields are blank. Note 8 prints 'GRADE = 2. 15:2141' (garbled 'IS:2141') and lists 3 resultant stays while plan/elevation show 1 resultant stay point.",
+      "printed": "Units omitted; 2. 15:2141; 3 NOS resultant stay",
+      "corrected": "Added ALL DIMENSIONS ARE IN MM.; standardized IS:2141 citation.",
+      "action_in_svg": "Added metric units line and cleaned note typography."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/HT/22 dt. 4.10.72 & 14.5.87 with revisions."
+  ]
+}

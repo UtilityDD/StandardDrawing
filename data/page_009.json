@@ -1,0 +1,89 @@
+{
+  "page": 9,
+  "index_sl": "9",
+  "drg_no": "RE/LF/20",
+  "title": "ARMOURING, TAPING & BINDING OF OVER HEAD LINE CONDUCTOR FOR H.V. LINE PIN TYPE INSULATOR",
+  "index_title": "Armouring, Tapping & Binding of HV Pin Insulator",
+  "scale": "N.T.S.",
+  "units": "mm (cross-ref RE/LF/23)",
+  "date": "7.6.90",
+  "reproduced_from": "RE/LF/20 DT. 10.7.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._008.jpg",
+  "svg_file": "SVG/009_RE-LF-20.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "Preformed / Straight or Tapered Armour Rods",
+      "specification": "Straight rods for conductor dia <= 10.11 mm (0.398\"); Tapered rods for > 10.11 mm; 8-10 rods/set per RE/LF/23 (Note 3 states 10-12)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/20, RE/LF/23",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.1-T",
+      "item_name": "Round Tie / Binding Wire",
+      "specification": "Aluminium tie wire for pin insulator neck binding & 6D end wraps",
+      "material": "Aluminium",
+      "qty": "As reqd.",
+      "unit": "m",
+      "ref_drg": "RE/LF/20",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Flat Armour Tape",
+      "specification": "2 layers wrapped in opposite directions (used at tension points or where rods cannot be used)",
+      "material": "Aluminium",
+      "qty": "As reqd.",
+      "unit": "m",
+      "ref_drg": "RE/LF/20",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Ins.",
+      "item_name": "H.V. Pin Type Insulator",
+      "specification": "11 kV / 33 kV porcelain pin insulator",
+      "material": "Glazed Porcelain",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/20",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-009-1",
+      "category": "Title / Index Spelling Error",
+      "severity": "Medium",
+      "summary": "Both Title Block and Handbook Index Sl. 9 print 'TAPPING' (electrical branch tap) instead of 'TAPING' (wrapping flat armour tape as written in Fig. 2 heading).",
+      "printed": "ARMOURING, TAPPING & BINDING...",
+      "corrected": "ARMOURING, TAPING & BINDING...",
+      "action_in_svg": "Corrected 'TAPING' in title block and flagged discrepancy."
+    },
+    {
+      "id": "INC-009-2",
+      "category": "Cross-Reference Quantity Conflict",
+      "severity": "Medium",
+      "summary": "Note 3 specifies '10 TO 12 NUMBER OF ARMOUR RODS PER ASSEMBLY', whereas Drg. No. RE/LF/23 (Page 12) specifies 8 to 10 rods per set (none use 12).",
+      "printed": "10 TO 12 NUMBER OF ARMOUR RODS",
+      "corrected": "8 TO 10 RODS PER SET (per RE/LF/23)",
+      "action_in_svg": "Flagged rod count discrepancy against RE/LF/23."
+    },
+    {
+      "id": "INC-009-3",
+      "category": "Missing Dimensions & Units",
+      "severity": "Low",
+      "summary": "Figs. 1 & 2 reference dimensions 'E', 'D', and '6D' without a dimension table or general units note on sheet (10.11 mm = 0.398\" straight-rod limit matches RE/LF/23).",
+      "printed": "E, D, 6D (values omitted); Units note omitted",
+      "corrected": "See RE/LF/23 for 'E' & 'D' tables; added mm/dimensionless note.",
+      "action_in_svg": "Added cross-reference note to RE/LF/23 and standardized units note."
+    }
+  ],
+  "notes": [
+    "Use straight armour rod up to 10.11 mm conductor dia and tapered rods above.",
+    "Reproduced from Drg. No. RE/LF/20 dt. 10.7.72 with revisions."
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "page": 66,
+  "index_sl": "60 (dup; should be 66)",
+  "drg_no": "RE/SS/62",
+  "title": "GENERAL ARRANGEMENT FOR INSTALLATION OF 11/0.430 KV, 25 KVA OR 63 KVA DISTRIBUTION SUB/STN ON 8 M P.C.C. 200 KG DOUBLE POLE STRUCTURE",
+  "index_title": "25 KVA/63 KVA, 11/0.4 Kv Pole Mounted Sub-Stn. on 8.00 M PCC D.P.",
+  "scale": "STATED ABOVE",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "22.12.88",
+  "reproduced_from": "",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_010.jpg",
+  "svg_file": "SVG/066_RE-SS-62.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "DETAIL DIMENSIONS OF CLAMPS (mm)",
+      "headers": [
+        "MARK NO.",
+        "DIMENSION 'A' / 'B' / 'C'",
+        "NOTE"
+      ],
+      "rows": [
+        [
+          "1",
+          "A = 140",
+          "50 x 6 M.S. flat, 18 dia hole, 105 span"
+        ],
+        [
+          "2",
+          "A = 145",
+          "as above"
+        ],
+        [
+          "3",
+          "A = 155",
+          "as above"
+        ],
+        [
+          "4",
+          "A = 160",
+          "as above"
+        ],
+        [
+          "5",
+          "A = AS PER REQUIREMENT",
+          "not shown (note 1)"
+        ],
+        [
+          "6",
+          "A = AS PER REQUIREMENT",
+          "not shown (note 1)"
+        ],
+        [
+          "7",
+          "B = 155",
+          "65 x 6 M.S. flat, 18 dia hole"
+        ],
+        [
+          "8",
+          "B = 160",
+          "as above"
+        ],
+        [
+          "9",
+          "B = AS PER REQUIREMENT",
+          "not shown (note 1)"
+        ],
+        [
+          "10",
+          "C = AS PER REQUIREMENT",
+          "50 x 6 M.S. flat; not shown (note 1)"
+        ]
+      ]
+    },
+    {
+      "title": "MAIN DIMENSIONS & COMPONENTS (AS CALLED OUT)",
+      "headers": [
+        "ITEM",
+        "DIMENSION / SPECIFICATION"
+      ],
+      "rows": [
+        [
+          "Overall pole length",
+          "8000"
+        ],
+        [
+          "Lower section height",
+          "3700"
+        ],
+        [
+          "Buried length (footing)",
+          "1500"
+        ],
+        [
+          "Cross-arm bay (pole centres)",
+          "750 + 750"
+        ],
+        [
+          "Cross-arm levels",
+          "900; 1050; 1050; 400; 300"
+        ],
+        [
+          "Overall footing spacing",
+          "1820"
+        ],
+        [
+          "Footing width",
+          "500"
+        ],
+        [
+          "Top cross-arm",
+          "75 x 40 M.S. I"
+        ],
+        [
+          "Second cross-arm",
+          "75 x 40 M.S. E"
+        ],
+        [
+          "Base channel - 63 kVA",
+          "100 x 50 M.S. JE"
+        ],
+        [
+          "Base channel - 25 kVA",
+          "75 x 40 M.S. JE"
+        ],
+        [
+          "Bracing angle",
+          "50 x 50 x 6 L"
+        ],
+        [
+          "Footing",
+          "PRECAST C.C. SLAB (1:3:6); AGGREGATE JHAMA KHOA : EARTH = 60 : 40"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-066-1",
+      "category": "Missing Detail",
+      "severity": "Medium",
+      "summary": "Notes 1-4 state that clamp sizes at Marks 5, 6, 8, 10, the earthing arrangement, the isolator handle and rod supports, and the M.S. hood are not shown. The sheet cannot be built from this record alone.",
+      "printed": "NOT SHOWN (clamps 5, 6, 8, 10; earthing; isolator handle/rod; M.S. hood)",
+      "corrected": "Retained as printed; cross-reference to the referenced standards required."
+    }
+  ],
+  "notes": [
+    "1. FULL SIZES OF THE CLAMPS REQUIRED AT MARK NO. 5, 6, 8 & 10 ARE NOT SHOWN IN THIS DRAWING AS THE SAME MAY VARY AS PER HEIGHT OF THE TRANSFORMER, AND SIZE OF THE MAIN SWITCH.",
+    "2. THE EARTHING ARRANGEMENT ARE NOT SHOWN.",
+    "3. ISOLATOR HANDLE SUPPORT AND ROD SUPPORT ARE NOT SHOWN.",
+    "4. M.S. HOOD NOT SHOWN."
+  ]
+}

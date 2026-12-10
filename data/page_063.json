@@ -1,0 +1,149 @@
+{
+  "page": 63,
+  "index_sl": "63",
+  "drg_no": "RE/SS/49",
+  "title": "M.S. BOX BRACKET ON P.C.C. POLE",
+  "index_title": "M.S. Box-Bracket on P.C.C. Pole (Index misstates Rail Pole)",
+  "scale": "1:10",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "29.6.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/SS/49 DT. 30.11.82 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._058.jpg",
+  "svg_file": "SVG/063_RE-SS-49.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "M.S. L 65 x 65 x 6 MM x 1570 MM LONG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "M.S. L 65 x 65 x 6 MM x 1095 MM LONG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "M.S. L 50 x 50 x 6 MM x 1165 MM LONG (AS READ)",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "D-IRON CLAMP",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "RE/LF/38",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "M.S. CLAMP 65 x 6",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "AS REQD.",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "M.S. HEX NUTS & BOLTS WITH STD WASHERS, M-12 x 30 MM LONG (AS READ)",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "M.S. HEX NUTS & BOLTS WITH STD WASHERS, M-16 x 30 MM LONG (AS READ)",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "DIMENSIONS CALLED OUT (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Pole width (P.C.C. pole)",
+          "100"
+        ],
+        [
+          "Top bracket to fixing (vertical)",
+          "275"
+        ],
+        [
+          "Overall height of bracket",
+          "1030"
+        ],
+        [
+          "Bottom bracket to fixing (vertical)",
+          "70 / 100"
+        ],
+        [
+          "Overall bracket width",
+          "1200"
+        ],
+        [
+          "Vertical D-iron spacing",
+          "250 (x 4)"
+        ],
+        [
+          "Hole in D-iron clamp",
+          "14 dia"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-063-1",
+      "category": "Legibility - BOM",
+      "severity": "Low",
+      "summary": "Bolt lengths (Marks 6-7) and the L-section length (Mark 3) are partly illegible on the scan; the transcribed values are best reads.",
+      "printed": "M-12 x 30 mm, M-16 x 30 mm, 1165 mm (as read)",
+      "corrected": "Verify against original."
+    },
+    {
+      "id": "INC-063-2",
+      "category": "Cross-Sheet Reference",
+      "severity": "Low",
+      "summary": "Note 1 cites RE/SS/62 dated 22.12.89; that sheet is page 66 in this series. Cross-check the date and issue against page 66.",
+      "printed": "RE/SS/62 DT. 22.12.89",
+      "corrected": "Retained as printed."
+    }
+  ],
+  "notes": [
+    "1. FOR DETAILS OF POLE MOUNTED DIST. SUB-STN ON P.C.C. POLE, REFER DRG. NO. RE/SS/61 DT. 9.12.89 & RE/SS/62 DT. 22.12.89.",
+    "2. FOR DETAILS OF CONDUCTOR FORMATION FOR LOW & MEDIUM VOLTAGE OVERHEAD LINE, REFER DRG. NO. RE/LF/50 DT. 2.11.89.",
+    "3. FOR DETAILS OF 8.0M LONG P.C.C. POLE, REFER DRG. NO. RE/PCC/11B DT. 15.6.90.",
+    "4. THIS DRAWING REPRODUCED FROM DRG. NO. RE/SS/49 DT. 30.11.82 WITH REVISIONS."
+  ]
+}

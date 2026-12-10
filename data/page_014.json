@@ -1,0 +1,111 @@
+{
+  "page": 14,
+  "index_sl": "14",
+  "drg_no": "RE/LF/31",
+  "title": "G.I. EARTHING PIPE",
+  "index_title": "G.I. Earthing Pipe",
+  "scale": "1:2 & 1:1",
+  "units": "mm",
+  "date": "11.5.90",
+  "reproduced_from": "RE/LF/31 DT. 22.12.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._012.jpg",
+  "svg_file": "SVG/014_RE-LF-31.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "G.I. Earthing Pipe",
+      "specification": "20 mm nominal bore (26.5 mm OD) x 3.25 mm wall thickness, IS-1239-1968, length ~1713 mm + cap",
+      "material": "Galvanised Mild Steel (IS-1239)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Std. G.I. Socket / Cap",
+      "specification": "40 mm length x 6 mm top plate thickness, continuously welded to pipe top",
+      "material": "Galvanised Iron / Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Tempered Steel Cone",
+      "specification": "100 mm long solid cone tip, continuously welded to pipe bottom (overall 1853 mm*)",
+      "material": "Tempered Steel (Hot-Dip Galvd)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Hex. Bolt & Nut",
+      "specification": "10 mm dia x 65 mm long hex bolt & nut, min. 35 mm thread",
+      "material": "Hot-Dip Galvanised Steel",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "C.I. Saddle Washer",
+      "specification": "25 x 25 x 8 mm block, 5 mm web, 13.25R concave pipe seat, 12 mm dia hole",
+      "material": "Cast Iron (Hot-Dip Galvd)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "Spring Washer",
+      "specification": "3 mm thick spring washer suited to M10 bolt",
+      "material": "Stainless Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-014-1",
+      "category": "Mathematical Dimension Conflict",
+      "severity": "High",
+      "summary": "Vertical sub-dimensions on main assembly conflict: 1753 mm (cap top to cone weld) + 100 mm (cone) = 1853 mm, whereas overall length is printed as 1826 mm (27 mm mismatch). Originates from imperial 5'-9\" (1752.6 mm) + 3\" (76 mm) = 6'-0\" (1828.8 mm) where cone was updated to 100 mm without updating 1826.",
+      "printed": "1753 + 100 vs overall 1826",
+      "corrected": "1753 + 100 = 1853 mm overall (consistent sum of parts)",
+      "action_in_svg": "Corrected overall assembly dimension to 1853* mm and flagged mismatch against printed 1826."
+    },
+    {
+      "id": "INC-014-2",
+      "category": "Typo & Scale Notation",
+      "severity": "Low",
+      "summary": "Note 1 prints 'CONFIRM' instead of 'CONFORM' (IS-1239-1968); Note 3 prints 'WELDINGS' instead of 'WELDS'. Title block scale '1/2 & 1 mm = 1 mm' shows overwritten digit and non-standard format.",
+      "printed": "CONFIRM TO IS-1239-1968; SCALE 1/2 & 1 mm = 1 mm",
+      "corrected": "CONFORM TO IS-1239-1968; SCALE 1:2 (Assembly) & 1:1 (Details)",
+      "action_in_svg": "Corrected spelling in Notes and standardized scale notation."
+    },
+    {
+      "id": "INC-014-3",
+      "category": "Saddle Geometry Verification",
+      "severity": "Low",
+      "summary": "C.I. Washer concave radius '13.25 R' matches 26.5 mm pipe OD (20 ID + 2x3.25 wall). With 8 mm block thickness and 5 mm min. web (3 mm groove depth), saddle height is 16.8 mm centered on 25 mm face leaving 4.1 mm top/bottom lands.",
+      "printed": "13.25 R (partially overwritten over 15.25 R), 8 thick, 5 web, 25 square",
+      "corrected": "Modeled exact R13.25 mm x 3 mm deep saddle (16.8 mm arc chord) on 25x25x8 mm C.I. washer.",
+      "action_in_svg": "Drawn C.I. washer section and front view to exact mathematical saddle chord geometry."
+    }
+  ],
+  "notes": [
+    "1. G.I. pipe shall conform to IS-1239-1968.",
+    "2. All ferrous parts except spring washer shall be hot-dip galvanised.",
+    "3. All welds shall be sufficiently strong to withstand intermittent hammering.",
+    "4. Reproduced from Drg. No. RE/LF/31 dt. 22.12.72 with revisions."
+  ]
+}

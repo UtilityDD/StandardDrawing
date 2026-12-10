@@ -1,0 +1,91 @@
+{
+  "page": 17,
+  "index_sl": "17",
+  "drg_no": "RE/LF/33",
+  "title": "PIN FOR 33 & 11 KV. PIN TYPE INSULATOR",
+  "index_title": "Pin for 11 Kv & 33 Kv Pin Type Insulator",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "23-10-90",
+  "reproduced_from": "RE/LF/33 DATED 4.3.83 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._014.jpg",
+  "svg_file": "SVG/017_RE-LF-33.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1-5kN",
+      "item_name": "11 kV Insulator Pin (Ref. S165P)",
+      "specification": "Small Steel Head (IS:2486 Pt-II, 18.29-23.37 φ x 44 thread), A=165, B=40, C=24, D=25, E=20, F=5, G=12, X=50/150; 5 kN failing load, with nut & washer",
+      "material": "Forged Steel (Hot-Dip Galvd) + Lead/Steel Head",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/33",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.1-10kN",
+      "item_name": "11 kV Insulator Pin (Ref. S165N)",
+      "specification": "Small Steel Head (IS:2486 Pt-II), A=165, B=45, C=24, D=32, E=20, F=6, G=12, X=50/150; 10 kN failing load, with nut & washer",
+      "material": "Forged Steel (Hot-Dip Galvd) + Lead/Steel Head",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/33",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-5kN",
+      "item_name": "33 kV Insulator Pin (Ref. L300P)",
+      "specification": "Large Steel Head (IS:2486 Pt-II, 27.78-30.96 φ x 47 thread), A=300, B=50, C=24, D=35, E=24, F=6, G=12, X=50/150; 5 kN failing load, with nut & washer",
+      "material": "Forged Steel (Hot-Dip Galvd) + Lead/Steel Head",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/33",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-10kN",
+      "item_name": "33 kV Insulator Pin (Ref. L300N)",
+      "specification": "Large Steel Head (IS:2486 Pt-II), A=300, B=67, C=27, D=44, E=24, F=6, G=12, X=50/150; 10 kN failing load, with nut & washer",
+      "material": "Forged Steel (Hot-Dip Galvd) + Lead/Steel Head",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/33",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-017-1",
+      "category": "Typographical Errors",
+      "severity": "Low",
+      "summary": "Table captions print 'DETAIL'S OF FIG-1' and 'DETAIL'S OF FIG-2' (erroneous apostrophe); Note 1 prints 'ISTO' (missing space), Note 2 prints 'PREFEERED', Note 3 prints 'PRESURE'.",
+      "printed": "DETAIL'S; ISTO; PREFEERED; PRESURE",
+      "corrected": "DETAILS; IS TO; PREFERRED; PRESSURE",
+      "action_in_svg": "Corrected all five spelling errors in table headers and Notes."
+    },
+    {
+      "id": "INC-017-2",
+      "category": "Cross-Reference & Thread Pitch Check",
+      "severity": "Medium",
+      "summary": "Page 16 (RE/LF/32) calls these figures 'FIG.-A' & 'FIG.-B' instead of 'FIG.-1' & 'FIG.-2'. Also Large Steel Head pitch is printed '6.00' mm whereas IS:2486 Part-II (1974) specifies 4 TPI = 6.35 mm (27.78 = 1-3/32\", 30.96 = 1-7/32\").",
+      "printed": "Large Steel Head pitch 6.00; RE/LF/32 calls Fig. A/B",
+      "corrected": "Preserved printed 6.00 (IS:2486 nominal 6.35 mm / 4 TPI) and noted RE/LF/32 Fig.1/2 cross-ref.",
+      "action_in_svg": "Flagged pitch 6.00* and cross-reference against RE/LF/32."
+    },
+    {
+      "id": "INC-017-3",
+      "category": "Head Neck & Fillet Geometry",
+      "severity": "Low",
+      "summary": "In L300P/L300N, neck dia C (24/27 mm) is smaller than Large Steel Head base dia (30.96 mm), indicating a lead-alloy/stepped head seated over neck C; fillet G=12R exceeds radial flange step (B-D)/2 = 7.5 mm (S165P) so arc meets flange chamfer.",
+      "printed": "C=24/27 vs Head 30.96 dia; G=12 vs (B-D)/2 = 6.5..11.5",
+      "corrected": "Modeled stepped steel/lead head profile above C and smooth G=12R transition fillet.",
+      "action_in_svg": "Drawn accurate stepped head silhouette and tangent transition fillet in Fig. 1 & Fig. 2."
+    }
+  ],
+  "notes": [
+    "1. Spring washer for steel cross-arm and flat washer for wooden cross-arm.",
+    "2. X = 150 mm (screwed 100 mm) preferred, or 50 mm (screwed 45 mm).",
+    "3. Fig. 1 suitable for 11 kV and Fig. 2 suitable for 33 kV.",
+    "4. Reproduced from Drg. No. RE/LF/33 dt. 4.3.83 with revisions."
+  ]
+}

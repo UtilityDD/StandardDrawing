@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1131" width="1600" height="1131">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1131" fill="#ffffff"/>
+  <text x="1572" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 19</text>
+  <rect x="28" y="28" width="1544" height="1075" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1528" height="1059" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="800.0" y1="28" x2="800.0" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="800.0" y1="1095" x2="800.0" y2="1103" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="565.5" x2="36" y2="565.5" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1564" y1="565.5" x2="1572" y2="565.5" stroke="#0f172a" stroke-width="1"/>
+  <rect x="145" y="108" width="900" height="720" class="outline-bold" fill="#ffffff" rx="28.8"/>
+  <circle cx="184.6" cy="147.6" r="13.5" class="outline" fill="#e2e8f0"/>
+  <line x1="163.1" y1="147.6" x2="206.1" y2="147.6" class="center"/>
+  <line x1="184.6" y1="126.1" x2="184.6" y2="169.1" class="center"/>
+  <circle cx="1005.4" cy="147.6" r="13.5" class="outline" fill="#e2e8f0"/>
+  <line x1="983.9" y1="147.6" x2="1026.9" y2="147.6" class="center"/>
+  <line x1="1005.4" y1="126.1" x2="1005.4" y2="169.1" class="center"/>
+  <circle cx="184.6" cy="468" r="13.5" class="outline" fill="#e2e8f0"/>
+  <line x1="163.1" y1="468" x2="206.1" y2="468" class="center"/>
+  <line x1="184.6" y1="446.5" x2="184.6" y2="489.5" class="center"/>
+  <circle cx="1005.4" cy="468" r="13.5" class="outline" fill="#e2e8f0"/>
+  <line x1="983.9" y1="468" x2="1026.9" y2="468" class="center"/>
+  <line x1="1005.4" y1="446.5" x2="1005.4" y2="489.5" class="center"/>
+  <circle cx="184.6" cy="788.4" r="13.5" class="outline" fill="#e2e8f0"/>
+  <line x1="163.1" y1="788.4" x2="206.1" y2="788.4" class="center"/>
+  <line x1="184.6" y1="766.9" x2="184.6" y2="809.9" class="center"/>
+  <circle cx="1005.4" cy="788.4" r="13.5" class="outline" fill="#e2e8f0"/>
+  <line x1="983.9" y1="788.4" x2="1026.9" y2="788.4" class="center"/>
+  <line x1="1005.4" y1="766.9" x2="1005.4" y2="809.9" class="center"/>
+  <text x="595" y="262.8" text-anchor="middle" font-family="Nirmala UI, Mangal, Vrinda, Segoe UI, Arial, sans-serif" font-size="111.6" font-weight="700" fill="#dc2626">ख़तरा</text>
+  <text x="316" y="424.8" text-anchor="middle" font-family="Nirmala UI, Mangal, Vrinda, Segoe UI, Arial, sans-serif" font-size="79.2" font-weight="700" fill="#dc2626">33000</text>
+  <text x="316" y="568.8" text-anchor="middle" font-family="Nirmala UI, Mangal, Vrinda, Segoe UI, Arial, sans-serif" font-size="79.2" font-weight="700" fill="#dc2626">৩৩০০০</text>
+  <text x="874" y="424.8" text-anchor="middle" font-family="Nirmala UI, Mangal, Vrinda, Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#dc2626">वोल्ट्स</text>
+  <text x="874" y="568.8" text-anchor="middle" font-family="Nirmala UI, Mangal, Vrinda, Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#dc2626">ভোল্টস</text>
+  <text x="595" y="748.8" text-anchor="middle" font-family="Nirmala UI, Mangal, Vrinda, Segoe UI, Arial, sans-serif" font-size="111.6" font-weight="700" fill="#dc2626">বিপদ</text>
+  <g transform="translate(595,482.4) rotate(-28)"><rect x="-100.8" y="-10.08" width="201.6" height="20.16" rx="3" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/><circle cx="-100.8" cy="-10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><circle cx="-100.8" cy="10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><circle cx="100.8" cy="-10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><circle cx="100.8" cy="10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/></g>
+  <g transform="translate(595,482.4) rotate(28)"><rect x="-100.8" y="-10.08" width="201.6" height="20.16" rx="3" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/><circle cx="-100.8" cy="-10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><circle cx="-100.8" cy="10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><circle cx="100.8" cy="-10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><circle cx="100.8" cy="10.8" r="11.52" fill="#ffffff" stroke="#dc2626" stroke-width="2"/></g>
+  <path d="M 548.2,453.6 C 537.4,385.2 652.6,385.2 641.8,453.6 L 631.0,496.8 L 620.2,529.2 Q 595.0,540.0 569.8,529.2 L 559.0,496.8 Z" fill="#ffffff" stroke="#dc2626" stroke-width="2.6"/>
+  <ellipse cx="575.2" cy="453.6" rx="13.0" ry="15.1" fill="#dc2626"/>
+  <ellipse cx="614.8" cy="453.6" rx="13.0" ry="15.1" fill="#dc2626"/>
+  <polygon points="595.0,471.6 585.6,493.2 604.4,493.2" fill="#dc2626"/>
+  <rect x="571.6" y="505.8" width="46.8" height="16.2" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="580.6" y1="505.8" x2="580.6" y2="522" class="thin" style="stroke:#dc2626;stroke-width:1.4;"/>
+  <line x1="589.6" y1="505.8" x2="589.6" y2="522" class="thin" style="stroke:#dc2626;stroke-width:1.4;"/>
+  <line x1="600.4" y1="505.8" x2="600.4" y2="522" class="thin" style="stroke:#dc2626;stroke-width:1.4;"/>
+  <line x1="609.4" y1="505.8" x2="609.4" y2="522" class="thin" style="stroke:#dc2626;stroke-width:1.4;"/>
+  <line x1="145" y1="104" x2="145" y2="74" class="ext-line"/>
+  <line x1="1045" y1="104" x2="1045" y2="74" class="ext-line"/>
+  <line x1="145" y1="80" x2="1045" y2="80" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="595" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">250</text>
+  <line x1="141" y1="108" x2="109" y2="108" class="ext-line"/>
+  <line x1="141" y1="828" x2="109" y2="828" class="ext-line"/>
+  <line x1="115" y1="108" x2="115" y2="828" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="110" y="468" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 110 468)" class="dim-text">200</text>
+  <line x1="145" y1="327.2" x2="145" y2="317.2" class="ext-line"/>
+  <line x1="199" y1="327.2" x2="199" y2="317.2" class="ext-line"/>
+  <line x1="145" y1="323.2" x2="199" y2="323.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="172" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">15</text>
+  <line x1="199" y1="327.2" x2="199" y2="317.2" class="ext-line"/>
+  <line x1="433" y1="327.2" x2="433" y2="317.2" class="ext-line"/>
+  <line x1="199" y1="323.2" x2="433" y2="323.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="316" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">65</text>
+  <line x1="433" y1="327.2" x2="433" y2="317.2" class="ext-line"/>
+  <line x1="487" y1="327.2" x2="487" y2="317.2" class="ext-line"/>
+  <line x1="433" y1="323.2" x2="487" y2="323.2" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="460" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" class="dim-text-flag">15*</text>
+  <line x1="487" y1="327.2" x2="487" y2="317.2" class="ext-line"/>
+  <line x1="703" y1="327.2" x2="703" y2="317.2" class="ext-line"/>
+  <line x1="487" y1="323.2" x2="703" y2="323.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="595" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">60</text>
+  <line x1="703" y1="327.2" x2="703" y2="317.2" class="ext-line"/>
+  <line x1="757" y1="327.2" x2="757" y2="317.2" class="ext-line"/>
+  <line x1="703" y1="323.2" x2="757" y2="323.2" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="730" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" class="dim-text-flag">15*</text>
+  <line x1="757" y1="327.2" x2="757" y2="317.2" class="ext-line"/>
+  <line x1="991" y1="327.2" x2="991" y2="317.2" class="ext-line"/>
+  <line x1="757" y1="323.2" x2="991" y2="323.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="874" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">65</text>
+  <line x1="991" y1="327.2" x2="991" y2="317.2" class="ext-line"/>
+  <line x1="1045" y1="327.2" x2="1045" y2="317.2" class="ext-line"/>
+  <line x1="991" y1="323.2" x2="1045" y2="323.2" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="1018" y="319.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">15</text>
+  <line x1="415" y1="158" x2="415" y2="148" class="ext-line"/>
+  <line x1="775" y1="158" x2="775" y2="148" class="ext-line"/>
+  <line x1="415" y1="154" x2="775" y2="154" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="595" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">100</text>
+  <line x1="415" y1="778" x2="415" y2="790" class="ext-line"/>
+  <line x1="775" y1="778" x2="775" y2="790" class="ext-line"/>
+  <line x1="415" y1="784" x2="775" y2="784" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="595" y="796" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">100</text>
+  <line x1="815" y1="108" x2="827" y2="108" class="ext-line"/>
+  <line x1="815" y1="162" x2="827" y2="162" class="ext-line"/>
+  <line x1="821" y1="108" x2="821" y2="162" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="139" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">15</text>
+  <line x1="815" y1="162" x2="827" y2="162" class="ext-line"/>
+  <line x1="815" y1="288" x2="827" y2="288" class="ext-line"/>
+  <line x1="821" y1="162" x2="821" y2="288" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="229" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">35</text>
+  <line x1="815" y1="288" x2="827" y2="288" class="ext-line"/>
+  <line x1="815" y1="360" x2="827" y2="360" class="ext-line"/>
+  <line x1="821" y1="288" x2="821" y2="360" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="827" y="328" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" class="dim-text-flag">20*</text>
+  <line x1="815" y1="360" x2="827" y2="360" class="ext-line"/>
+  <line x1="815" y1="432" x2="827" y2="432" class="ext-line"/>
+  <line x1="821" y1="360" x2="821" y2="432" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">20</text>
+  <line x1="815" y1="432" x2="827" y2="432" class="ext-line"/>
+  <line x1="815" y1="504" x2="827" y2="504" class="ext-line"/>
+  <line x1="821" y1="432" x2="821" y2="504" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="472" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">20</text>
+  <line x1="815" y1="504" x2="827" y2="504" class="ext-line"/>
+  <line x1="815" y1="576" x2="827" y2="576" class="ext-line"/>
+  <line x1="821" y1="504" x2="821" y2="576" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="544" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">20</text>
+  <line x1="815" y1="576" x2="827" y2="576" class="ext-line"/>
+  <line x1="815" y1="648" x2="827" y2="648" class="ext-line"/>
+  <line x1="821" y1="576" x2="821" y2="648" class="dim-flag" marker-start="url(#arrow-flag-start)" marker-end="url(#arrow-flag-end)"/>
+  <text x="827" y="616" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" class="dim-text-flag">20*</text>
+  <line x1="815" y1="648" x2="827" y2="648" class="ext-line"/>
+  <line x1="815" y1="774" x2="827" y2="774" class="ext-line"/>
+  <line x1="821" y1="648" x2="821" y2="774" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="715" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">35</text>
+  <line x1="815" y1="774" x2="827" y2="774" class="ext-line"/>
+  <line x1="815" y1="828" x2="827" y2="828" class="ext-line"/>
+  <line x1="821" y1="774" x2="821" y2="828" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="827" y="805" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">15</text>
+  <line x1="465" y1="378" x2="455" y2="378" class="ext-line"/>
+  <line x1="465" y1="558" x2="455" y2="558" class="ext-line"/>
+  <line x1="461" y1="378" x2="461" y2="558" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="455" y="472" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">50</text>
+  <polyline points="198.1,786.4 274.6,734.4 292.6,734.4" class="dim-line" marker-start="url(#leader-arrow)"/>
+  <text x="296.6" y="737.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="500" fill="#0f172a">NOT LESS THAN 6 mm DIA.</text>
+  <text x="296.6" y="749.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="500" fill="#0f172a">G.I. BOLT TO BE USED (6 HOLES)</text>
+  <text x="595" y="860" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#b45309">REF. IS : 2551 - 1963* (PRINTED 'I.S. No. 15 : 2 - 1963')</text>
+  <text x="1090" y="105" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTE:</text>
+  <text x="1090" y="121" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#1e293b">THE PLATE SHALL BE MADE FROM M.S. AT LEAST 2 MM THICK &amp; VITREOUS ENAMELLED WHITE WITH</text>
+  <text x="1090" y="135" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#1e293b">LETTERS, FIGURES &amp; THE CONVENTIONAL SKULL &amp; BONES IN SIGNAL RED COLOUR ON THE FRONT</text>
+  <text x="1090" y="149" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#1e293b">SIDE. THE REAR SIDE OF THE PLATE SHALL ALSO BE ENAMELLED.</text>
+  <text x="1090" y="165" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="normal" fill="#1e293b">COLOUR CODE: FRONT BACKGROUND = WHITE | TEXT &amp; SKULL = SIGNAL RED.</text>
+  <rect x="1090" y="290" width="460" height="227" class="dim-flag" fill="#fffbeb" rx="4"/>
+  <rect x="1090" y="290" width="460" height="22" class="dim-flag" fill="#fef3c7" rx="4"/>
+  <text x="1098" y="305" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#92400e">CONSISTENCY AUDIT FLAGS (GEOMETRY CORRECTED IN SVG)</text>
+  <text x="1098" y="325" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[1] High (Standard Reference Misprint): Drawing cites 'REF. I.S. No. 15 : 2 - 1963.',</text>
+  <text x="1098" y="337.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">which is a misread/garbled transcription of IS:2551-1963 (Indian Standard for Danger</text>
+  <text x="1098" y="350" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">Notice Plates; verified against Page 48 RE/HT/58). (Printed: REF. I.S. No. 15 : 2 -</text>
+  <text x="1098" y="362.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">1963. -&gt; Corrected: REF. IS : 2551 - 1963)</text>
+  <text x="1098" y="377.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[2] Medium (Omitted Plate &amp; Hole Dimensions): Overall 250 x 200 mm plate omits vertical</text>
+  <text x="1098" y="390" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">gap dims (20 mm above &amp; below middle band), inner horizontal gap dims (15 mm either</text>
+  <text x="1098" y="402.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">side of 60 mm skull box), mounting hole diameter (~7.5 mm for &gt;=6 mm bolt), hole edge</text>
+  <text x="1098" y="415" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">offsets, and corner radius. (Printed: Gaps, hole dia/offsets &amp; corner radius unstated</text>
+  <text x="1098" y="427.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">-&gt; Corrected: Computed exact gaps: 15+35+20*+60+20*+35+15 = 200 mm;</text>
+  <text x="1098" y="440" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">15+65+15*+60+15*+65+15 = 250 mm.)</text>
+  <text x="1098" y="455" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[3] Low (Title Block Date Conflict &amp; Language Note): RE-DRAWN BY box prints 23-9-88 /</text>
+  <text x="1098" y="467.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">30.9.88 while title block prints 10-11-88; Note misspells 'ATLEAST'; plate includes</text>
+  <text x="1098" y="480" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">Hindi + Bengali without English 'DANGER' / 'VOLTS'. (Printed: Dates 23-9-88, 30.9.88 vs</text>
+  <text x="1098" y="492.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">10-11-88; ATLEAST; no English text -&gt; Corrected: Corrected 'AT LEAST'; preserved title</text>
+  <text x="1098" y="505" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">block date 10-11-88 and recorded redrawn dates.)</text>
+  <text x="1560" y="912" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-decoration="underline">ALL DIMENSIONS ARE IN MM.</text>
+  <text x="1112" y="1083" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: RE-DRAWN BY: CHAKRABORTY (23-9-88) / S.K. MONDAL D.E.(TECH) (30.9.88).</text>
+  <rect x="1124" y="920" width="440" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="1124" y1="954" x2="1564" y2="954" class="outline"/>
+  <text x="1344" y="934" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="1344" y="947" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="1124" y1="974" x2="1564" y2="974" class="outline"/>
+  <text x="1344" y="968" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. HQ.</text>
+  <line x1="1124" y1="1036" x2="1564" y2="1036" class="outline"/>
+  <text x="1344" y="996" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">DANGER NOTICE PLATE FOR 33 KV INSTALLATION</text>
+  <line x1="1388" y1="1036" x2="1388" y2="1095" class="outline"/>
+  <line x1="1124" y1="1050.75" x2="1388" y2="1050.75" class="thin"/>
+  <line x1="1124" y1="1065.5" x2="1388" y2="1065.5" class="thin"/>
+  <line x1="1124" y1="1080.25" x2="1388" y2="1080.25" class="thin"/>
+  <text x="1130" y="1047" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="1130" y="1061.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="1130" y="1076.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : -</text>
+  <text x="1130" y="1091.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : FULL SIZE (SHOWN 3.6:1)</text>
+  <line x1="1388" y1="1074.35" x2="1564" y2="1074.35" class="outline"/>
+  <text x="1476" y="1049" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1476" y="1066" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/LF/36</text>
+  <text x="1394" y="1088.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 10-11-88</text>
+</svg>

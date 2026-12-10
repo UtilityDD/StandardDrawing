@@ -1,0 +1,108 @@
+{
+  "page": 33,
+  "index_sl": "33",
+  "drg_no": "RE/HT/45",
+  "title": "DETAILS OF SAL WOOD SUPPORT, X-ARM, BRACINGS AND M.S. STRAPS FOR 33 KV OVER HEAD LINES",
+  "index_title": "Details of Fittings for Single Salwood Pole 33 Kv",
+  "scale": "1:10 / 1:5 (Printed 1 cm / 2 cm to a metre)",
+  "units": "mm",
+  "date": "1.8.90",
+  "reproduced_from": "RE/HT/45 DATED: 10.10.75 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._040.jpg",
+  "svg_file": "SVG/033_RE-HT-45.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "Treated Salwood Pole",
+      "specification": "8000 mm long, 127 mm top dia, 203 mm bottom dia, 30 deg top roof chamfer, 100x20 mm cross-arm gain at 280 mm, 22 phi & 18 phi holes at 460 mm spacing, 22 phi kicking-block hole at 600 mm from butt",
+      "material": "Treated Salwood (Shorea robusta)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Wooden Cross Arm",
+      "specification": "100 x 100 x 1675 mm treated wood; two 26 phi pin holes at 1525 mm c/c (75 mm from ends), 22 phi center pole hole, two 14 phi brace holes at 150 mm from ends (flagged vs 225 mm on RE/HT/44)",
+      "material": "Treated Salwood",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.3",
+      "item_name": "Wooden Cross Bracing",
+      "specification": "50 x 50 mm treated wood, 611/676 mm c/c with bevelled upper end, 18 phi & 14 phi holes",
+      "material": "Treated Salwood",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.4A",
+      "item_name": "M.S. Strap (Upper, 205 mm)",
+      "specification": "40 x 6 mm M.S. flat x 205 mm long with three 14 phi holes (20+115+50+20 mm)",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.4B",
+      "item_name": "M.S. Strap (Lower, 155 mm)",
+      "specification": "40 x 6 mm M.S. flat x 155 mm long with one 18 phi + two 14 phi holes (20+65+50+20 mm)",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/45",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-033-1",
+      "category": "Scale Error",
+      "severity": "High",
+      "summary": "Printed scales '1 CM TO A METRE' (1:100, Fig. 2) and '2 CM TO A METRE' (1:50, Figs. 3 & 4) are off by 10x; actual intended scales are 10 CM TO A METRE (1:10) and 20 CM TO A METRE (1:5).",
+      "printed": "SCALE: 1 CM TO A METRE (Fig. 2); 2 CM TO A METRE (Figs. 3 & 4)",
+      "corrected": "10 CM TO A METRE (1:10) and 20 CM TO A METRE (1:5)",
+      "action_in_svg": "Annotated corrected 1:10 / 1:5 scale alongside printed scale labels."
+    },
+    {
+      "id": "INC-033-2",
+      "category": "Cross-Sheet Geometry",
+      "severity": "Medium",
+      "summary": "Fig. 2 places 14 phi brace holes 150 mm from cross-arm ends (687.5 mm from pole CL), conflicting with RE/HT/44 (75+150=225 mm from ends, 612.5 mm from CL); kicking-block hole 600 mm from butt conflicts with 500 mm on RE/HT/44.",
+      "printed": "150 mm from arm end (Fig. 2); 600 mm from butt (Fig. 1)",
+      "corrected": "Flagged 150 mm end offset and 600 mm butt offset vs RE/HT/44 (225 mm / 500 mm).",
+      "action_in_svg": "Highlighted 150 mm and 600 mm dimensions in amber."
+    },
+    {
+      "id": "INC-033-3",
+      "category": "Geometry / Triangle",
+      "severity": "Medium",
+      "summary": "For 460 mm drop and 612.5 mm (RE/HT/44) or 687.5 mm (RE/HT/45) run, c/c brace length is 766 mm (~715 mm from pole face) or 827 mm; Fig. 3 shows 611/676 mm (65 mm strap extension shown on top bevel end, matching 155 mm bottom strap rather than 205 mm top strap with 115 mm gap).",
+      "printed": "611 / 676 mm brace with 65 mm extension on bevel end",
+      "corrected": "Modeled Fig. 3 geometry with 611/676 mm & 65 mm extension and flagged triangle/strap mismatch.",
+      "action_in_svg": "Highlighted 611 / 676 / 65 dimensions and noted strap pairing."
+    },
+    {
+      "id": "INC-033-4",
+      "category": "Typographical Error",
+      "severity": "Low",
+      "summary": "Fig. 2 title misspelled 'CROOS ARM' instead of 'CROSS ARM'.",
+      "printed": "DETAILS OF WOODEN CROOS ARM",
+      "corrected": "DETAILS OF WOODEN CROSS ARM",
+      "action_in_svg": "Corrected spelling in Fig. 2 title."
+    }
+  ],
+  "notes": [
+    "1. All dimensions are in mm.",
+    "2. Reproduced from Drg. No. RE/HT/45 dated 10.10.75 with revisions."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "page": 42,
+  "index_sl": "42",
+  "drg_no": "RE/HT/53",
+  "title": "GENERAL ARRANGEMENT OF SALWOOD SUPPORT AT INTERMEDIATE CORNER LOCATION FOR 11 KV OVERHEAD LINE",
+  "index_title": "Single Salwood Pole Support for 11 Kv O.H. Line at Intermediate Corner Location",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN mm.",
+  "date": "18.7.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/53 DT. 8.7.78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._048.jpg",
+  "svg_file": "SVG/042_RE-HT-53.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "E. MAXIMUM PERMISSIBLE DEVIATIONS",
+      "headers": [
+        "CONDUCTOR SIZE (ACSR)",
+        "50 SQ.MM",
+        "30 SQ.MM"
+      ],
+      "rows": [
+        [
+          "MAXIMUM PERMISSIBLE DEVIATION",
+          "5 DEG",
+          "10 DEG"
+        ]
+      ]
+    },
+    {
+      "title": "F. NUMBER OF STAYS AND PINS REQUIRED",
+      "headers": [
+        "ITEM",
+        "50 SQ.MM (UPTO 5 DEG)",
+        "30 SQ.MM (UPTO 10 DEG)"
+      ],
+      "rows": [
+        [
+          "NO. OF STAYS REQUIRED",
+          "1",
+          "1"
+        ],
+        [
+          "NO. OF PINS REQUIRED",
+          "1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "title": "G. DETAILS OF STAY FOUNDATION (PRE CAST)",
+      "headers": [
+        "ITEM",
+        "SIZE"
+      ],
+      "rows": [
+        [
+          "STAY SIZE",
+          "7/3.15 MM"
+        ],
+        [
+          "FOUNDATION SIZE",
+          "700 x 400 x 75"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "A. STAY WIRE SIZE AND SPECIFICATIONS (AS PER IS 2141-1979): FOR 50 & 30 SQ.MM ACSR CONDUCTORS (NOMINAL AREA), SIZE 7/3.15 MM GALVANISED STEEL STAY, GRADE 2, 70 KGF/MM^2.",
+    "B. STAY SET SIZE AND SPECIFICATIONS (AS PER DRG. NO. RE/LE/3): (i) ROD LENGTH 1.83 M, DIA 20 MM (3/4\"), MIN. BREAKING LOAD 7900 KG; (ii) ANCHOR PLATE 230 x 230 MM (9\" x 9\") SQUARE & 6 MM (1/4\") THICK; (iii) ONE STAY SET PER STAY.",
+    "C. INSULATOR PIN: (AS PER IS 2486/PART II-1974) S165P, MINIMUM FAILING LOAD 5 KN (AS PER DRG. NO. RE/LF/33).",
+    "D. MINIMUM PERMISSIBLE ANGLE BETWEEN STAY AND SUPPORT = 45 DEG.",
+    "1) FOR FURTHER DETAILS SEE DRG. NOS. RE/HT/51.",
+    "2) FOR CORNER SUPPORT USE STOUTEST POLES i.e. POLES WITH HIGHER TOP AND BOTTOM DIA.",
+    "3) THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/53 DT. 8.7.78 WITH REVISIONS.",
+    "ALL DIMENSIONS ARE IN MM."
+  ]
+}

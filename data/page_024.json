@@ -1,0 +1,89 @@
+{
+  "page": 24,
+  "index_sl": "24",
+  "drg_no": "RE/LF/44",
+  "title": "DETAILS OF V-BRACKET & TOP ADAPTER FOR 11 KV LINE ON P.C.C. POLE (8.00 M LONG, W.L. 200 KG, F.O.S. 2.5) AT TANGENT LOCATION",
+  "index_title": "M.S. 'V' Bracket & Top Adopter for 11 Kv Line on P.C.C. Pole",
+  "scale": "1:10",
+  "units": "mm",
+  "date": "15.6.90",
+  "reproduced_from": "RE/LF/44 DT. 4.2.82 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._033.jpg",
+  "svg_file": "SVG/024_RE-LF-44.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "M.S. 'V' Bracket (11 kV)",
+      "specification": "75 x 40 mm M.S. channel, 45° mitered butt-welded bends, 1220 mm pin hole c/c (1370 mm overall), 460 mm height, two 22 mm dia top holes + two 22 mm dia base holes at 235 mm c/c",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/44",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-A",
+      "item_name": "Top Adapter Vertical Channel",
+      "specification": "75 x 40 mm M.S. channel, 307.5 mm overall height, continuously welded",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/44",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-B",
+      "item_name": "Top Adapter Cap Channel",
+      "specification": "100 x 50 mm M.S. channel, 100 mm long, one 22 mm dia central hole (25+25 mm)",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/44",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-C",
+      "item_name": "Top Adapter Pole Clamp Flat",
+      "specification": "75 x 8 mm M.S. flat, 295 mm long, two 22 mm dia holes at 225 mm c/c",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/44",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-024-1",
+      "category": "V-Bracket Width & Trigonometry Conflict (Fig-1)",
+      "severity": "High",
+      "summary": "Overall top hole c/c (1220 mm) + 2×75 mm ends requires 1370 mm overall tip-to-tip width, conflicting by 200 mm with bottom spans 422.5 + 325 + 422.5 = 1170 mm. Furthermore, 460 mm height with 75 mm channel (385 mm rise) at 45° requires 385 mm leg run -> 400 mm bottom outer base (338 mm inner) and 485 mm tip-to-outer-bend (422.5 came from (1220-325)/2 - 25 = 422.5, which is inner-bend run at 42.3°, not tip-to-bend at 45°).",
+      "printed": "422.5 + 325 + 422.5 = 1170 mm vs 1220+150 = 1370 mm; 45° @ 460h",
+      "corrected": "Modeled exact 45° mitered 75×40 channel: 1220 hole c/c (1370 overall), 460 h, 131.1 top arm, 400 bottom outer base, 485 tip-to-bend.",
+      "action_in_svg": "Fixed Fig-1 geometry to true 45° / 1370 mm and flagged printed 422.5 / 325."
+    },
+    {
+      "id": "INC-024-2",
+      "category": "Height Extension Ambiguity (Fig-2)",
+      "severity": "Medium",
+      "summary": "Top Adapter overall height is 307.5 mm, while sub-dimensions show 100 mm top cap + 170 mm (= 270 mm to base-hole centerline) + 37.5 mm (half of 75 mm base flat) = 307.5 mm, but the 170 mm lower extension line visually drifts near the flat top edge.",
+      "printed": "100 + 170 + 75 vs 307.5",
+      "corrected": "Aligned 170 mm from bottom of 100 mm cap to the 22 dia hole centerline (100 + 170 + 75/2 = 307.5 mm).",
+      "action_in_svg": "Drawn with exact 100 + 170 + 37.5 = 307.5 mm geometry."
+    },
+    {
+      "id": "INC-024-3",
+      "category": "Spelling Typos",
+      "severity": "Low",
+      "summary": "'TOP ADOPTER' printed instead of 'TOP ADAPTER' (title block, Fig-2, Note 1); 'CONTINUCUSLY WELDED' printed instead of 'CONTINUOUSLY WELDED'.",
+      "printed": "TOP ADOPTER; CONTINUCUSLY WELDED",
+      "corrected": "TOP ADAPTER; CONTINUOUSLY WELDED",
+      "action_in_svg": "Corrected spellings in SVG while preserving reference traceability."
+    }
+  ],
+  "notes": [
+    "For fixing arrangement ref. Drg. No. RE/PCC/15; for P.C.C. pole ref. Drg. No. RE/PCC/11B.",
+    "Reproduced from Drg. No. RE/LF/44 dt. 4.2.82 with revisions."
+  ]
+}

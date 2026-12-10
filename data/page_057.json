@@ -1,0 +1,242 @@
+{
+  "page": 57,
+  "index_sl": "57",
+  "drg_no": "RE/PCC/16",
+  "title": "CROSSING ARRANGEMENT WITH P.C.C. POLE (8.0 M LONG W.L. 200 KG) WITH EXTN. FOR 11 KV OVERHEAD LINES",
+  "index_title": "Extension of 8.00 M P.C.C. Pole for Cradle Guard",
+  "scale": "1:20",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "22.6.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/PCC/16 DT. 23.5.79 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_004.jpg",
+  "svg_file": "SVG/057_RE-PCC-16.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "V-BRACKET 75 x 40 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "EXTN. CHANNEL CUM TOP ADOPTOR 100 x 50 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "BARBED WIRE TYPE-B, IS 278/1969, SIZE 6",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "NOT SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "M.S. CLAMP 65 x 6 MM",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "M.S. CLAMP 65 x 6 MM",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "EARTHING SET",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "TIE PIECE 65 x 6, 480 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "GUARD WIRE 5 MM G.I. WIRE",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "NOT SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "CROSS LACING 4 MM G.I. WIRE, 2.8 M LONG",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "RE/HT/59 (as read)",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "DOUBLE ENDED EYE BOLT 20 MM DIA",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "RE/LF/6 FIG-2 (as read); NOT SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "CRADLE GUARD CHANNEL 75 x 40 x 2.35 MM LG",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "12",
+      "item_name": "STAY SET & STAY WIRE (Y-TYPE) 7/3.15 MM",
+      "specification": "",
+      "material": "",
+      "qty": "1 SET",
+      "unit": "",
+      "ref_drg": "RE/HT/55 (as read)",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "-",
+      "item_name": "M.S. HEX NUTS & BOLTS WITH STD WASHERS:",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "13",
+      "item_name": "20 MM DIA, 75 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "NOT SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "14",
+      "item_name": "20 MM DIA, 50 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "15",
+      "item_name": "16 MM DIA, 50 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "B. PERMISSIBLE MAXIMUM WIND SPAN FOR 11 KV O.H. LINES (FACTOR OF SAFETY = 2.5)",
+      "headers": [
+        "EXTN. CHANNEL CUM TOP ADOPTOR (m)",
+        "HEIGHT OF CRADLE GUARD FROM G.L. (m)",
+        "30 SQ.MM ACSR (AL AREA) - SPAN (m)",
+        "50 SQ.MM ACSR (AL AREA) - SPAN (m)"
+      ],
+      "rows": [
+        [
+          "1.381",
+          "6.0",
+          "55",
+          "46"
+        ],
+        [
+          "1.881",
+          "6.5",
+          "50",
+          "42"
+        ],
+        [
+          "2.381",
+          "7.0",
+          "46",
+          "38"
+        ],
+        [
+          "2.881",
+          "7.5",
+          "42",
+          "35"
+        ],
+        [
+          "3.381",
+          "8.0",
+          "38",
+          "32"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-057-1",
+      "category": "BOM Omission",
+      "severity": "Medium",
+      "summary": "Mark 3 (barbed wire) has no quantity; Marks 3, 8 and 13 are marked 'NOT SHOWN' in the reference column, so their source drawing is not identified.",
+      "printed": "Mark 3 qty '-', Marks 3, 8, 13 reference 'NOT SHOWN'",
+      "corrected": "Retained as printed; quantities and references required."
+    },
+    {
+      "id": "INC-057-2",
+      "category": "Legibility - Reference Numbers",
+      "severity": "Low",
+      "summary": "Several reference numbers in the BOM (Marks 9, 10, 12) and the IS number for Mark 3 (IS 278/1969 vs IS 278/1978 on other sheets) are partly illegible or inconsistent.",
+      "printed": "IS 278/1969 (Mark 3); RE/HT/59, RE/LF/6, RE/HT/55 (as read)",
+      "corrected": "Verify; other sheets cite IS 278/1978."
+    }
+  ],
+  "notes": [
+    "C. LINE DEVIATION: NIL.",
+    "N.B. THIS DRG. REPRODUCED FROM DRG. NO. RE/PCC/16 DT. 23.5.79 WITH REVISIONS.",
+    "ALL DIMENSIONS ARE IN MM."
+  ]
+}

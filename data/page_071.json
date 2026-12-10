@@ -1,0 +1,96 @@
+{
+  "page": 71,
+  "index_sl": "67 (Sh 5/8)",
+  "drg_no": "RE/SC/21 (SH 5/8)",
+  "title": "DETAILS OF CLAMPS AND FITTINGS FOR SERVICE CONNECTIONS (SHEET 5 OF 8)",
+  "index_title": "Details of Clamps and Fittings for Service Connections (Sheet 5 of 8)",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "15.7.90",
+  "reproduced_from": "THIS DRG. IS REPRODUCED FROM DRG. NO. RE/SC/21 SH 5 OF 8 DT. 11.8.76 WITH REVISIONS (PARTLY LEGIBLE).",
+  "source_jpg": "JPEG/Microsoft Word - drawing._064.jpg",
+  "svg_file": "SVG/071_RE-SC-21_Sh5of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "FITTINGS & CLAMPS (ITEM NO. AS CALLED OUT)",
+      "headers": [
+        "ITEM",
+        "FITTING",
+        "DIMENSIONS / NOTES (mm)"
+      ],
+      "rows": [
+        [
+          "1",
+          "G.I. THIMBLE",
+          "Length 30; width 13"
+        ],
+        [
+          "2",
+          "C.I. REEL",
+          "Dia 38; 20 dia hole; overall 50; groove 6 R"
+        ],
+        [
+          "3",
+          "G.I. STRAP AT SERVICE PIPE",
+          "38 x 5 F.I.; 150 long; 12 dia bolts; 110; 75; 50"
+        ],
+        [
+          "4",
+          "G.I. HOOK SPIKE",
+          "Length 225; 25 dia head"
+        ],
+        [
+          "5",
+          "G.I. STUD BOLT",
+          "Length 225; M.S. bolt with washer"
+        ],
+        [
+          "6",
+          "EARTH TERMINAL CONNECTOR",
+          "10 dia stud bolt, length as per number of terminals, max. 165; hex nuts; conduit saddle; earthing leads"
+        ],
+        [
+          "7",
+          "F.I. CLAMP FOR FIXING STEEL PIPE TO WALL",
+          "38 x 5 F.I.; 12 dia hole for stud bolts; 40 mm bore -> 48.3 OD; 50 mm bore -> 60.3 OD"
+        ],
+        [
+          "8",
+          "PORCELAIN REEL INSULATOR",
+          "Suits 6, 10 & 16 sq.mm 4-core cables (dims 46 / 22 / 56); suits 2.5 & 4.0 sq.mm 2-core cables (dims 38 / 14 / 28)"
+        ],
+        [
+          "9",
+          "CAST ALUMINIUM CUT-OUT BOX",
+          "Overall 107 x 80 (approx.); hole for 3/4 dia M.S. split pin"
+        ],
+        [
+          "10",
+          "F.I. STRAP AT ISOLATOR POLE",
+          "38 x 5 F.I.; 215 long; 14 dia hole for 12 dia bolt; 18 dia bolt for insulator pin; 90 / 100 / 50 / 25"
+        ],
+        [
+          "11",
+          "F.I. CLAMP FOR FIXING C.I. REEL TO STEEL TUBE",
+          "38 x 5 F.I.; 14 dia hole to suit 12 dia bolts; 40 / 40 / 20 / 22"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-071-1",
+      "category": "Legibility",
+      "severity": "Low",
+      "summary": "Several dimensions on the reel insulator, cut-out box and clamp views are small and partly illegible on the scan; the values in this record are best readings.",
+      "printed": "Partly illegible",
+      "corrected": "Verify against original."
+    }
+  ],
+  "notes": [
+    "ALL METAL FITTINGS SHOULD BE GALVANISED.",
+    "THIS DRG. IS REPRODUCED FROM DRG. NO. RE/SC/21 SH 5 OF 8 DT. 11.8.76 WITH REVISIONS (PARTLY LEGIBLE)."
+  ]
+}

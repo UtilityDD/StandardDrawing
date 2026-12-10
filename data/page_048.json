@@ -1,0 +1,65 @@
+{
+  "page": 48,
+  "index_sl": "48",
+  "drg_no": "RE/HT/58",
+  "title": "DANGER NOTICE PLATE FOR 11 KV INSTALLATION",
+  "index_title": "11 Kv Danger Board",
+  "scale": "FULL SIZE",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "30-6-90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/58 DATED 11-8-78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._053.jpg",
+  "svg_file": "SVG/048_RE-HT-58.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PLATE LAYOUT (AS DIMENSIONED ON DRAWING)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Overall plate width",
+          "250"
+        ],
+        [
+          "Overall plate height",
+          "200"
+        ],
+        [
+          "Word 'Danger' (Hindi/Bengali) - width x height",
+          "100 x 35"
+        ],
+        [
+          "Figures '11000' (English) - height / margin",
+          "20 / 15, 65"
+        ],
+        [
+          "Skull & cross-bones - centre block",
+          "60 wide; 15 margins"
+        ],
+        [
+          "Word 'Volts' (English) - block",
+          "65 wide; 15 margin"
+        ],
+        [
+          "Bottom word 'Bipad' (Bengali 'Danger') - width x height",
+          "100 x 35"
+        ],
+        [
+          "Corner fixing holes",
+          "Not less than 6 mm dia G.I. bolt"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "THE PLATE SHALL BE MADE FROM M.S. AT LEAST 2 MM THICK AND VITREOUS ENAMELLED WHITE WITH LETTERING, FIGURES & THE CONVENTIONAL SKULL & BONES IN ENGLISH AND BLACK COLOUR ON THE FRONT SIDE. THE REAR SIDE OF THE PLATE SHALL ALSO BE ENAMELLED.",
+    "1) THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/58 DATED 11-8-78 WITH REVISIONS.",
+    "2) ALL DIMENSIONS ARE IN MM.",
+    "3) BIS: IS: 2551-1965."
+  ]
+}

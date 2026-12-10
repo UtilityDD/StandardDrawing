@@ -1,0 +1,141 @@
+{
+  "page": 54,
+  "index_sl": "54",
+  "drg_no": "RE/PCC/3A",
+  "title": "INTERMEDIATE SECTION D.P. USING 8 M (200 KG) P.C.C. POLE, 11 KV O.H. LINE",
+  "index_title": "Intermediate D.P. for 11 Kv Line on 8.00 M P.C.C. Pole",
+  "scale": "STATED ABOVE",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "1.1.90",
+  "reproduced_from": "THIS DRAWING SUPERSEDES DRG. NO. RE/PCC/3A DT. 30.9.88.",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_003.jpg",
+  "svg_file": "SVG/054_RE-PCC-3A.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PRINCIPAL DIMENSIONS (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Pole length (overall)",
+          "8000"
+        ],
+        [
+          "Spacing of cross-arm / bracing levels (3 x)",
+          "2100 each"
+        ],
+        [
+          "Ground-line to pole base (buried length)",
+          "1500"
+        ],
+        [
+          "Cross-arm bay spacing (outer / centre)",
+          "450 / 600 / 600 / 450, end 75"
+        ],
+        [
+          "Cross-arm top to top of pole",
+          "200; 40"
+        ],
+        [
+          "Base footing (width / bearing)",
+          "500 each; 1200 between centres"
+        ],
+        [
+          "Clamp 'A' (65 x 6 flat, 100 x 155 body)",
+          "22 dia hole; 35 / 20 offsets"
+        ],
+        [
+          "Strap detail (240 x 65, holes 100 / 100)",
+          "18 dia hole; 20 end offset"
+        ],
+        [
+          "Clamp 'C' (50 x 6 flat), body 170",
+          "18 dia hole"
+        ],
+        [
+          "Clamp 'D' (50 x 6 flat), body 200",
+          "18 dia hole"
+        ],
+        [
+          "Cross bracing angle",
+          "50 x 50 x 6 M.S. angle"
+        ],
+        [
+          "Channel (cross-arm)",
+          "75 x 40 M.S. channel"
+        ]
+      ]
+    },
+    {
+      "title": "4. NUMBER OF STAYS REQUIRED",
+      "headers": [
+        "SIZE OF POWER CONDUCTOR",
+        "3 x 30 SQ.MM ACSR: NIL",
+        "3x30: UP TO 30 DEG",
+        "3x30: ABOVE 30 TO 60 DEG",
+        "3 x 50 SQ.MM ACSR: NIL",
+        "3x50: UP TO 30 DEG",
+        "3x50: ABOVE 30 TO 60 DEG"
+      ],
+      "rows": [
+        [
+          "RESULTANT STAYS",
+          "-",
+          "1",
+          "1",
+          "-",
+          "1",
+          "2"
+        ],
+        [
+          "LINE STAYS",
+          "-",
+          "-",
+          "2 x 2",
+          "2 x 2",
+          "2 x 2",
+          "2 x 2"
+        ],
+        [
+          "Y STAYS",
+          "1 x 2",
+          "1 x 2",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-054-1",
+      "category": "Missing Detail",
+      "severity": "Medium",
+      "summary": "Note 5 states the earthing arrangement is not shown in the drawing, whereas the other 11 kV and 33 kV sheets in this series refer to earth electrode / earthing sets (e.g. RE/LF/31). The earthing reference should be added.",
+      "printed": "EARTHING ARRANGEMENT NOT SHOWN IN THE DRAWING.",
+      "corrected": "Retained as printed; cross-reference to earthing standard required."
+    },
+    {
+      "id": "INC-054-2",
+      "category": "Stay Table Legibility",
+      "severity": "Low",
+      "summary": "The stay table column for 3 x 50 sq.mm 'Nil' deviation and the Y-stay row are partly illegible; transcribed as best read.",
+      "printed": "Partly illegible",
+      "corrected": "Verify against original."
+    }
+  ],
+  "notes": [
+    "1. THE CONDUCTOR USED: 3 NO. 30 SQ.MM ACSR OR 3 NO. 50 SQ.MM ACSR.",
+    "2. THE SIZE OF STAY WIRE: 7/3.15 MM (UTS 3626 KG); THE SIZE OF STAY-SET 1.83 M LONG, 20 MM DIA.",
+    "3. MINIMUM PERMISSIBLE STAY ANGLE: 45 DEG.",
+    "4. NUMBER OF STAYS REQUIRED: AS PER TABLE ABOVE.",
+    "5. EARTHING ARRANGEMENT NOT SHOWN IN THE DRAWING.",
+    "6. THIS DRAWING SUPERSEDES DRG. NO. RE/PCC/3A, DT. 30.9.88."
+  ]
+}

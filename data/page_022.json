@@ -1,0 +1,51 @@
+{
+  "page": 22,
+  "index_sl": "22",
+  "drg_no": "RE/LF/41",
+  "title": "415/240 VOLT SHACKLE INSULATOR (TYPE-I)",
+  "index_title": "415/240 Volt Shackle Insulator (Type-I)",
+  "scale": "FULL SIZE",
+  "units": "mm",
+  "date": "25.6.90",
+  "reproduced_from": "RE/LF/41 DT. 21.10.78 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._031.jpg",
+  "svg_file": "SVG/022_RE-LF-41.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "415/240 V Shackle Insulator (Type-I)",
+      "specification": "90 mm max OD (85 mm lower skirt) x 75 mm height, 15 mm dia bore, 10 mm min groove throat (5R), 40 mm unglazed top/bottom bearing faces",
+      "material": "Glazed Porcelain (IS:1445-1977)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/41",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-022-1",
+      "category": "Missing Units Note",
+      "severity": "Low",
+      "summary": "Drawing omits the general units declaration ('ALL DIMENSIONS ARE IN MM.').",
+      "printed": "[units note omitted]",
+      "corrected": "ALL DIMENSIONS ARE IN MM.",
+      "action_in_svg": "Added explicit 'ALL DIMENSIONS ARE IN MM.' above title block."
+    },
+    {
+      "id": "INC-022-2",
+      "category": "Title Formatting & Index Match",
+      "severity": "Low",
+      "summary": "Title block prints 'TYPE - 1' (Arabic numeral), whereas Index and companion sheet RE/LF/38 print 'TYPE-I' (Roman numeral).",
+      "printed": "415/240 VOLT SHACKLE INSULATOR TYPE - 1",
+      "corrected": "415/240 VOLT SHACKLE INSULATOR (TYPE-I)",
+      "action_in_svg": "Standardized title and verified 75 mm height x 15 mm bore compatibility with RE/LF/38 fittings."
+    }
+  ],
+  "notes": [
+    "Insulator per IS-1445-1977.",
+    "Portions marked dashed (---) shall be unglazed.",
+    "Reproduced from Drg. No. RE/LF/41 dt. 21.10.78 with revisions."
+  ]
+}

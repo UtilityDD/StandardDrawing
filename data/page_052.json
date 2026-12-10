@@ -1,0 +1,106 @@
+{
+  "page": 52,
+  "index_sl": "52",
+  "drg_no": "RE/HT/65",
+  "title": "DETAILS OF CROSS ARM & E.W. BRACKET FOR 33 KV DOUBLE CIRCUIT SUPPORTING STRUCTURE",
+  "index_title": "Cross Arm & Earth Wire for 33 Kv Double Circuit",
+  "scale": "3/4\" = 1'-0\"",
+  "units": "DIMENSIONS IN FEET-INCHES (AS PRINTED).",
+  "date": "18-8-90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. AX/206 DATED 27-7-79 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._020.jpg",
+  "svg_file": "SVG/052_RE-HT-65.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PT. NO. 1 - 4\" x 2\" x 1/4\" R.S.C. CROSS ARM",
+      "headers": [
+        "ITEM",
+        "DIMENSION (AS PRINTED)"
+      ],
+      "rows": [
+        [
+          "Overall length of cross arm",
+          "8'-6\""
+        ],
+        [
+          "Centre spacing of rail pole fixing",
+          "3'-0\""
+        ],
+        [
+          "Overall depth / height",
+          "1'-9\""
+        ],
+        [
+          "End hole dia (both ends)",
+          "15/16\" dia"
+        ],
+        [
+          "Rail pole bolt spacing",
+          "9\" each side; 10\" end"
+        ],
+        [
+          "Bolt: 3/4\" dia x 2\" long hex bolt & nut",
+          "Fixing bolt"
+        ],
+        [
+          "Bolt: 5/8\" x 2 7/8\" long sq. head bolt, hex nut",
+          "Holding C.I. packing piece"
+        ],
+        [
+          "Angle of splay arms",
+          "45 deg"
+        ]
+      ]
+    },
+    {
+      "title": "PT. NO. 2 - E.W. BRACKET (AS PRINTED)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (AS PRINTED)"
+      ],
+      "rows": [
+        [
+          "Members",
+          "2 1/2\" x 2 1/2\" x 1/4\" L, 2 1/2\" long; 3\" x 3\" x 1/4\" L"
+        ],
+        [
+          "Overall width / centre spacing",
+          "3'-0\""
+        ],
+        [
+          "Overall height",
+          "2'-2 1/8\""
+        ],
+        [
+          "Holes",
+          "11/16\" dia (4 nos.)"
+        ],
+        [
+          "Fixing bolts",
+          "3/4\" dia x 4\" long hex bolt & nut; 5/8\" dia x 1 3/4\" long hex bolt & nut"
+        ],
+        [
+          "C.I. reel for E.W.",
+          "See RE/LF/10 (fig.)"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-052-1",
+      "category": "Dimension Legibility",
+      "severity": "Low",
+      "summary": "End-section dimension of the cross arm ('4\" x 0\" x 1/4\"') and the outer splay dimensions are partly illegible on the scan; transcribed as best read.",
+      "printed": "4\" x 0 x 1/4\" (partly legible)",
+      "corrected": "Verify against the original sheet."
+    }
+  ],
+  "notes": [
+    "1. THIS DRG. REPRODUCED FROM DRG. NO. AX/206 DATED 27-7-79 WITH REVISIONS.",
+    "2. M.S. CLAMP: FOR DETAILS SEE DRG. NO. RE/LF/10 FIG-1.",
+    "3. C.I. PACKING PIECE: FOR DETAILS SEE DRG. NO. RE/LF/10 DT 12.6.90, FIG-2."
+  ]
+}

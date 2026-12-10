@@ -1,0 +1,69 @@
+{
+  "page": 23,
+  "index_sl": "23",
+  "drg_no": "RE/LF/43",
+  "title": "PORCELAIN GUY STRAIN INSULATORS",
+  "index_title": "Porcelain Guy Strain Insulator",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "6.7.90",
+  "reproduced_from": "RE/LF/43 DT. 7.12.79 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._032.jpg",
+  "svg_file": "SVG/023_RE-LF-43.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "Guy Strain Insulator, Designation-A (L.T.)",
+      "specification": "90 mm long x 65 mm max rib dia (45±1.5 body), 16.0±1.5 mm holes at 45±3 mm c/c, min failing load 44,000 N, min creepage 41 mm (IS:5300)",
+      "material": "Glazed Porcelain (IS:5300-1969)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/43",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Guy Strain Insulator, Designation-C (11 kV)",
+      "specification": "140 mm long x 85 mm max rib dia (60±1.5 body), 25.0±1.5 mm holes at 80±6 mm c/c, min failing load 88,000 N, min creepage 57 mm (IS:5300)",
+      "material": "Glazed Porcelain (IS:5300-1969)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/43",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-023-1",
+      "category": "Omitted Creepage Distances",
+      "severity": "High",
+      "summary": "Fig-1 (Designation A) prints 'CREEPAGE DISTANCE =' with a blank dotted line; Fig-2 (Designation C) omits the creepage distance line entirely. Per IS:5300-1969, minimum creepage distances are 41 mm (Desig. A) and 57 mm (Desig. C).",
+      "printed": "Fig-1: CREEPAGE DISTANCE = [blank]; Fig-2: [omitted]",
+      "corrected": "Fig-1: 41 mm min* (IS:5300-1969); Fig-2: 57 mm min* (IS:5300-1969)",
+      "action_in_svg": "Populated IS:5300 creepage values flagged in amber."
+    },
+    {
+      "id": "INC-023-2",
+      "category": "Hole Position Asymmetry & Missing Edge Margin",
+      "severity": "Low",
+      "summary": "Both Fig-1 and Fig-2 omit explicit end-wall thickness from end to hole center, giving only '65 MAX' / '105 MAX' from right edge of left hole to right end (drawn slightly left-biased vs symmetric (90-45)/2 = 22.5 mm and (140-80)/2 = 30 mm).",
+      "printed": "Un-dimensioned end wall; 65 MAX (Fig-1), 105 MAX (Fig-2)",
+      "corrected": "Modeled symmetrically: 22.5 mm end-to-CL in Fig-1 (59.5 mm <= 65 MAX) and 30 mm end-to-CL in Fig-2 (97.5 mm <= 105 MAX).",
+      "action_in_svg": "Drawn with symmetric hole placement within MAX bounds."
+    },
+    {
+      "id": "INC-023-3",
+      "category": "Title Block Blank Dept & Plurality",
+      "severity": "Low",
+      "summary": "Title block omits the department row ('R.E. HQ.'); Title block prints plural 'INSULATORS' vs Index 'Insulator'.",
+      "printed": "Dept: [blank]; PORCELAIN GUY STRAIN INSULATORS",
+      "corrected": "Dept: R.E. (H.Q.); PORCELAIN GUY STRAIN INSULATORS",
+      "action_in_svg": "Populated standard department row and flagged discrepancy."
+    }
+  ],
+  "notes": [
+    "Ref: IS:5300-1969.",
+    "Reproduced from Drg. No. RE/LF/43 dt. 7.12.79 with revisions."
+  ]
+}

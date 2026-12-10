@@ -1,0 +1,118 @@
+{
+  "page": 56,
+  "index_sl": "56",
+  "drg_no": "RE/PCC/15",
+  "title": "GENERAL ARRANGEMENT OF P.C.C. POLE (8.0 M LONG, W.L. 200 KG) FOR 11 KV O.H. LINES AT TANGENT LOCATION",
+  "index_title": "G.A. of 11 Kv Line on Single P.C.C. Pole 8.00 M Long",
+  "scale": "1:20",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "13.1.88",
+  "reproduced_from": "THIS DRAWING SUPERSEDES DRG. NO. RE/PCC/15 DT. 27.1.82.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._057.jpg",
+  "svg_file": "SVG/056_RE-PCC-15.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "'V' BRACKET: 75 x 40 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/LF/44",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "TOP ADOPTER: 75 x 40 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/LF/44",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "BARBED WIRE TYPE-B SIZE DESIGNATION 6",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "IS 278/1978",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "M.S. CLAMP 65 x 6",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "M.S. CLAMP 65 x 6",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "EARTHING SET",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "HEX NUTS & BOLTS WITH STD WASHERS: 20 MM DIA, 75 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "B. PERMISSIBLE MAXIMUM SPAN FOR 11 KV O.H. LINES (FACTOR OF SAFETY = 2.5, WIND ZONE 100 KG/M^2)",
+      "headers": [
+        "CONDUCTOR SIZE ACSR (sq.mm nom. Al area)",
+        "30",
+        "50"
+      ],
+      "rows": [
+        [
+          "MAX. PERMISSIBLE SPAN (m)",
+          "95",
+          "73.5"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-056-1",
+      "category": "BOM Omission",
+      "severity": "Medium",
+      "summary": "Mark 3 (barbed wire, IS 278/1978) has no quantity entered ('-').",
+      "printed": "Mark 3 - quantity '-'",
+      "corrected": "Retained as printed; quantity required."
+    }
+  ],
+  "notes": [
+    "C. LINE DEVIATION: NIL.",
+    "1) ALL DIMENSIONS ARE IN MM.",
+    "2) THIS DRAWING SUPERSEDES DRG. NO. RE/PCC/15 DT. 27.1.82."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "page": 40,
+  "index_sl": "40",
+  "drg_no": "RE/HT/51",
+  "title": "DETAILS OF SAL WOOD POLE AND FITTINGS FOR SINGLE POLE 11 KV OVER HEAD LINES",
+  "index_title": "Single Salwood Pole Fittings for 11 Kv O.H. Line",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN mm.",
+  "date": "8.8.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/51 DATE 8.7.78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._046.jpg",
+  "svg_file": "SVG/040_RE-HT-51.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "A. SPECIFICATIONS AND ASSUMED STRENGTH FOR TREATED WOOD POLES (IS 5978-1970)",
+      "headers": [
+        "HEIGHT OF POLE (m)",
+        "DIA TOP (mm)",
+        "DIA BOTTOM (mm)",
+        "AVG WEIGHT @12% MOISTURE (kg/m^3)",
+        "MOR (kg/cm^2)",
+        "MOE (kg/cm^2)",
+        "MAX CRUSHING (kg/cm^2)",
+        "SHEARING (kg/cm^2)"
+      ],
+      "rows": [
+        [
+          "8.0",
+          "127",
+          "203",
+          "815",
+          "845",
+          "125",
+          "425",
+          "85"
+        ]
+      ]
+    },
+    {
+      "title": "FIG. DETAILS OF FITTINGS",
+      "headers": [
+        "FIG.",
+        "ITEM",
+        "DIMENSIONS / NOTES (mm)"
+      ],
+      "rows": [
+        [
+          "FIG. 1",
+          "Wood pole (single pole location)",
+          "Overall length 8000; top dia 127; bottom dia 203; 22 dia hole and 18 dia hole for fixing; 100x50 channel to be welded (25 offset)."
+        ],
+        [
+          "FIG. 2",
+          "Sal wooden cross arm",
+          "Overall length 1370; span 1220 between centres; end allowance 75; holes 14 dia and 22 dia; 150 spacing at ends; 250 & 460 hole spacing (single pole)."
+        ],
+        [
+          "FIG. 3",
+          "Sal wooden cross bracing",
+          "Length 560; 495 overall; holes 14 dia; end spacing 25 / 50; scale 20 cm = 1 m."
+        ],
+        [
+          "FIG. 4",
+          "Top adopter (L 75x75x6)",
+          "Length 535; holes 22 dia (at 460) and 18 dia (at 30 from end); scale 10 cm = 1 m."
+        ],
+        [
+          "FIG. 5",
+          "40x6 F.I. link (X-bracing)",
+          "Lengths 205 (a) and 135 (b); holes 14 dia and 18 dia; spacing 20 / 50."
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [],
+  "notes": [
+    "I) THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/51 DATE 8.7.78 WITH REVISIONS.",
+    "II) ALL DIMENSIONS ARE IN MM."
+  ]
+}

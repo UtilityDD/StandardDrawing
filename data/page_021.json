@@ -1,0 +1,70 @@
+{
+  "page": 21,
+  "index_sl": "21",
+  "drg_no": "RE/LF/39",
+  "title": "PORCELAIN PIN INSULATOR & PIN FOR 415/240 V. OVER HEAD POWER LINES.",
+  "index_title": "L.T. Pin Type Insulator",
+  "scale": "1:1",
+  "units": "mm",
+  "date": "7.6.90",
+  "reproduced_from": "RE/LF/39 DT. 15-5-78 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._015.jpg",
+  "svg_file": "SVG/021_RE-LF-39.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "L.T. Porcelain Pin Insulator",
+      "specification": "80 mm base dia x 105 mm height, 55 mm crown / 50 mm neck dia, 10R min side groove, 15.94 (+0.2/-0.08) mm threaded pinhole",
+      "material": "Glazed Porcelain (IS:1445)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/39",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Insulator Pin (Forged) with Nut & Spring Washer",
+      "specification": "16 mm dia forged steel pin, 135 mm upper stalk (32±3 mm top thread), 32x5 mm collar, 125 mm lower shank (50 mm plain + 75 mm thread), hex nut & spring washer",
+      "material": "Hot-Dip Galvanised Forged Steel (IS:7935)",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/39",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-021-1",
+      "category": "Index vs Sheet Title",
+      "severity": "Low",
+      "summary": "Handbook index lists 'L.T. Pin Type Insulator', whereas the sheet title block reads 'PORCELAIN PIN INSULATOR & PIN FOR 415/240 V. OVER HEAD POWER LINES.' (covers both insulator Fig-1 and pin Fig-2).",
+      "printed": "Index: L.T. Pin Type Insulator",
+      "corrected": "PORCELAIN PIN INSULATOR & PIN FOR 415/240 V. OVER HEAD POWER LINES.",
+      "action_in_svg": "Used full sheet title block text and recorded index mismatch."
+    },
+    {
+      "id": "INC-021-2",
+      "category": "Spelling Typos in Notes",
+      "severity": "Low",
+      "summary": "Note 4 prints 'galvanished' instead of 'galvanised'; Note 5 prints 'Superceeds' instead of 'Supersedes'.",
+      "printed": "Note 4: galvanished; Note 5: Superceeds",
+      "corrected": "Note 4: galvanised; Note 5: Supersedes",
+      "action_in_svg": "Corrected both spellings in Notes."
+    },
+    {
+      "id": "INC-021-3",
+      "category": "Mandatory Dimension Box / Thread Fit",
+      "severity": "Low",
+      "summary": "Note 3 states enclosed dimensions in Fig-1 are mandatory, yet the critical pinhole thread bore (15.94 +0.20/-0.08 mm, matching 5/8\" / 16 mm nominal pin thread) is not enclosed in a dashed box.",
+      "printed": "15.94 +0.2/-0.08 unboxed; Fig-2 top & bottom dia = 16 mm",
+      "corrected": "Preserved original mandatory boxes (55 dia, 50 dia, 10R MIN, 80 dia, 105) and highlighted 15.94 (+0.2/-0.08) pinhole tolerance.",
+      "action_in_svg": "Drawn with exact tolerances and verified Fig-2 16 mm pin fit."
+    }
+  ],
+  "notes": [
+    "Insulator per IS-1445 & Insulator Pin per IS-7935.",
+    "Supersedes Fig-1 & 2 of Drg. No. RE/LF/26 dt. 12.10.72.",
+    "Reproduced from Drg. No. RE/LF/39 dt. 15-5-78 with revisions."
+  ]
+}

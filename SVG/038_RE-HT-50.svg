@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1131" width="1600" height="1131">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1131" fill="#ffffff"/>
+  <text x="1572" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 38</text>
+  <rect x="28" y="28" width="1544" height="1075" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1528" height="1059" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="800.0" y1="28" x2="800.0" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="800.0" y1="1095" x2="800.0" y2="1103" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="565.5" x2="36" y2="565.5" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1564" y1="565.5" x2="1572" y2="565.5" stroke="#0f172a" stroke-width="1"/>
+  <text x="60" y="68" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">PROPERTIES</text>
+  <rect x="60" y="74" width="730" height="17" class="outline" fill="#f1f5f9"/>
+  <text x="178.24" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">PROPERTY</text>
+  <line x1="296.48" y1="74" x2="296.48" y2="91" class="thin"/>
+  <text x="337.61" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">UNIT</text>
+  <line x1="378.73" y1="74" x2="378.73" y2="91" class="thin"/>
+  <text x="430.14" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">50 R</text>
+  <line x1="481.55" y1="74" x2="481.55" y2="91" class="thin"/>
+  <text x="532.96" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">60 R</text>
+  <line x1="584.37" y1="74" x2="584.37" y2="91" class="thin"/>
+  <text x="635.77" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">75 R</text>
+  <line x1="687.18" y1="74" x2="687.18" y2="91" class="thin"/>
+  <text x="738.59" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">90 R</text>
+  <rect x="60" y="91" width="730" height="17" class="thin" fill="#ffffff"/>
+  <text x="64" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Weight per metre</text>
+  <line x1="296.48" y1="91" x2="296.48" y2="108" class="thin"/>
+  <text x="337.61" y="101.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">kg</text>
+  <line x1="378.73" y1="91" x2="378.73" y2="108" class="thin"/>
+  <text x="382.73" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">24.80</text>
+  <line x1="481.55" y1="91" x2="481.55" y2="108" class="thin"/>
+  <text x="485.55" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">29.76</text>
+  <line x1="584.37" y1="91" x2="584.37" y2="108" class="thin"/>
+  <text x="588.37" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">37.13</text>
+  <line x1="687.18" y1="91" x2="687.18" y2="108" class="thin"/>
+  <text x="691.18" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">44.61</text>
+  <rect x="60" y="108" width="730" height="17" class="thin" fill="#f8fafc"/>
+  <text x="64" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Area of section</text>
+  <line x1="296.48" y1="108" x2="296.48" y2="125" class="thin"/>
+  <text x="337.61" y="118.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">cm^2</text>
+  <line x1="378.73" y1="108" x2="378.73" y2="125" class="thin"/>
+  <text x="382.73" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">31.66</text>
+  <line x1="481.55" y1="108" x2="481.55" y2="125" class="thin"/>
+  <text x="485.55" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">38.00</text>
+  <line x1="584.37" y1="108" x2="584.37" y2="125" class="thin"/>
+  <text x="588.37" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">47.37</text>
+  <line x1="687.18" y1="108" x2="687.18" y2="125" class="thin"/>
+  <text x="691.18" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">58.95</text>
+  <rect x="60" y="125" width="730" height="17" class="thin" fill="#ffffff"/>
+  <text x="64" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Moment of inertia - horizontal axis</text>
+  <line x1="296.48" y1="125" x2="296.48" y2="142" class="thin"/>
+  <text x="337.61" y="135.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">cm^4</text>
+  <line x1="378.73" y1="125" x2="378.73" y2="142" class="thin"/>
+  <text x="382.73" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">476.17</text>
+  <line x1="481.55" y1="125" x2="481.55" y2="142" class="thin"/>
+  <text x="485.55" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">676.79</text>
+  <line x1="584.37" y1="125" x2="584.37" y2="142" class="thin"/>
+  <text x="588.37" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">1055.56</text>
+  <line x1="687.18" y1="125" x2="687.18" y2="142" class="thin"/>
+  <text x="691.18" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">1600.00</text>
+  <rect x="60" y="142" width="730" height="17" class="thin" fill="#f8fafc"/>
+  <text x="64" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Moment of inertia - vertical axis</text>
+  <line x1="296.48" y1="142" x2="296.48" y2="159" class="thin"/>
+  <text x="337.61" y="152.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">cm^4</text>
+  <line x1="378.73" y1="142" x2="378.73" y2="159" class="thin"/>
+  <text x="382.73" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">106.97</text>
+  <line x1="481.55" y1="142" x2="481.55" y2="159" class="thin"/>
+  <text x="485.55" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">145.68</text>
+  <line x1="584.37" y1="142" x2="584.37" y2="159" class="thin"/>
+  <text x="588.37" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">230.18</text>
+  <line x1="687.18" y1="142" x2="687.18" y2="159" class="thin"/>
+  <text x="691.18" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">320.91</text>
+  <rect x="60" y="159" width="730" height="17" class="thin" fill="#ffffff"/>
+  <text x="64" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Section modulus (horiz.) - for compression</text>
+  <line x1="296.48" y1="159" x2="296.48" y2="176" class="thin"/>
+  <text x="337.61" y="169.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">cm^3</text>
+  <line x1="378.73" y1="159" x2="378.73" y2="176" class="thin"/>
+  <text x="382.73" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">88.98</text>
+  <line x1="481.55" y1="159" x2="481.55" y2="176" class="thin"/>
+  <text x="485.55" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">115.36</text>
+  <line x1="584.37" y1="159" x2="584.37" y2="176" class="thin"/>
+  <text x="588.37" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">159.28</text>
+  <line x1="687.18" y1="159" x2="687.18" y2="176" class="thin"/>
+  <text x="691.18" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">213.85</text>
+  <rect x="60" y="176" width="730" height="17" class="thin" fill="#f8fafc"/>
+  <text x="64" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Section modulus (horiz.) - for tension</text>
+  <line x1="296.48" y1="176" x2="296.48" y2="193" class="thin"/>
+  <text x="337.61" y="186.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">cm^3</text>
+  <line x1="378.73" y1="176" x2="378.73" y2="193" class="thin"/>
+  <text x="382.73" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">93.08</text>
+  <line x1="481.55" y1="176" x2="481.55" y2="193" class="thin"/>
+  <text x="485.55" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">121.92</text>
+  <line x1="584.37" y1="176" x2="584.37" y2="193" class="thin"/>
+  <text x="588.37" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">169.44</text>
+  <line x1="687.18" y1="176" x2="687.18" y2="193" class="thin"/>
+  <text x="691.18" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">235.65</text>
+  <rect x="60" y="193" width="730" height="28.8" class="thin" fill="#ffffff"/>
+  <text x="64" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Max. distance from neutral horiz. axis -</text>
+  <text x="64" y="215.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">compression side</text>
+  <line x1="296.48" y1="193" x2="296.48" y2="221.8" class="thin"/>
+  <text x="337.61" y="203.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="378.73" y1="193" x2="378.73" y2="221.8" class="thin"/>
+  <text x="382.73" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">53.59</text>
+  <line x1="481.55" y1="193" x2="481.55" y2="221.8" class="thin"/>
+  <text x="485.55" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">58.67</text>
+  <line x1="584.37" y1="193" x2="584.37" y2="221.8" class="thin"/>
+  <text x="588.37" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">66.29</text>
+  <line x1="687.18" y1="193" x2="687.18" y2="221.8" class="thin"/>
+  <text x="691.18" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">74.93</text>
+  <rect x="60" y="221.8" width="730" height="28.8" class="thin" fill="#f8fafc"/>
+  <text x="64" y="232.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Max. distance from neutral horiz. axis - tension</text>
+  <text x="64" y="244" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">side</text>
+  <line x1="296.48" y1="221.8" x2="296.48" y2="250.6" class="thin"/>
+  <text x="337.61" y="232.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="378.73" y1="221.8" x2="378.73" y2="250.6" class="thin"/>
+  <text x="382.73" y="232.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">51.18</text>
+  <line x1="481.55" y1="221.8" x2="481.55" y2="250.6" class="thin"/>
+  <text x="485.55" y="232.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">55.63</text>
+  <line x1="584.37" y1="221.8" x2="584.37" y2="250.6" class="thin"/>
+  <text x="588.37" y="232.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">62.30</text>
+  <line x1="687.18" y1="221.8" x2="687.18" y2="250.6" class="thin"/>
+  <text x="691.18" y="232.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">67.95</text>
+  <rect x="60" y="74" width="730" height="176.6" class="outline" fill="none"/>
+  <text x="830" y="68" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">DIMENSIONS (KEY TO TABLE: A-N, SEE SCAN)</text>
+  <rect x="830" y="74" width="700" height="17" class="outline" fill="#f1f5f9"/>
+  <text x="880.91" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">DIM.</text>
+  <line x1="931.82" y1="74" x2="931.82" y2="91" class="thin"/>
+  <text x="976.36" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">UNIT</text>
+  <line x1="1020.91" y1="74" x2="1020.91" y2="91" class="thin"/>
+  <text x="1084.55" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">50 R</text>
+  <line x1="1148.18" y1="74" x2="1148.18" y2="91" class="thin"/>
+  <text x="1211.82" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">60 R</text>
+  <line x1="1275.45" y1="74" x2="1275.45" y2="91" class="thin"/>
+  <text x="1339.09" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">75 R</text>
+  <line x1="1402.73" y1="74" x2="1402.73" y2="91" class="thin"/>
+  <text x="1466.36" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">90 R</text>
+  <rect x="830" y="91" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">A</text>
+  <line x1="931.82" y1="91" x2="931.82" y2="108" class="thin"/>
+  <text x="976.36" y="101.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="91" x2="1020.91" y2="108" class="thin"/>
+  <text x="1024.91" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">104.78</text>
+  <line x1="1148.18" y1="91" x2="1148.18" y2="108" class="thin"/>
+  <text x="1152.18" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">114.30</text>
+  <line x1="1275.45" y1="91" x2="1275.45" y2="108" class="thin"/>
+  <text x="1279.45" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">128.59</text>
+  <line x1="1402.73" y1="91" x2="1402.73" y2="108" class="thin"/>
+  <text x="1406.73" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">142.88</text>
+  <rect x="830" y="108" width="700" height="17" class="thin" fill="#f8fafc"/>
+  <text x="834" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">B</text>
+  <line x1="931.82" y1="108" x2="931.82" y2="125" class="thin"/>
+  <text x="976.36" y="118.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="108" x2="1020.91" y2="125" class="thin"/>
+  <text x="1024.91" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">100.01</text>
+  <line x1="1148.18" y1="108" x2="1148.18" y2="125" class="thin"/>
+  <text x="1152.18" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">109.54</text>
+  <line x1="1275.45" y1="108" x2="1275.45" y2="125" class="thin"/>
+  <text x="1279.45" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">122.24</text>
+  <line x1="1402.73" y1="108" x2="1402.73" y2="125" class="thin"/>
+  <text x="1406.73" y="118.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">136.53</text>
+  <rect x="830" y="125" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">C</text>
+  <line x1="931.82" y1="125" x2="931.82" y2="142" class="thin"/>
+  <text x="976.36" y="135.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="125" x2="1020.91" y2="142" class="thin"/>
+  <text x="1024.91" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">52.39</text>
+  <line x1="1148.18" y1="125" x2="1148.18" y2="142" class="thin"/>
+  <text x="1152.18" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">57.15</text>
+  <line x1="1275.45" y1="125" x2="1275.45" y2="142" class="thin"/>
+  <text x="1279.45" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">61.91</text>
+  <line x1="1402.73" y1="125" x2="1402.73" y2="142" class="thin"/>
+  <text x="1406.73" y="135.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">66.68</text>
+  <rect x="830" y="142" width="700" height="17" class="thin" fill="#f8fafc"/>
+  <text x="834" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">D</text>
+  <line x1="931.82" y1="142" x2="931.82" y2="159" class="thin"/>
+  <text x="976.36" y="152.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="142" x2="1020.91" y2="159" class="thin"/>
+  <text x="1024.91" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">9.92</text>
+  <line x1="1148.18" y1="142" x2="1148.18" y2="159" class="thin"/>
+  <text x="1152.18" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">11.11</text>
+  <line x1="1275.45" y1="142" x2="1275.45" y2="159" class="thin"/>
+  <text x="1279.45" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">13.10</text>
+  <line x1="1402.73" y1="142" x2="1402.73" y2="159" class="thin"/>
+  <text x="1406.73" y="152.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">13.89</text>
+  <rect x="830" y="159" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">E</text>
+  <line x1="931.82" y1="159" x2="931.82" y2="176" class="thin"/>
+  <text x="976.36" y="169.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="159" x2="1020.91" y2="176" class="thin"/>
+  <text x="1024.91" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">32.94</text>
+  <line x1="1148.18" y1="159" x2="1148.18" y2="176" class="thin"/>
+  <text x="1152.18" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">35.72</text>
+  <line x1="1275.45" y1="159" x2="1275.45" y2="176" class="thin"/>
+  <text x="1279.45" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">39.69</text>
+  <line x1="1402.73" y1="159" x2="1402.73" y2="176" class="thin"/>
+  <text x="1406.73" y="169.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">43.66</text>
+  <rect x="830" y="176" width="700" height="17" class="thin" fill="#f8fafc"/>
+  <text x="834" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">F</text>
+  <line x1="931.82" y1="176" x2="931.82" y2="193" class="thin"/>
+  <text x="976.36" y="186.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="176" x2="1020.91" y2="193" class="thin"/>
+  <text x="1024.91" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">15.08</text>
+  <line x1="1148.18" y1="176" x2="1148.18" y2="193" class="thin"/>
+  <text x="1152.18" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">16.67</text>
+  <line x1="1275.45" y1="176" x2="1275.45" y2="193" class="thin"/>
+  <text x="1279.45" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">18.65</text>
+  <line x1="1402.73" y1="176" x2="1402.73" y2="193" class="thin"/>
+  <text x="1406.73" y="186.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">20.64</text>
+  <rect x="830" y="193" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">G</text>
+  <line x1="931.82" y1="193" x2="931.82" y2="210" class="thin"/>
+  <text x="976.36" y="203.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="193" x2="1020.91" y2="210" class="thin"/>
+  <text x="1024.91" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">43.66</text>
+  <line x1="1148.18" y1="193" x2="1148.18" y2="210" class="thin"/>
+  <text x="1152.18" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">47.63</text>
+  <line x1="1275.45" y1="193" x2="1275.45" y2="210" class="thin"/>
+  <text x="1279.45" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">53.98</text>
+  <line x1="1402.73" y1="193" x2="1402.73" y2="210" class="thin"/>
+  <text x="1406.73" y="203.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">59.93</text>
+  <rect x="830" y="210" width="700" height="17" class="thin" fill="#f8fafc"/>
+  <text x="834" y="220.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">H</text>
+  <line x1="931.82" y1="210" x2="931.82" y2="227" class="thin"/>
+  <text x="976.36" y="220.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="210" x2="1020.91" y2="227" class="thin"/>
+  <text x="1024.91" y="220.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">3.97</text>
+  <line x1="1148.18" y1="210" x2="1148.18" y2="227" class="thin"/>
+  <text x="1152.18" y="220.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">3.97</text>
+  <line x1="1275.45" y1="210" x2="1275.45" y2="227" class="thin"/>
+  <text x="1279.45" y="220.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">4.76</text>
+  <line x1="1402.73" y1="210" x2="1402.73" y2="227" class="thin"/>
+  <text x="1406.73" y="220.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">4.76</text>
+  <rect x="830" y="227" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="237.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">J</text>
+  <line x1="931.82" y1="227" x2="931.82" y2="244" class="thin"/>
+  <text x="976.36" y="237.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="227" x2="1020.91" y2="244" class="thin"/>
+  <text x="1024.91" y="237.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">9.53</text>
+  <line x1="1148.18" y1="227" x2="1148.18" y2="244" class="thin"/>
+  <text x="1152.18" y="237.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">9.53</text>
+  <line x1="1275.45" y1="227" x2="1275.45" y2="244" class="thin"/>
+  <text x="1279.45" y="237.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">11.11</text>
+  <line x1="1402.73" y1="227" x2="1402.73" y2="244" class="thin"/>
+  <text x="1406.73" y="237.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">12.70</text>
+  <rect x="830" y="244" width="700" height="17" class="thin" fill="#f8fafc"/>
+  <text x="834" y="254.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">K</text>
+  <line x1="931.82" y1="244" x2="931.82" y2="261" class="thin"/>
+  <text x="976.36" y="254.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="244" x2="1020.91" y2="261" class="thin"/>
+  <text x="1024.91" y="254.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">5.56</text>
+  <line x1="1148.18" y1="244" x2="1148.18" y2="261" class="thin"/>
+  <text x="1152.18" y="254.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">5.56</text>
+  <line x1="1275.45" y1="244" x2="1275.45" y2="261" class="thin"/>
+  <text x="1279.45" y="254.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">6.35</text>
+  <line x1="1402.73" y1="244" x2="1402.73" y2="261" class="thin"/>
+  <text x="1406.73" y="254.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">9.53</text>
+  <rect x="830" y="261" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="271.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">L</text>
+  <line x1="931.82" y1="261" x2="931.82" y2="278" class="thin"/>
+  <text x="976.36" y="271.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="261" x2="1020.91" y2="278" class="thin"/>
+  <text x="1024.91" y="271.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">8.73</text>
+  <line x1="1148.18" y1="261" x2="1148.18" y2="278" class="thin"/>
+  <text x="1152.18" y="271.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">8.73</text>
+  <line x1="1275.45" y1="261" x2="1275.45" y2="278" class="thin"/>
+  <text x="1279.45" y="271.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">9.53</text>
+  <line x1="1402.73" y1="261" x2="1402.73" y2="278" class="thin"/>
+  <text x="1406.73" y="271.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">9.53</text>
+  <rect x="830" y="278" width="700" height="17" class="thin" fill="#f8fafc"/>
+  <text x="834" y="288.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">M</text>
+  <line x1="931.82" y1="278" x2="931.82" y2="295" class="thin"/>
+  <text x="976.36" y="288.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="278" x2="1020.91" y2="295" class="thin"/>
+  <text x="1024.91" y="288.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">228.60</text>
+  <line x1="1148.18" y1="278" x2="1148.18" y2="295" class="thin"/>
+  <text x="1152.18" y="288.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">228.60</text>
+  <line x1="1275.45" y1="278" x2="1275.45" y2="295" class="thin"/>
+  <text x="1279.45" y="288.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">304.80</text>
+  <line x1="1402.73" y1="278" x2="1402.73" y2="295" class="thin"/>
+  <text x="1406.73" y="288.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">381.00</text>
+  <rect x="830" y="295" width="700" height="17" class="thin" fill="#ffffff"/>
+  <text x="834" y="305.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">N</text>
+  <line x1="931.82" y1="295" x2="931.82" y2="312" class="thin"/>
+  <text x="976.36" y="305.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">mm</text>
+  <line x1="1020.91" y1="295" x2="1020.91" y2="312" class="thin"/>
+  <text x="1024.91" y="305.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">24.21</text>
+  <line x1="1148.18" y1="295" x2="1148.18" y2="312" class="thin"/>
+  <text x="1152.18" y="305.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">26.20</text>
+  <line x1="1275.45" y1="295" x2="1275.45" y2="312" class="thin"/>
+  <text x="1279.45" y="305.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">29.37</text>
+  <line x1="1402.73" y1="295" x2="1402.73" y2="312" class="thin"/>
+  <text x="1406.73" y="305.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">32.55</text>
+  <rect x="830" y="74" width="700" height="238" class="outline" fill="none"/>
+  <text x="60" y="268.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTE:</text>
+  <text x="60" y="284.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#1e293b">1. THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/50 DATE 25.2.82 WITH REVISIONS.</text>
+  <text x="60" y="299.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#1e293b">2. DRAWING TRACED FROM MINISTRY OF RAILWAYS, LUCKNOW-226011.</text>
+  <rect x="60" y="333" width="730" height="73.6" class="dim-flag" fill="#fffbeb" rx="4"/>
+  <rect x="60" y="333" width="730" height="22" class="dim-flag" fill="#fef3c7" rx="4"/>
+  <text x="68" y="348" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#92400e">CONSISTENCY AUDIT FLAGS (PRINTED TEXT RETAINED; CORRECTIONS NOTED)</text>
+  <text x="68" y="369" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#78350f">[INC-038-1] Medium (Weight / Area Consistency): For 90R, area 58.95 cm^2 x 7.85 g/cm^3 gives about 46.3 kg/m, but the printed weight is 44.61 kg/m</text>
+  <text x="68" y="381.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#78350f">(about 3.7 % lower). The 50R, 60R and 75R rows agree within about 0.3 %. Either the area or the weight is misprinted for 90R. Printed: 90R: area</text>
+  <text x="68" y="393.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#78350f">58.95 cm^2; weight 44.61 kg/m -&gt; Corrected: Retained as printed; verify against the Ministry of Railways source (note 2).</text>
+  <text x="1122" y="1083" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/50 DATED 25.2.82 WITH REVISIONS.</text>
+  <rect x="1134" y="920" width="430" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="1134" y1="954" x2="1564" y2="954" class="outline"/>
+  <text x="1349" y="934" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="1349" y="947" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="1134" y1="974" x2="1564" y2="974" class="outline"/>
+  <text x="1349" y="968" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. (HQ)</text>
+  <line x1="1134" y1="1036" x2="1564" y2="1036" class="outline"/>
+  <text x="1349" y="996" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">BRITISH STANDARD FLAT BOTTOM RAILWAY RAILS</text>
+  <line x1="1392" y1="1036" x2="1392" y2="1095" class="outline"/>
+  <line x1="1134" y1="1050.75" x2="1392" y2="1050.75" class="thin"/>
+  <line x1="1134" y1="1065.5" x2="1392" y2="1065.5" class="thin"/>
+  <line x1="1134" y1="1080.25" x2="1392" y2="1080.25" class="thin"/>
+  <text x="1140" y="1047" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="1140" y="1061.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="1140" y="1076.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : -</text>
+  <text x="1140" y="1091.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : AS STATED</text>
+  <line x1="1392" y1="1074.35" x2="1564" y2="1074.35" class="outline"/>
+  <text x="1478" y="1049" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1478" y="1066" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/HT/50</text>
+  <text x="1398" y="1088.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 24.8.90</text>
+</svg>

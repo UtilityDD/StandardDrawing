@@ -1,0 +1,109 @@
+{
+  "page": 7,
+  "index_sl": "7",
+  "drg_no": "RE/LF/18",
+  "title": "ARRANGEMENT OF BINDING OF STAY WIRE IN STAY RODS & IN GUY INSULATOR",
+  "index_title": "Binding of Stay-Wire",
+  "scale": "N.T.S.",
+  "units": "inch / mm",
+  "date": "4.6.90",
+  "reproduced_from": "RE/LF/18 DT. 5.7.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._026.jpg",
+  "svg_file": "SVG/007_RE-LF-18.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "7/8",
+      "item_name": "7/8 SWG Stay Wire Binding Spec",
+      "specification": "7 strands x 0.16\" (4.064 mm), 57 turns (11+10+9+8+7+6+6), 9\" binding length",
+      "material": "Galvanised Steel Wire",
+      "qty": "As reqd.",
+      "unit": "m / kg",
+      "ref_drg": "RE/LF/18",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "7/10",
+      "item_name": "7/10 SWG Stay Wire Binding Spec",
+      "specification": "7 strands x 0.128\" (3.251 mm), 71 turns (13+12+11+10+9+8+8), 9\" binding length",
+      "material": "Galvanised Steel Wire",
+      "qty": "As reqd.",
+      "unit": "m / kg",
+      "ref_drg": "RE/LF/18",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "7/12",
+      "item_name": "7/12 SWG Stay Wire Binding Spec",
+      "specification": "7 strands x 0.104\" (2.642 mm), 87 turns corrected from 84 (15+14+13+12+12+11+10), 9\" binding length",
+      "material": "Galvanised Steel Wire",
+      "qty": "As reqd.",
+      "unit": "m / kg",
+      "ref_drg": "RE/LF/18",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "7/14",
+      "item_name": "7/14 SWG Stay Wire Binding Spec",
+      "specification": "7 strands x 0.080\" (2.032 mm), 113 turns (19+18+17+16+16+14+13), 9\" binding length",
+      "material": "Galvanised Steel Wire",
+      "qty": "As reqd.",
+      "unit": "m / kg",
+      "ref_drg": "RE/LF/18",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "Fig.1",
+      "item_name": "Stay Wire Thimble",
+      "specification": "Suited to 7-strand stay wire on stay rod bow",
+      "material": "Galvanised M.S.",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/18",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Porcelain Guy Strain Insulator",
+      "specification": "Egg-type porcelain guy insulator for interlocking stay wire loops",
+      "material": "Glazed Porcelain",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/18",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-007-1",
+      "category": "Decimal / Unit Typo",
+      "severity": "High",
+      "summary": "Both diagram captions print '16 INCH (4.064 MM) DIA.' instead of '0.16 INCH (4.064 MM) DIA.' (8 SWG strand).",
+      "printed": "7-STRAND 16 INCH (4.064 MM) DIA.",
+      "corrected": "7-STRAND 0.16 INCH (4.064 MM) DIA.",
+      "action_in_svg": "Corrected both diagram captions to 0.16 INCH (4.064 MM) and flagged."
+    },
+    {
+      "id": "INC-007-2",
+      "category": "Table Summation Error",
+      "severity": "High",
+      "summary": "In Row 3 (7/12 SWG stay wire), step turns are 15 + 14 + 13 + 12 + 12 + 11 + 10 = 87 turns (87 x 0.104\" = 9.05\" ~ 9\"), whereas Total No. of Turns prints '84' (84 x 0.104\" = 8.74\").",
+      "printed": "7/12 Total Turns = 84",
+      "corrected": "7/12 Total Turns = 87",
+      "action_in_svg": "Corrected Total No. of Turns for 7/12 to 87 * in table and flagged."
+    },
+    {
+      "id": "INC-007-3",
+      "category": "Table Formatting / Typos",
+      "severity": "Low",
+      "summary": "Headers omit word spaces ('NO. OF TURNSINEACH STEP', 'TOTALSTAY BINDING LENGTH'); 7th step prints 'IN \"' or 'IN -' instead of 'IN 0 LOOSE WIRE' (main wire); Title prints 'STAY RODS' for stay thimble.",
+      "printed": "TURNSINEACH STEP; TOTALSTAY BINDING; 6 LAPS IN \"",
+      "corrected": "TURNS IN EACH STEP; TOTAL STAY BINDING LENGTH; 0 LOOSE (MAIN) WIRE",
+      "action_in_svg": "Cleaned header spacing and clarified 7th step binding notation."
+    }
+  ],
+  "notes": [
+    "Actual number of laps in each step shall be as per Table of Recommended Stay Binding.",
+    "Reproduced from Drg. No. RE/LF/18 dt. 5.7.72 with revisions."
+  ]
+}

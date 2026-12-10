@@ -1,0 +1,79 @@
+{
+  "page": 25,
+  "index_sl": "25",
+  "drg_no": "RE/LF/45",
+  "title": "DETAILS OF V-BRACKET & TOP ADAPTER FOR 33 KV OVERHEAD LINE ON 44.61 KG/M M.S. RAIL POLE AT TANGENT LOCATION",
+  "index_title": "M.S. 'V' Bracket & Top Adopter for 33 Kv Line on Rail Pole",
+  "scale": "1:10",
+  "units": "mm",
+  "date": "18.6.90",
+  "reproduced_from": "RE/LF/45 DT. 27.2.82 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._034.jpg",
+  "svg_file": "SVG/025_RE-LF-45.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "M.S. 'V' Bracket (33 kV)",
+      "specification": "100 x 50 mm M.S. channel, 45° mitered butt-welded bends, 1525 mm pin hole c/c (1675 mm overall), 463 mm height, two 26 mm dia top holes + two 18 mm dia holes at 225 mm c/c + one 22 mm dia center hole",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-A",
+      "item_name": "Top Adapter Vertical Channel",
+      "specification": "75 x 40 mm M.S. channel, 730 mm long, two 18 mm dia holes at 50 mm & 152 mm (50+102) from bottom",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/45",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-B",
+      "item_name": "Top Adapter Cap Channel",
+      "specification": "100 x 50 mm M.S. channel, 100 mm long, continuously welded to 75x40 channel, one 26 mm dia central hole (25+25 mm)",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/45",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-025-1",
+      "category": "V-Bracket Width & Trigonometry Conflict (Fig-1)",
+      "severity": "High",
+      "summary": "Overall top hole c/c (1525 mm) + 2×75 mm ends requires 1675 mm overall tip-to-tip width, conflicting by 200 mm with printed bottom spans 413 + 649 + 413 = 1475 mm. Furthermore, 463 mm height with 100 mm channel (363 mm rise) at 45° requires 363 mm leg run -> 749 mm bottom outer base (666 mm inner) and 463 mm tip-to-outer-bend (413 came from (1525-649)/2 - 25 = 413, which corresponds to 41.3° leg slope, not 45°).",
+      "printed": "413 + 649 + 413 = 1475 mm vs 1525+150 = 1675 mm; 45° @ 463h",
+      "corrected": "Modeled exact 45° mitered 100×50 channel: 1525 hole c/c (1675 overall), 463 h, 141.4 top arm, 749 bottom outer base, 463 tip-to-bend.",
+      "action_in_svg": "Fixed Fig-1 geometry to true 45° / 1675 mm and flagged printed 413 / 649."
+    },
+    {
+      "id": "INC-025-2",
+      "category": "Spelling Typos",
+      "severity": "Low",
+      "summary": "Sheet prints 'TOP ADOPTER' instead of 'TOP ADAPTER' (title block, Fig-2, Note 1); 'CONTINIOUSLY WELDED' instead of 'CONTINUOUSLY WELDED'; Note 4 prints 'TIIIS DRG. IS' instead of 'THIS DRG. IS'.",
+      "printed": "TOP ADOPTER; CONTINIOUSLY WELDED; TIIIS DRG.",
+      "corrected": "TOP ADAPTER; CONTINUOUSLY WELDED; THIS DRG.",
+      "action_in_svg": "Corrected spellings in SVG."
+    },
+    {
+      "id": "INC-025-3",
+      "category": "Duplicate / Ambiguous Channel Callout (Fig-2)",
+      "severity": "Low",
+      "summary": "Both Front and Side views of Fig-2 point '75 x 40' to the vertical channel (which is 75 mm wide in front view and 40 mm deep in side view, topped by a 100 x 50 cap channel over 100 mm height, 730 mm total).",
+      "printed": "75 x 40 called out twice (front & side); 75 at top front vs 40 at bottom side.",
+      "corrected": "Clarified 75 x 40 vertical channel (75 mm web face, 40 mm flange depth) x 730 mm long with 100 x 50 top cap.",
+      "action_in_svg": "Drawn with clear front/side orthographic alignment."
+    }
+  ],
+  "notes": [
+    "For fixing arrangement refer Drg. No. RE/HT/55; for 44.61 kg/m M.S. Rail Pole refer Drg. No. RE/HT/50.",
+    "Reproduced from Drg. No. RE/LF/45 dt. 27.2.82 with revisions."
+  ]
+}

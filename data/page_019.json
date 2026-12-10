@@ -1,0 +1,69 @@
+{
+  "page": 19,
+  "index_sl": "19",
+  "drg_no": "RE/LF/36",
+  "title": "DANGER NOTICE PLATE FOR 33 KV INSTALLATION",
+  "index_title": "33 Kv Danger Board",
+  "scale": "Full Size",
+  "units": "mm",
+  "date": "10-11-88",
+  "reproduced_from": "RE-DRAWN BY CHAKRABORTY (23-9-88) / D.E.(TECH) (30.9.88)",
+  "source_jpg": "JPEG/Microsoft Word - drawing._030.jpg",
+  "svg_file": "SVG/019_RE-LF-36.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "33 kV Danger Notice Plate",
+      "specification": "250 x 200 x >=2 mm thick M.S. plate, vitreous enamelled white front & rear, Signal Red Hindi/Bengali lettering & skull/crossbones per IS:2551-1963, 6 fixing holes",
+      "material": "Vitreous Enamelled Mild Steel (>=2 mm)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/36",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Fixing Bolts & Nuts",
+      "specification": "Not less than 6 mm dia G.I. bolt & nut for mounting plate",
+      "material": "Galvanised Iron",
+      "qty": "6",
+      "unit": "Sets",
+      "ref_drg": "RE/LF/36",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-019-1",
+      "category": "Standard Reference Misprint",
+      "severity": "High",
+      "summary": "Drawing cites 'REF. I.S. No. 15 : 2 - 1963.', which is a misread/garbled transcription of IS:2551-1963 (Indian Standard for Danger Notice Plates; verified against Page 48 RE/HT/58).",
+      "printed": "REF. I.S. No. 15 : 2 - 1963.",
+      "corrected": "REF. IS : 2551 - 1963",
+      "action_in_svg": "Corrected Indian Standard reference to IS:2551-1963* and flagged."
+    },
+    {
+      "id": "INC-019-2",
+      "category": "Omitted Plate & Hole Dimensions",
+      "severity": "Medium",
+      "summary": "Overall 250 x 200 mm plate omits vertical gap dims (20 mm above & below middle band), inner horizontal gap dims (15 mm either side of 60 mm skull box), mounting hole diameter (~7.5 mm for >=6 mm bolt), hole edge offsets, and corner radius.",
+      "printed": "Gaps, hole dia/offsets & corner radius unstated",
+      "corrected": "Computed exact gaps: 15+35+20*+60+20*+35+15 = 200 mm; 15+65+15*+60+15*+65+15 = 250 mm.",
+      "action_in_svg": "Added missing 20* vertical & 15* horizontal gap dimensions to close 250 x 200 mm sum."
+    },
+    {
+      "id": "INC-019-3",
+      "category": "Title Block Date Conflict & Language Note",
+      "severity": "Low",
+      "summary": "RE-DRAWN BY box prints 23-9-88 / 30.9.88 while title block prints 10-11-88; Note misspells 'ATLEAST'; plate includes Hindi + Bengali without English 'DANGER' / 'VOLTS'.",
+      "printed": "Dates 23-9-88, 30.9.88 vs 10-11-88; ATLEAST; no English text",
+      "corrected": "Corrected 'AT LEAST'; preserved title block date 10-11-88 and recorded redrawn dates.",
+      "action_in_svg": "Fixed spelling in Note and documented redrawn/date audit."
+    }
+  ],
+  "notes": [
+    "Plate made from M.S. at least 2 mm thick, vitreous enamelled white with Signal Red text & skull/bones.",
+    "Ref. IS:2551-1963 (misprinted I.S. No. 15:2-1963)."
+  ]
+}

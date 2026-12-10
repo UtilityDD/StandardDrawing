@@ -1,0 +1,98 @@
+{
+  "page": 13,
+  "index_sl": "13",
+  "drg_no": "RE/LF/24",
+  "title": "ARMOURING & BINDING OF 6/1 A.C.S.R. FOR SINGLE & DOUBLE PIN INSULATOR SUPPORT AT ANGLE POINT",
+  "index_title": "Armouring of Pin Insulators for 33 Kv System in Angular Location",
+  "scale": "N.T.S.",
+  "units": "Parametric (D)",
+  "date": "24.5.90",
+  "reproduced_from": "RE/LF/24 DT. 25.7.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._011.jpg",
+  "svg_file": "SVG/013_RE-LF-24.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "6/1 A.C.S.R. Line Conductor",
+      "specification": "Applicable to 33 kV line where span exceeds 350 ft at angular location",
+      "material": "Aluminium Conductor Steel Reinforced (6/1)",
+      "qty": "Continuous",
+      "unit": "Span",
+      "ref_drg": "RE/LF/24",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Preformed / Straight Armour Rods",
+      "specification": "Helically wrapped over conductor at single/double pin insulator support (ref. RE/LF/23)",
+      "material": "Aluminium Alloy",
+      "qty": "1",
+      "unit": "Set/Support",
+      "ref_drg": "RE/LF/24",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Side-Tie Binding Wire",
+      "specification": "Soft aluminium tie wire; U-loop around insulator neck, 2+2+1+1+1+1+2 turns extending 6D* each side",
+      "material": "Soft Aluminium Wire",
+      "qty": "1 (Single) / 2 (Double)",
+      "unit": "No.",
+      "ref_drg": "RE/LF/24",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "33 kV Pin Insulator Support",
+      "specification": "Single or Double pin insulator assembly at angle point (ref. RE/LF/32)",
+      "material": "Glazed Porcelain",
+      "qty": "1 or 2",
+      "unit": "No.",
+      "ref_drg": "RE/LF/24",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-013-1",
+      "category": "Title Block Typo",
+      "severity": "Low",
+      "summary": "Title block prints '6/1 ACER' instead of '6/1 A.C.S.R.' (body text correctly prints A.C.S.R.).",
+      "printed": "Armouring & Binding of 6/1 ACER ...",
+      "corrected": "ARMOURING & BINDING OF 6/1 A.C.S.R. FOR SINGLE & DOUBLE PIN INSULATOR SUPPORT AT ANGLE POINT",
+      "action_in_svg": "Corrected 'ACER' to 'A.C.S.R.' in title block and main heading."
+    },
+    {
+      "id": "INC-013-2",
+      "category": "Missing Metadata & Title Alignment",
+      "severity": "Low",
+      "summary": "SCALE field is blank in title block and no units/reference definition of 'D' is given; index title specifies '33 Kv System in Angular Location' while sheet title specifies '6/1 ACSR ... At Angle Point' (Note 1 confirms 33 kV, span > 350 ft).",
+      "printed": "SCALE: [blank]; Index: 'Armouring of Pin Insulators for 33 Kv System in Angular Location'",
+      "corrected": "SCALE: N.T.S.; Parametric dimensions in D.",
+      "action_in_svg": "Added SCALE: N.T.S. and parametric dimensions note."
+    },
+    {
+      "id": "INC-013-3",
+      "category": "Label Typo & Caption Placement",
+      "severity": "Low",
+      "summary": "Both figures label 'ARMOURRODS' without space; sheet subtitle is placed between Single and Double figures rather than as overall heading.",
+      "printed": "ARMOURRODS; subtitle trapped between views",
+      "corrected": "ARMOUR RODS; moved overall subtitle to top sheet heading.",
+      "action_in_svg": "Corrected spelling to ARMOUR RODS and positioned overall title cleanly at top."
+    },
+    {
+      "id": "INC-013-4",
+      "category": "Dimension Reference Ambiguity",
+      "severity": "Medium",
+      "summary": "Diameter 'D' brackets the armoured rod bundle in Single Insulator view but points to bare ACSR conductor in Double Insulator view; tie wrap length 6D refers to overall armoured diameter D* (cross-ref RE/LF/20 Fig. 2).",
+      "printed": "D on armour bundle (top view) vs D on bare ACSR (bottom view)",
+      "corrected": "Labeled D* = outer dia. over armour rods (for 6D binding length) consistently on both views.",
+      "action_in_svg": "Unified 'D*' dimensioning across armoured bundle on both figures and flagged."
+    }
+  ],
+  "notes": [
+    "1. This drawing is applicable only for 33 kV line and when span exceeds 350 ft.",
+    "2. Reproduced from Drg. No. RE/LF/24 dt. 25.7.72 with revisions."
+  ]
+}

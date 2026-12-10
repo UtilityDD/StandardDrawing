@@ -1,0 +1,108 @@
+{
+  "page": 29,
+  "index_sl": "29",
+  "drg_no": "RE/HT/30",
+  "title": "DETAILS OF FITTINGS FOR 33 KV LINE ON RAIL POLE",
+  "index_title": "M.S. Clamp for Rail Pole D.P.",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "13.7.90",
+  "reproduced_from": "RE/HT/30 DT. 9.4.73 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._036.jpg",
+  "svg_file": "SVG/029_RE-HT-30.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "C.I. Packing Piece",
+      "specification": "Width Z=75 mm, 18 mm dia hole; E=36.0 mm, D=74.61..96.0 mm, F=30.17..38.10 mm for 75..105 lb rail",
+      "material": "Cast Iron",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "1-Piece Side Rail Clamp",
+      "specification": "75x8 mm flat, inner A+2/A+3, c/c A+89, overall A+149, 22 mm dia holes",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.3",
+      "item_name": "2-Piece Foot/Head Rail Clamp",
+      "specification": "75x8 mm flat, inner B+2, c/c B+88, overall B+148, 18 mm dia holes, 2x 16 dia x 65 bolts & nuts",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "Set",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.4",
+      "item_name": "1-Piece Rail Foot Clamp",
+      "specification": "75x8 mm flat, inner B, c/c B+86, overall B+146, 18 mm dia holes",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.5",
+      "item_name": "2-Piece Vertical Profile Clamp",
+      "specification": "75x8 mm flat, inner A+1, c/c A+87, overall A+147, 18 mm dia holes, 2x 16 dia x 65 bolts & nuts",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "Set",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.6",
+      "item_name": "4-Bolt Crossed 2-Piece Clamp",
+      "specification": "75x8 mm flat, inner B+2, c/c B+88, overall B+148, split leg A/2-14 with 28 mm gap",
+      "material": "Mild Steel",
+      "qty": "As reqd.",
+      "unit": "Set",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-029-1",
+      "category": "Table Value Error",
+      "severity": "High",
+      "summary": "In the main rail table, 95 lbs/yd rail prints weight = '67.13' kg/m, which is impossible between 90 lb (44.61 kg/m) and 100 lb (49.61 kg/m). Exact conversion is 47.13 kg/m.",
+      "printed": "95 LBS/YD -> KGS/M = 67.13",
+      "corrected": "95 LBS/YD -> KGS/M = 47.13",
+      "action_in_svg": "Corrected 95 lbs/yd weight to 47.13* in table and flagged."
+    },
+    {
+      "id": "INC-029-2",
+      "category": "Title Typo & Index Mismatch",
+      "severity": "Low",
+      "summary": "Title block prints 'DATAILS OF FITTINGS FOR 33 KV LINE ON RAIL POLE' ('DATAILS' -> 'DETAILS'), while Index lists 'M.S. Clamp for Rail Pole D.P.'.",
+      "printed": "DATAILS OF FITTINGS FOR 33 KV LINE ON RAIL POLE",
+      "corrected": "DETAILS OF FITTINGS FOR 33 KV LINE ON RAIL POLE",
+      "action_in_svg": "Corrected spelling in title block."
+    },
+    {
+      "id": "INC-029-3",
+      "category": "Scan Smudge / Cross-Check",
+      "severity": "Low",
+      "summary": "FIG.-1 packing piece table shows faint/smudged digits for 75/80 lb (D=74.61/77.79, F=30.165/31.750). Main table A, B, C values verified against RE/HT/50 (75R, 90R) and RE/HT/50/1 (105 lb: 156.0, 136.0, 67.0).",
+      "printed": "80 lb F looks like 31.350; 75/80 lb D faint",
+      "corrected": "Restored exact 1/16\"-stepped metric values (31.750 = 1-1/4\"; 74.61; 77.79).",
+      "action_in_svg": "Rendered clean verified table values."
+    }
+  ],
+  "notes": [
+    "Reference drawings: RE/HT/55, 56, 57, 50, 50/1. Reproduced from RE/HT/30 dt. 9.4.73."
+  ]
+}

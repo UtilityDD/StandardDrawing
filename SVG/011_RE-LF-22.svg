@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 1600" width="1131" height="1600">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1131" height="1600" fill="#ffffff"/>
+  <text x="1103" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 11</text>
+  <rect x="28" y="28" width="1075" height="1544" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1059" height="1528" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="565.5" y1="28" x2="565.5" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="565.5" y1="1564" x2="565.5" y2="1572" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="800.0" x2="36" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1095" y1="800.0" x2="1103" y2="800.0" stroke="#0f172a" stroke-width="1"/>
+  <text x="565" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">PARALLEL GROOVE CLAMPS</text>
+  <text x="565" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-decoration="underline">FOR ALUMINIUM TO ALUMINIUM CONNECTIONS</text>
+  <rect x="250" y="171" width="220" height="20" class="outline" fill="#f8fafc" rx="6"/>
+  <rect x="250" y="199" width="220" height="20" class="outline" fill="#e2e8f0" rx="6"/>
+  <line x1="234" y1="195" x2="486" y2="195" class="center"/>
+  <path d="M 286,171 A 16,14 0 0 1 318,171 Z" class="outline" fill="#cbd5e1"/>
+  <rect x="294" y="171" width="16" height="86" class="hidden" fill="none"/>
+  <rect x="287" y="219" width="30" height="6" class="outline" fill="#cbd5e1"/>
+  <rect x="289" y="226" width="26" height="18" class="outline" fill="#ffffff"/>
+  <line x1="295.5" y1="226" x2="295.5" y2="244" class="thin"/>
+  <line x1="308.5" y1="226" x2="308.5" y2="244" class="thin"/>
+  <rect x="294.5" y="244" width="15" height="15" class="outline" fill="#ffffff"/>
+  <line x1="294.5" y1="247.5" x2="309.5" y2="246" class="thin"/>
+  <line x1="294.5" y1="251" x2="309.5" y2="249.5" class="thin"/>
+  <line x1="294.5" y1="254.5" x2="309.5" y2="253" class="thin"/>
+  <line x1="302" y1="149" x2="302" y2="269" class="center"/>
+  <path d="M 402,171 A 16,14 0 0 1 434,171 Z" class="outline" fill="#cbd5e1"/>
+  <rect x="410" y="171" width="16" height="86" class="hidden" fill="none"/>
+  <rect x="403" y="219" width="30" height="6" class="outline" fill="#cbd5e1"/>
+  <rect x="405" y="226" width="26" height="18" class="outline" fill="#ffffff"/>
+  <line x1="411.5" y1="226" x2="411.5" y2="244" class="thin"/>
+  <line x1="424.5" y1="226" x2="424.5" y2="244" class="thin"/>
+  <rect x="410.5" y="244" width="15" height="15" class="outline" fill="#ffffff"/>
+  <line x1="410.5" y1="247.5" x2="425.5" y2="246" class="thin"/>
+  <line x1="410.5" y1="251" x2="425.5" y2="249.5" class="thin"/>
+  <line x1="410.5" y1="254.5" x2="425.5" y2="253" class="thin"/>
+  <line x1="418" y1="149" x2="418" y2="269" class="center"/>
+  <line x1="250" y1="167" x2="250" y2="129" class="ext-line"/>
+  <line x1="470" y1="167" x2="470" y2="129" class="ext-line"/>
+  <line x1="250" y1="135" x2="470" y2="135" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="360" y="131" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">A</text>
+  <line x1="474" y1="171" x2="500" y2="171" class="ext-line"/>
+  <line x1="474" y1="219" x2="500" y2="219" class="ext-line"/>
+  <line x1="494" y1="171" x2="494" y2="219" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="500" y="199" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">C</text>
+  <text x="360" y="287" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#b45309">2-BOLT CLAMP ELEVATION *</text>
+  <rect x="672.5" y="171" width="135" height="20" class="outline" fill="#f8fafc" rx="8"/>
+  <rect x="672.5" y="199" width="135" height="20" class="outline" fill="#e2e8f0" rx="8"/>
+  <circle cx="704" cy="195" r="13" class="outline" fill="#ffffff"/>
+  <line x1="686" y1="195" x2="722" y2="195" class="center"/>
+  <line x1="704" y1="175" x2="704" y2="215" class="center"/>
+  <circle cx="776" cy="195" r="13" class="outline" fill="#ffffff"/>
+  <line x1="758" y1="195" x2="794" y2="195" class="center"/>
+  <line x1="776" y1="175" x2="776" y2="215" class="center"/>
+  <path d="M 724,171 A 16,14 0 0 1 756,171 Z" class="outline" fill="#cbd5e1"/>
+  <rect x="725" y="219" width="30" height="6" class="outline" fill="#cbd5e1"/>
+  <rect x="727" y="226" width="26" height="18" class="outline" fill="#ffffff"/>
+  <line x1="733.5" y1="226" x2="733.5" y2="244" class="thin"/>
+  <line x1="746.5" y1="226" x2="746.5" y2="244" class="thin"/>
+  <rect x="732.5" y="244" width="15" height="15" class="outline" fill="#ffffff"/>
+  <line x1="732.5" y1="247.5" x2="747.5" y2="246" class="thin"/>
+  <line x1="732.5" y1="251" x2="747.5" y2="249.5" class="thin"/>
+  <line x1="732.5" y1="254.5" x2="747.5" y2="253" class="thin"/>
+  <line x1="656.5" y1="195" x2="823.5" y2="195" class="center"/>
+  <line x1="740" y1="149" x2="740" y2="269" class="center"/>
+  <line x1="672.5" y1="167" x2="672.5" y2="129" class="ext-line"/>
+  <line x1="807.5" y1="167" x2="807.5" y2="129" class="ext-line"/>
+  <line x1="672.5" y1="135" x2="807.5" y2="135" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="740" y="131" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">B</text>
+  <line x1="811.5" y1="171" x2="837.5" y2="171" class="ext-line"/>
+  <line x1="811.5" y1="259" x2="837.5" y2="259" class="ext-line"/>
+  <line x1="831.5" y1="171" x2="831.5" y2="259" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="837.5" y="219" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">E</text>
+  <line x1="732.5" y1="263" x2="732.5" y2="283" class="ext-line"/>
+  <line x1="747.5" y1="263" x2="747.5" y2="283" class="ext-line"/>
+  <line x1="732.5" y1="277" x2="747.5" y2="277" class="dim-line" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="740" y="290" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" class="dim-text">D</text>
+  <rect x="90" y="325" width="951" height="48" class="outline" fill="#f1f5f9"/>
+  <text x="142.5" y="345.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">ALCAN CAT.</text>
+  <text x="142.5" y="357.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">NO.</text>
+  <line x1="195" y1="325" x2="195" y2="373" class="thin"/>
+  <text x="262.5" y="345.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">MAX. CONDUCTOR</text>
+  <text x="262.5" y="357.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">DIA. (INCHES)</text>
+  <line x1="330" y1="325" x2="330" y2="373" class="thin"/>
+  <line x1="330" y1="349" x2="790" y2="349" class="thin"/>
+  <text x="560" y="339.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">DIMENSIONS IN INCHES</text>
+  <text x="376" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">A</text>
+  <line x1="422" y1="349" x2="422" y2="373" class="thin"/>
+  <text x="468" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">B</text>
+  <line x1="514" y1="349" x2="514" y2="373" class="thin"/>
+  <text x="560" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">C</text>
+  <line x1="606" y1="349" x2="606" y2="373" class="thin"/>
+  <text x="652" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">D</text>
+  <line x1="698" y1="349" x2="698" y2="373" class="thin"/>
+  <text x="744" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">E</text>
+  <line x1="790" y1="325" x2="790" y2="373" class="thin"/>
+  <text x="827.5" y="345.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">NO. OF</text>
+  <text x="827.5" y="357.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">BOLTS</text>
+  <line x1="865" y1="325" x2="865" y2="373" class="thin"/>
+  <line x1="865" y1="349" x2="1041" y2="349" class="thin"/>
+  <text x="953" y="339.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">WEIGHT, POUNDS</text>
+  <text x="909" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">ALUM.</text>
+  <line x1="953" y1="349" x2="953" y2="373" class="thin"/>
+  <text x="997" y="363.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f172a">STEEL</text>
+  <rect x="90" y="373" width="951" height="25.3" class="thin" fill="#ffffff"/>
+  <text x="142.5" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">A - 80</text>
+  <line x1="195" y1="373" x2="195" y2="398.3" class="thin"/>
+  <text x="262.5" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.398</text>
+  <line x1="330" y1="373" x2="330" y2="398.3" class="thin"/>
+  <text x="376" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">3.125</text>
+  <line x1="422" y1="373" x2="422" y2="398.3" class="thin"/>
+  <text x="468" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">1.875</text>
+  <line x1="514" y1="373" x2="514" y2="398.3" class="thin"/>
+  <text x="560" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.875</text>
+  <line x1="606" y1="373" x2="606" y2="398.3" class="thin"/>
+  <text x="652" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.500</text>
+  <line x1="698" y1="373" x2="698" y2="398.3" class="thin"/>
+  <text x="744" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">1.750</text>
+  <line x1="790" y1="373" x2="790" y2="398.3" class="thin"/>
+  <text x="827.5" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="865" y1="373" x2="865" y2="398.3" class="thin"/>
+  <text x="909" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.33</text>
+  <line x1="953" y1="373" x2="953" y2="398.3" class="thin"/>
+  <text x="997" y="388.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.38</text>
+  <rect x="90" y="398.3" width="951" height="25.3" class="thin" fill="#f8fafc"/>
+  <text x="142.5" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">A - 81</text>
+  <line x1="195" y1="398.3" x2="195" y2="423.6" class="thin"/>
+  <text x="262.5" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.569</text>
+  <line x1="330" y1="398.3" x2="330" y2="423.6" class="thin"/>
+  <text x="376" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">3.750</text>
+  <line x1="422" y1="398.3" x2="422" y2="423.6" class="thin"/>
+  <text x="468" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">2.250</text>
+  <line x1="514" y1="398.3" x2="514" y2="423.6" class="thin"/>
+  <text x="560" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">1.187</text>
+  <line x1="606" y1="398.3" x2="606" y2="423.6" class="thin"/>
+  <text x="652" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.500</text>
+  <line x1="698" y1="398.3" x2="698" y2="423.6" class="thin"/>
+  <text x="744" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">2.000</text>
+  <line x1="790" y1="398.3" x2="790" y2="423.6" class="thin"/>
+  <text x="827.5" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="865" y1="398.3" x2="865" y2="423.6" class="thin"/>
+  <text x="909" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.56</text>
+  <line x1="953" y1="398.3" x2="953" y2="423.6" class="thin"/>
+  <text x="997" y="413.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#0f172a">0.40</text>
+  <rect x="90" y="325" width="951" height="98.6" class="outline" fill="none"/>
+  <text x="80" y="455.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTES:</text>
+  <text x="80" y="471.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">(1) Clamps are made of strong aluminium alloy.</text>
+  <text x="80" y="487.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">(2) When installing parallel groove clamps on old or blackened conductor, the aluminium strands should first be thoroughly cleaned with a wire scratch brush, emery cloth or</text>
+  <text x="80" y="502" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">steel wool. After the strands have been cleaned in this manner, the final cleaning and assembly should be done as outlined in Note (6).</text>
+  <text x="80" y="518.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">(3) In choosing a parallel groove clamp for connecting two different sizes of conductor, select from the table the clamp required for the larger conductor.</text>
+  <text x="80" y="534.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">(4) Conductor type and size will be stamped on the side of the respective groove. The side of the tinned groove for a copper conductor will be knurled as an additional means of</text>
+  <text x="80" y="548.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">identification. (* See Flag 2).</text>
+  <text x="80" y="564.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">(5) The catalogue number A-80 or A-81 series of parallel groove clamps should always be specified in preference to the universal type parallel groove clamps (Cat. No. A-50 to</text>
+  <text x="80" y="579" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">A-53 series), when the sizes of wire or conductor to be connected are definitely known.</text>
+  <text x="80" y="595.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">(6) Proper preparation of the contact surfaces prior to assembly will result in more permanently efficient connections. It is, therefore, recommended that before assembling</text>
+  <text x="80" y="609.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">parallel groove clamps, the contact surfaces of the clamp and conductors be liberally coated with suitable grease,* then be abraded through the coating with a wire scratch</text>
+  <text x="80" y="623.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">brush. After adding an additional amount of the suitable grease to the clamp grooves and conductors, the clamp should be assembled on the conductors. The suitable grease will</text>
+  <text x="80" y="637.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">seal the interstices inside the clamp against the entrance of oxidizing or corrosive agents. If necessary, as a further protection, the grooves at the sides and ends of the</text>
+  <text x="80" y="652" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">clamp can be filled with suitable grease. Do not abrade tinned grooves.</text>
+  <text x="80" y="668.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#1e293b">* Suitable contact greases: 1. Barbetia grease  2. Graphite grease  3. Esso multipurpose grease H  4. Caltex Multifak 2 grease.</text>
+  <rect x="80" y="1080" width="970" height="127" class="dim-flag" fill="#fffbeb" rx="4"/>
+  <rect x="80" y="1080" width="970" height="22" class="dim-flag" fill="#fef3c7" rx="4"/>
+  <text x="88" y="1095" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#92400e">CONSISTENCY AUDIT FLAGS (GEOMETRY CORRECTED IN SVG)</text>
+  <text x="88" y="1115" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[1] High (Drawing vs Table Bolt Count): Elevation view draws a 3-bolt Parallel Groove Clamp, whereas the specification table lists 'NO. OF BOLTS = 2' for both Cat. No. A-80 and A-81.</text>
+  <text x="88" y="1127.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">(Printed: 3 bolts drawn in elevation; Table = 2 bolts -&gt; Corrected: 2-bolt P.G. clamp matching A-80 &amp; A-81 table specification.)</text>
+  <text x="88" y="1142.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[2] Medium (Clashing Notes (Al-Al vs Cu-Al)): Title specifies 'ALUMINIUM TO ALUMINIUM CONNECTIONS', yet Note (4) references 'tinned groove for a copper conductor' and Note (6) warns 'Do not</text>
+  <text x="88" y="1155" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">abrade tinned grooves' (copied from bimetallic clamp spec). (Printed: Title: Al-to-Al; Notes 4 &amp; 6: tinned groove for copper conductor -&gt; Corrected: Notes 4 &amp; 6 apply only if bimetallic Al-</text>
+  <text x="88" y="1167.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">Cu variant is supplied.)</text>
+  <text x="88" y="1182.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">[3] Low (Legibility / Spelling Typos): Row A-80 'A = 3.125' and 'B = 1.875' have clipped/smudged digits; Note (5) cites unprinted 'A-50 to A-53' series; Note (6) prints 'efficent'</text>
+  <text x="88" y="1195" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#78350f">(efficient) and 'Barbetia grease'. (Printed: efficent; Barbetia grease; A-50 to A-53 (unlisted) -&gt; Corrected: efficient; verified A-80 dims (3.125", 1.875", 0.875", 0.500", 1.750").)</text>
+  <text x="1091" y="1381" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-decoration="underline">ALL DIMENSIONS ARE IN INCHES.</text>
+  <text x="643" y="1552" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: THIS DRG. IS REPRODUCED FROM DRG. NO. RE/LF/22 DT. 4.8.72. WITH REVISIONS.</text>
+  <rect x="655" y="1389" width="440" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="655" y1="1423" x2="1095" y2="1423" class="outline"/>
+  <text x="875" y="1403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="875" y="1416" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="655" y1="1443" x2="1095" y2="1443" class="outline"/>
+  <text x="875" y="1437" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. (H.Q.)</text>
+  <line x1="655" y1="1505" x2="1095" y2="1505" class="outline"/>
+  <text x="875" y="1465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">PARALLEL GROOVE CLAMPS FOR ALUMINIUM TO</text>
+  <text x="875" y="1480" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">ALUMINIUM CONNECTIONS.</text>
+  <line x1="919" y1="1505" x2="919" y2="1564" class="outline"/>
+  <line x1="655" y1="1519.75" x2="919" y2="1519.75" class="thin"/>
+  <line x1="655" y1="1534.5" x2="919" y2="1534.5" class="thin"/>
+  <line x1="655" y1="1549.25" x2="919" y2="1549.25" class="thin"/>
+  <text x="661" y="1516" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="661" y="1530.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="661" y="1545.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : -</text>
+  <text x="661" y="1560.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : N.T.S.</text>
+  <line x1="919" y1="1543.35" x2="1095" y2="1543.35" class="outline"/>
+  <text x="1007" y="1518" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1007" y="1535" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/LF/22</text>
+  <text x="925" y="1557.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 25.7.90.</text>
+</svg>

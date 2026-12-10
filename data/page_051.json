@@ -1,0 +1,91 @@
+{
+  "page": 51,
+  "index_sl": "51",
+  "drg_no": "RE/HT/64",
+  "title": "33 KV DOUBLE CIRCUIT LINE DOUBLE RAIL STRUCTURE FOR ST. RUN UP TO 3 DEG.",
+  "index_title": "33 Kv Double Circuit Line on Rail D.P.",
+  "scale": "1/4\" = 1'-0\"",
+  "units": "DIMENSIONS IN FEET-INCHES (AS PRINTED).",
+  "date": "17-8-90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. AX/205 DATED 21-7-79 WITH REVISION.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._019.jpg",
+  "svg_file": "SVG/051_RE-HT-64.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PRINCIPAL DIMENSIONS (AS PRINTED)",
+      "headers": [
+        "ITEM",
+        "DIMENSION"
+      ],
+      "rows": [
+        [
+          "Overall height of pole (ground line to top)",
+          "25'-9\""
+        ],
+        [
+          "Pole height above ground: upper section",
+          "8'-0\""
+        ],
+        [
+          "Pole height: middle section",
+          "9'-0\""
+        ],
+        [
+          "Pole below ground line (footing)",
+          "6'-0\""
+        ],
+        [
+          "Cross-arm spacing (upper to middle)",
+          "5'-5\" / 4'-0\""
+        ],
+        [
+          "Cross-arm spacing (middle to lower)",
+          "4'-0\""
+        ],
+        [
+          "Cross-arm width at pole",
+          "3'-0\""
+        ],
+        [
+          "Cross-arm offset (ends)",
+          "2'-6\""
+        ],
+        [
+          "Top adopter / E.W. height",
+          "4'-3\" ; 4 1/2\" ; 2'-1/8\""
+        ],
+        [
+          "Footing width",
+          "2'-0\""
+        ],
+        [
+          "Cement concrete padding",
+          "6\" cement concrete"
+        ],
+        [
+          "Ground line to base of footing",
+          "6\""
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-051-1",
+      "category": "Units Mixing",
+      "severity": "Low",
+      "summary": "This sheet and RE/HT/65-66 are dimensioned in feet/inches while the rest of the series is in mm. Conversions are not stated, so the sheet cannot be checked directly against metric drawings.",
+      "printed": "Dimensions in feet-inches (e.g. 25'-9\", 8'-0\")",
+      "corrected": "Values retained as printed; no conversion applied."
+    }
+  ],
+  "notes": [
+    "1. THIS DRG. REPRODUCED FROM DRG. NO. AX/205 DATED 21-7-79 WITH REVISION.",
+    "2. FOR DETAILS SEE DRG. NO. HT/65 & 66.",
+    "1 - Cross-arm assembly (details: RE/HT/65, Pt. 1).",
+    "2 - E.W. bracket / earth-wire top fitting (details: RE/HT/65, Pt. 2).",
+    "Barbed wire anti-climbing device on the 8'-0\" length above footing; danger plate fixed on the cross-bracing level."
+  ]
+}

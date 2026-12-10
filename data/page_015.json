@@ -1,0 +1,88 @@
+{
+  "page": 15,
+  "index_sl": "15",
+  "drg_no": "RE/LF/31A",
+  "title": "EARTH SPIKE",
+  "index_title": "Earth Spike",
+  "scale": "N.T.S. (Head ~1:1)",
+  "units": "mm",
+  "date": "16.6.90",
+  "reproduced_from": "RE/LF/31A DT. 18.3.74 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._013.jpg",
+  "svg_file": "SVG/015_RE-LF-31A.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "Earth Spike Rod",
+      "specification": "20 mm dia (Galvd) or 25 mm dia (Ungalvd) M.S. rod, 30 mm striking head x 25 mm, 10 mm forged flat boss, 76 mm point, 1853 mm overall",
+      "material": "Mild Steel (Galvanised / Ungalvanised)",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31A",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Hex. Bolt & Nut",
+      "specification": "12 mm dia x 50 mm under-head length hex bolt & nut",
+      "material": "Galvanised Steel",
+      "qty": "1",
+      "unit": "Set",
+      "ref_drg": "RE/LF/31A",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Spring Washer",
+      "specification": "To suit 12 mm dia bolt (on nut side)",
+      "material": "Spring Steel / Stainless Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31A",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Standard Flat Washer",
+      "specification": "To suit 12 mm dia bolt (under bolt head)",
+      "material": "Galvanised Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/31A",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-015-1",
+      "category": "Scale & Missing Units Note",
+      "severity": "Medium",
+      "summary": "Title block states 'SCALE = FULL SIZE', which is impossible for an 1853 mm (25+1752+76) rod on a standard drawing sheet; shaft is broken/shortened while head detail is ~1:1. Units note ('ALL DIMENSIONS ARE IN MM.') is also omitted.",
+      "printed": "SCALE = FULL SIZE; Units note omitted",
+      "corrected": "SCALE = N.T.S. (Head ~1:1, Shaft Broken); ALL DIMENSIONS ARE IN MM.",
+      "action_in_svg": "Set scale to N.T.S. (Head ~1:1) and added explicit millimeter units note."
+    },
+    {
+      "id": "INC-015-2",
+      "category": "Missing Overall Sum & Hole Spec",
+      "severity": "Low",
+      "summary": "Overall spike length (25 + 1752 + 76 = 1853 mm) and clearance hole diameter (~13.5-14 mm for 12 mm bolt) are not stated. Note: 1752 + 76 = 1828 mm matches 6'-0\" imperial rod below 1\" (25 mm) head.",
+      "printed": "25, 1752, 76 given without overall total; bolt hole unstated",
+      "corrected": "Overall length = 1853 mm* (25 + 1752 + 76); bolt clearance hole ~13.5 mm for 12 mm bolt.",
+      "action_in_svg": "Added overall 1853* mm dimension line and noted 12 mm bolt clearance."
+    },
+    {
+      "id": "INC-015-3",
+      "category": "Title Block & Revision Discrepancy",
+      "severity": "Low",
+      "summary": "Title block prints hyphenated 'RE/LF/31-A' vs 'RE/LF/31A' in Note & Index; R.E. (H.Q.) is hand-overwritten and REVISION-1 table box is blank.",
+      "printed": "RE/LF/31-A (title) vs RE/LF/31A (note/index); empty REVISION-1 box",
+      "corrected": "Standardized Drg. No. to RE/LF/31A.",
+      "action_in_svg": "Standardized title block Drg. No. to RE/LF/31A and preserved revision note."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/LF/31A dt. 18.3.74 with revisions."
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "page": 45,
+  "index_sl": "45",
+  "drg_no": "RE/HT/55",
+  "title": "GENERAL ARRANGEMENT OF RAIL POLE SUPPORTS AT TANGENT LOCATION FOR 33 KV OVERHEAD LINE",
+  "index_title": "G.A. of Single Rail Pole at Tangent Location for 33 Kv O.H. Line",
+  "scale": "1:20",
+  "units": "ALL DIMENSIONS ARE IN MM UNLESS OTHERWISE STATED.",
+  "date": "21-7-90",
+  "reproduced_from": "THIS DRAWING REPRODUCED FROM DRG. NO. RE/HT/55 DATED 6-4-82 WITH REVISION.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._050.jpg",
+  "svg_file": "SVG/045_RE-HT-55.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "V BRACKET - 100 x 50 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/LF/45",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "TOP ADOPTER - 75 x 40 C",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO (ditto)",
+      "unit": "",
+      "ref_drg": "RE/LF/45",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "BARBED WIRE TYPE-B (IS:278/1978) - 6",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "C.I. PACKING PIECE",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "M.S. CLAMP 75 x 8 MM",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "RE/HT/30",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "EARTHING SET",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "-",
+      "item_name": "HEXAGONAL NUTS & BOLTS WITH STANDARD WASHERS:",
+      "specification": "",
+      "material": "",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "16 x 50 LG",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "SQ. HEAD & HEX NUT - 16 x 75 LG",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "20 x 60 LG",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "12 x 40 LG",
+      "specification": "",
+      "material": "",
+      "qty": "1 NO",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "A. SPECIFICATION OF RAIL POLE",
+      "headers": [
+        "REFERENCE",
+        "HT. OF POLE",
+        "DIMENSIONS",
+        "WT / M (kg)",
+        "YIELD STRESS (kg/cm^2)"
+      ],
+      "rows": [
+        [
+          "INDIAN RLY. SPECIFICATIONS",
+          "10 M",
+          "REF. RE/HT/50",
+          "44.61",
+          "3512 (verify)"
+        ]
+      ]
+    },
+    {
+      "title": "B. PERMISSIBLE MAXIMUM SPAN FOR 33 KV LINES ON RAIL POLE (FACTOR OF SAFETY = 1.5)",
+      "headers": [
+        "HEIGHT OF POLE",
+        "CONDUCTOR ACSR (sq.mm nom. Al area)",
+        "100",
+        "80",
+        "50"
+      ],
+      "rows": [
+        [
+          "9 M",
+          "MAX. PERMISSIBLE POLE SPAN (m)",
+          "148",
+          "-",
+          "-"
+        ],
+        [
+          "10 M",
+          "MAX. PERMISSIBLE POLE SPAN (m)",
+          "148",
+          "-",
+          "-"
+        ],
+        [
+          "12.8 M",
+          "MAX. PERMISSIBLE POLE SPAN (m)",
+          "137",
+          "-",
+          "-"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-045-1",
+      "category": "BOM Omission",
+      "severity": "Medium",
+      "summary": "Mark 3 (barbed wire, type B, IS 278/1978) has no quantity entered ('-'), so the BOM cannot be totalled and the reference is blank.",
+      "printed": "Mark 3 - quantity '-' (ditto)",
+      "corrected": "Retained as printed; quantity required to be stated."
+    },
+    {
+      "id": "INC-045-3",
+      "category": "Cross-Sheet Span Conflict",
+      "severity": "Medium",
+      "summary": "Section B gives 148 m for 100 sq.mm at 9 m and 10 m rail poles (FoS 1.5), whereas RE/HT/60 gives 137 m (9 m) and 125 m (10 m) for the same FoS. Reconcile the span tables.",
+      "printed": "9 M / 10 M, 100 SQ.MM = 148 m (RE/HT/55) vs 137 m / 125 m (RE/HT/60)",
+      "corrected": "Retained both as printed; reconcile against the design basis."
+    },
+    {
+      "id": "INC-045-2",
+      "category": "Legibility - Yield Stress",
+      "severity": "Low",
+      "summary": "Yield stress value in Section A is hard to read on the scan; transcribed as 3512 with 'verify' noted.",
+      "printed": "3512.45 kg/cm^2 (partly legible)",
+      "corrected": "Verify against original sheet."
+    }
+  ],
+  "notes": [
+    "NIL.  PLANTING DEPTH: 1500 MM (*) / 1800 MM (**).",
+    "1. ALL DIMENSIONS ARE IN MM. OTHERWISE STATED.",
+    "2. THIS DRAWING REPRODUCED FROM DRG. NO. RE/HT/55 DATED 6-4-82 WITH REVISION."
+  ]
+}

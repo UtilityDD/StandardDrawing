@@ -1,0 +1,88 @@
+{
+  "page": 30,
+  "index_sl": "30",
+  "drg_no": "RE/HT/31",
+  "title": "DETAILS OF FITTINGS OF RAIL D.P. STRUCTURE FOR 33 KV LINE.",
+  "index_title": "M.S. Fittings for Rail Pole D.P.",
+  "scale": "N.T.S.",
+  "units": "mm",
+  "date": "25.7.90",
+  "reproduced_from": "RE/HT/31 DATED 29.9.82 WITH REVISION",
+  "source_jpg": "JPEG/Microsoft Word - drawing._038.jpg",
+  "svg_file": "SVG/030_RE-HT-31.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "D.P. Cross Arm",
+      "specification": "ISMC 100 x 50 mm, 3750 mm long (75+1800+1800+75), 3x 18 mm web holes, 4x 22 mm flange holes (A+40 pairs at 1800 c/c)",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "Tie Piece for D.P. Cross Arm",
+      "specification": "75 x 8 mm M.S. flat, B+100 mm long (25, B/2+25, B/2+25, 25), 1x 26 mm dia hole, 2x 18x23 mm slots",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.3-1",
+      "item_name": "Horizontal Bracing",
+      "specification": "ISA 65 x 65 x 6 mm, A+1949 mm long (30, A+89, 1800 c/c poles), 18x25 slots & 18 mm holes",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/31",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.3-2",
+      "item_name": "Cross Bracing (Diagonal)",
+      "specification": "ISA 65 x 65 x 6 mm, 3270 mm long (1635+1635), 90 mm end leg notch (30+60), 3x 18x25 slots",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/31",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-030-1",
+      "category": "Table Value Errors (3 Cells)",
+      "severity": "High",
+      "summary": "Rail table has 3 erroneous entries: (1) 95 lbs/yd prints '67.13' kg/m instead of '47.13' kg/m; (2) 100 lbs/yd prints A = '162.40' mm instead of '152.40' mm (6 in., verified vs RE/HT/30); (3) 105 lbs/yd prints '52.89' kg/m instead of '51.89' kg/m (verified vs RE/HT/50/1).",
+      "printed": "95 lb: 67.13; 100 lb A: 162.40; 105 lb: 52.89",
+      "corrected": "95 lb: 47.13 kg/m; 100 lb A: 152.40 mm; 105 lb: 51.89 kg/m",
+      "action_in_svg": "Corrected all 3 values in the rail table with asterisk markers and flagged."
+    },
+    {
+      "id": "INC-030-2",
+      "category": "Spelling / Grammar Errors",
+      "severity": "Low",
+      "summary": "Note 1 prints 'ALL DIMENSION ARE IN M.M.' (missing plural 'S') and Note 3 prints 'REFERANCE' instead of 'REFERENCE'.",
+      "printed": "ALL DIMENSION ARE IN M.M.; REFERANCE",
+      "corrected": "ALL DIMENSIONS ARE IN M.M.; REFERENCE",
+      "action_in_svg": "Corrected grammar and spelling in notes."
+    },
+    {
+      "id": "INC-030-3",
+      "category": "Extension Line & Blank Sign-off",
+      "severity": "Low",
+      "summary": "In FIG.-1 Top View, '1800' extension line is slightly offset from the midpoint of the A+40 hole pairs (rail pole centers at 1800 c/c). TRACED BY, CHECKED BY, and DE (TECH) fields are blank.",
+      "printed": "1800 offset from A+40 midpoint; sign-off blank",
+      "corrected": "Aligned 1800 pole c/c dimension cleanly to midpoints of A+40 hole pairs.",
+      "action_in_svg": "Corrected 1800 dimension alignment in FIG.-1 Top View."
+    }
+  ],
+  "notes": [
+    "Reference: Drg. No. RE/HT/57 dtd. 24/7/90. Reproduced from RE/HT/31 dt. 29.9.82."
+  ]
+}

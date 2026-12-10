@@ -1,0 +1,232 @@
+{
+  "page": 69,
+  "index_sl": "67 (Sh 3/8)",
+  "drg_no": "RE/SC/21 (SH 3/8)",
+  "title": "DETAILS OF CABLES, G.I. WIRE, SERVICE SUPPORT ETC. FOR DIFFERENT TYPE OF SERVICE CONNECTIONS (SHEET 3 OF 8)",
+  "index_title": "Details of Cables, G.I. Wire, Service Support (Sheet 3 of 8 - Tables I-III)",
+  "scale": "-",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "11.7.90",
+  "reproduced_from": "THIS DRG. IS REPRODUCED FROM DRG. NO. RE/SC/21 SH NO. 3 OF 8 DT. 2.1.78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._062.jpg",
+  "svg_file": "SVG/069_RE-SC-21_Sh3of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "TABLE I: TYPES OF LOAD & CORRESPONDING SIZE OF CABLES",
+      "headers": [
+        "SL.",
+        "TYPE OF LOAD",
+        "CONNECTED LOAD",
+        "PHASE",
+        "CABLE SIZE (sq mm)",
+        "NO. OF CORES",
+        "NO. OF WIRES"
+      ],
+      "rows": [
+        [
+          "1",
+          "DOMESTIC & COMMERCIAL: LIGHTING, HEATING ETC.",
+          "UP TO 2 KW",
+          "SINGLE",
+          "2.5 (as read)",
+          "2",
+          "1"
+        ],
+        [
+          "2",
+          "-DO-",
+          "ABOVE 2 KW UP TO 2.75 KW",
+          "SINGLE",
+          "4.0",
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "-DO-",
+          "ABOVE 2.75 KW UP TO 4 KW",
+          "THREE",
+          "4.0",
+          "2",
+          "2"
+        ],
+        [
+          "4",
+          "SINGLE PHASE A.C. MOTOR WITH LIGHTING, HEATING ETC.",
+          "UP TO 3 HP (TOTAL LOAD NOT TO EXCEED 2.75 KW)",
+          "SINGLE",
+          "4.0",
+          "2",
+          "1"
+        ],
+        [
+          "5",
+          "INDUSTRIAL & AGRICULTURAL: THREE PHASE A.C. MOTOR",
+          "UP TO 3 HP",
+          "THREE",
+          "2.5",
+          "2",
+          "2"
+        ],
+        [
+          "6",
+          "-DO-",
+          "ABOVE 3 HP UP TO 5 HP",
+          "THREE",
+          "4.0",
+          "2",
+          "2"
+        ],
+        [
+          "7",
+          "-DO-",
+          "ABOVE 5 HP UP TO 10 HP",
+          "THREE",
+          "6.0",
+          "4",
+          "3"
+        ],
+        [
+          "8",
+          "-DO-",
+          "ABOVE 10 HP UP TO 15 HP",
+          "THREE",
+          "10.0",
+          "4",
+          "1"
+        ],
+        [
+          "9",
+          "A.C. MOTORS WITH LIGHTING, HEATING ETC.",
+          "3 HP + 1 KW",
+          "THREE",
+          "4.0",
+          "2",
+          "2"
+        ],
+        [
+          "10",
+          "-DO-",
+          "ABOVE 3 HP UP TO 5 HP + 1 KW",
+          "THREE",
+          "6.0",
+          "4",
+          "1"
+        ],
+        [
+          "11",
+          "-DO-",
+          "ABOVE 5 HP UP TO 10 HP + 1 KW",
+          "THREE",
+          "10.0",
+          "4",
+          "1"
+        ]
+      ]
+    },
+    {
+      "title": "TABLE II: BEARER G.I. WIRE (IS 280-1978)",
+      "headers": [
+        "TYPE OF SERVICE",
+        "SIZE OF WIRE (DIA)",
+        "ULTIMATE TENSILE STRENGTH"
+      ],
+      "rows": [
+        [
+          "SINGLE PHASE",
+          "3.15 MM",
+          "32-55 KGF/MM^2"
+        ],
+        [
+          "THREE PHASE",
+          "4.00 MM",
+          "32-55 KGF/MM^2"
+        ]
+      ]
+    },
+    {
+      "title": "TABLE III: STEEL TUBE SUPPORTS & PERMISSIBLE AERIAL SPANS",
+      "headers": [
+        "NOM. BORE (mm)",
+        "CLASS",
+        "OUTER DIA (mm)",
+        "TYPE OF SERVICE",
+        "CABLE SIZE (sq mm)",
+        "NO. OF CORES",
+        "MAX. AERIAL SPAN (URBAN / RURAL)",
+        "TABLE I LOAD SL NOS."
+      ],
+      "rows": [
+        [
+          "40",
+          "MED",
+          "48.3",
+          "SINGLE PH",
+          "2.5",
+          "2",
+          "22 M / 26 M",
+          "1, 2 & 4 only"
+        ],
+        [
+          "50",
+          "MED",
+          "60.3",
+          "THREE PH",
+          "2.5",
+          "2",
+          "20 M / 30 M",
+          "5 only"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "4.0",
+          "2",
+          "20 M / 30 M",
+          "3, 6 & 9 only"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "6.0",
+          "4",
+          "25.5 M / 35 M",
+          "7 & 10 only"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "10.0",
+          "4",
+          "25.5 M / 35 M",
+          "8 & 11 only"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-069-1",
+      "category": "Table Legibility",
+      "severity": "Low",
+      "summary": "Table I cable sizes and core/wire counts were read from a faint scan; the size shown for connected load 'up to 2 kW' (2.5 sq mm) is marked as a best reading.",
+      "printed": "Row 1 cable size - partly legible",
+      "corrected": "Verify against the original table."
+    }
+  ],
+  "notes": [
+    "A. STEEL TUBE: 1. STEEL TUBES USED AS SERVICE SUPPORTS SHALL CONFORM TO IS 1161-1979.",
+    "2. THE BEARER G.I. WIRE SHALL BE OF HARD QUALITY AND SHALL CONFORM TO IS 280-1978 (TABLE II).",
+    "3. THE HEIGHT OF THE SUPPORT 'A' SHALL NOT EXCEED 3000 MM IN CASE OF SINGLE PHASE SUPPORTS & 3500 MM IN CASE OF THREE PHASE.",
+    "4. SPANS INDICATED IN TABLE III ARE FOR WIND REGIONS OF 100 KG/M^2.",
+    "THIS DRG. IS REPRODUCED FROM DRG. NO. RE/SC/21 SH NO. 3 OF 8 DT. 2.1.78 WITH REVISIONS."
+  ]
+}

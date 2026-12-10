@@ -1,0 +1,136 @@
+{
+  "page": 64,
+  "index_sl": "64",
+  "drg_no": "RE/SS/51",
+  "title": "GENERAL ARRANGEMENT FOR INSTALLATION OF 11/0.430 KV, 100 KVA DISTRIBUTION SUB-STN ON 8 M P.C.C. 200 KG FOUR POLE STRUCTURE",
+  "index_title": "100 KVA, 11/0.4 Kv Pole Mounted Sub-Stn. on 8.00 M P.C.C. 4 Pole Structure",
+  "scale": "1:30",
+  "units": "ALL DIMENSION ARE IN MM.",
+  "date": "27.7.90",
+  "reproduced_from": "THIS DRAWING SUPERSEDES DRG. NO. RE/SS/51 DT. 27.11.86.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._059.jpg",
+  "svg_file": "SVG/064_RE-SS-51.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "DIMENSIONS CALLED OUT (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Overall pole length",
+          "8000"
+        ],
+        [
+          "Top adopter height / cross-arm levels",
+          "1100; 750; 750; 900; 1050; 1050"
+        ],
+        [
+          "Overall bay (pole centres)",
+          "2100"
+        ],
+        [
+          "Cross-arm bay spacing",
+          "750 + 750"
+        ],
+        [
+          "Vertical distance (3100 section)",
+          "3100"
+        ],
+        [
+          "Vertical distance (min., kiosk level)",
+          "3700 (min.)"
+        ],
+        [
+          "Base spacing: 600 (min.) above G.L.",
+          "600 (min.)"
+        ],
+        [
+          "Footing width",
+          "500 each"
+        ],
+        [
+          "Concrete slab",
+          "1100 (as read) / 100"
+        ]
+      ]
+    },
+    {
+      "title": "MAIN COMPONENTS (AS CALLED OUT)",
+      "headers": [
+        "COMPONENT",
+        "SPECIFICATION"
+      ],
+      "rows": [
+        [
+          "Top cross-arm",
+          "75 x 40 M.S. E"
+        ],
+        [
+          "Cross-arm (lower)",
+          "75 x 40 M.S. E"
+        ],
+        [
+          "Cross-arm (bracing)",
+          "65 x 65 x 6 M.S. L"
+        ],
+        [
+          "Lightning arrester",
+          "11 KV L.A."
+        ],
+        [
+          "Isolator",
+          "11 KV T.P.G.O."
+        ],
+        [
+          "Fuse unit",
+          "11 KV FUSE"
+        ],
+        [
+          "Base channel",
+          "100 x 50 M.S. I"
+        ],
+        [
+          "Transformer",
+          "11/0.430 KV, 100 KVA"
+        ],
+        [
+          "L.T. kiosk",
+          "as shown"
+        ],
+        [
+          "Concrete",
+          "PRECAST C.C. SLAB (1:3:6); aggregate Jhama khoa : earth = 60 : 40"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-064-1",
+      "category": "Missing Detail",
+      "severity": "Medium",
+      "summary": "Notes 2-4 state that the kiosk fixing, earthing arrangement and isolator handle/rod supports are not shown; the sheet cannot be built from alone.",
+      "printed": "FIXING ARRANGEMENT ... MAY BE MADE AT SITE; EARTHING NOT SHOWN; ISOLATOR HANDLE/ROD SUPPORT NOT SHOWN",
+      "corrected": "Retained as printed; add the referenced standards."
+    },
+    {
+      "id": "INC-064-2",
+      "category": "Dimension Legibility",
+      "severity": "Low",
+      "summary": "The concrete slab dimension ('1100' vs '100') and some of the level dimensions on the left-hand elevation are hard to read; values are best reads.",
+      "printed": "Slab 1100 / 100 (as read)",
+      "corrected": "Verify against original."
+    }
+  ],
+  "notes": [
+    "1. BASE SUPPORT OF THE TRANSFORMER SHALL BE SUITABLY FIXED SO THAT THE MINIMUM CLEARANCE OF THE H.T. TRANSFORMER BUSHING (TOP) FROM G.L. SHALL BE AS PER I.E. RULES.",
+    "2. FIXING ARRANGEMENT OF KIOSK MAY BE MADE AT SITE.",
+    "3. THE EARTHING ARRANGEMENT ARE NOT SHOWN.",
+    "4. ISOLATOR HANDLE SUPPORT AND ROD SUPPORT ARE NOT SHOWN.",
+    "5. THIS DRAWING SUPERSEDES DRAWING NO. RE/SS/51 DT. 27.11.86."
+  ]
+}

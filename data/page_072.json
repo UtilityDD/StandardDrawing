@@ -1,0 +1,170 @@
+{
+  "page": 72,
+  "index_sl": "67 (Sh 6/8)",
+  "drg_no": "RE/SC/21 (SH 6/8)",
+  "title": "DETAILS OF PIPE/CONDUIT FITTINGS AND WOODEN METER BOX (SHEET 6 OF 8)",
+  "index_title": "Details of Pipe/Conduit Fittings & Wooden Meter Box (Sheet 6 of 8)",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "15.9.90",
+  "reproduced_from": "THIS DRG. IS REPRODUCED FROM DRG. NO. RE/SC/21 SH 6 OF 8 DT. 11.8.76 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._065.jpg",
+  "svg_file": "SVG/072_RE-SC-21_Sh6of8.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "FITTINGS FOR STEEL PIPE (IS 1239 PT II)",
+      "headers": [
+        "BORE (mm)",
+        "OUTSIDE DIA OF PIPE (d)",
+        "t",
+        "A",
+        "B",
+        "R",
+        "C / THREADS"
+      ],
+      "rows": [
+        [
+          "40",
+          "48.3 (AS PER IS 1239)",
+          "5.6 (AS READ)",
+          "165",
+          "51",
+          "127",
+          "60 / IS 1239"
+        ],
+        [
+          "50",
+          "60.3 (AS PER IS 1239)",
+          "6.0 (AS READ)",
+          "203",
+          "60",
+          "152 (AS READ)",
+          "65 / IS 1239"
+        ]
+      ]
+    },
+    {
+      "title": "FITTINGS FOR STEEL & P.V.C. CONDUITS",
+      "headers": [
+        "TYPE OF CONDUIT",
+        "NOM. SIZE (mm)",
+        "OUTSIDE DIA (d)",
+        "THICKNESS (t)",
+        "L",
+        "r"
+      ],
+      "rows": [
+        [
+          "STEEL",
+          "25.4",
+          "AS PER CONDUIT",
+          "2.5",
+          "24",
+          "63.5"
+        ],
+        [
+          "STEEL",
+          "38",
+          "AS PER CONDUIT",
+          "2.5",
+          "26.5",
+          "95"
+        ],
+        [
+          "P.V.C.",
+          "25",
+          "AS PER CONDUIT",
+          "2.5 (AS READ)",
+          "33 (AS READ)",
+          "63.5 (AS READ)"
+        ],
+        [
+          "P.V.C.",
+          "38",
+          "AS PER CONDUIT",
+          "3.5 (AS READ)",
+          "39 (AS READ)",
+          "95 (AS READ)"
+        ]
+      ]
+    },
+    {
+      "title": "WOODEN METER BOX - 3 PH INDUSTRIAL CONNECTION (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Box width (front)",
+          "450"
+        ],
+        [
+          "Box height (front)",
+          "550 + 250"
+        ],
+        [
+          "Side / depth",
+          "250"
+        ],
+        [
+          "Edge allowances",
+          "20 / 20 / 20"
+        ],
+        [
+          "Cut-out fuse compartment",
+          "250 (lower panel)"
+        ],
+        [
+          "Wire net panel",
+          "Suitable size as required"
+        ],
+        [
+          "Meter board fixing",
+          "G.I. stud bolt"
+        ]
+      ]
+    },
+    {
+      "title": "METER BOARD FOR 1-PHASE METER (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Board height",
+          "350"
+        ],
+        [
+          "Board width",
+          "200"
+        ],
+        [
+          "Edge allowances",
+          "20 / 20 / 10"
+        ],
+        [
+          "Components",
+          "Single phase meter; cast aluminium fuse box; cut-out fuse; earth terminal connector"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-072-1",
+      "category": "Table Legibility",
+      "severity": "Low",
+      "summary": "The conduit table (steel and P.V.C. thickness, L and r values) and some fitting dimensions are partly illegible at this scan resolution; values marked 'AS READ' are best readings.",
+      "printed": "Partly illegible",
+      "corrected": "Verify against original."
+    }
+  ],
+  "notes": [
+    "1. ALL DIMENSIONS ARE IN MM.",
+    "2. THIS DRG. REPRODUCED FROM DRG. NO. RE/SC/21 SH NO. 6 OF 8 DT. 11.8.76."
+  ]
+}

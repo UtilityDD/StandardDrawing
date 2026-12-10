@@ -1,0 +1,87 @@
+{
+  "page": 4,
+  "index_sl": "4",
+  "drg_no": "RE/LF/10",
+  "title": "DETAILS OF M.S. CLAMP & C.I. PACKING PIECE",
+  "index_title": "M.S. Clamp & C.I. Packing Piece for Rail Pole",
+  "scale": "3\" = 1 Ft.",
+  "units": "inch",
+  "date": "2.6.90",
+  "reproduced_from": "RE/LF/10 DATED 3-6-72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._006.jpg",
+  "svg_file": "SVG/004_RE-LF-10.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1",
+      "item_name": "M.S. Clamp (Rail Foot / Web Clamp, Item 1 or 2)",
+      "specification": "3/8\" x 3\" (13/16\" hole) or 3/8\" x 2\" (11/16\" hole) M.S. flat, sized to 75/90/90.6/105 lb rail",
+      "material": "Mild Steel (Galvd)",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/10",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2",
+      "item_name": "C.I. Packing Piece",
+      "specification": "Width 2-7/8\", 3/4\" dia cored hole, D/E/F sized to 75/90/90.6/105 lb rail",
+      "material": "Cast Iron",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/10",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.3",
+      "item_name": "M.S. Clamp (Profile Clamp)",
+      "specification": "3/8\" thick M.S. flat, overall B + 4-3/4\", hole c/c B + 2-3/4\"",
+      "material": "Mild Steel (Galvd)",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/10",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-004-1",
+      "category": "Table Value Error",
+      "severity": "High",
+      "summary": "In Fig. 1 table, 105 LBS rail lists B = 3 7/8\" which is impossible for a 105 lb rail (90 lb is 5 3/8\" and Fig. 3 lists 105 lb B = 5 7/8\").",
+      "printed": "105 LBS -> B = 3 7/8\"",
+      "corrected": "105 LBS -> B = 5 7/8\"",
+      "action_in_svg": "Corrected B = 5 7/8\" in Fig. 1 table and flagged."
+    },
+    {
+      "id": "INC-004-2",
+      "category": "Cross-Reference Rail Error",
+      "severity": "High",
+      "summary": "Cross-check with RE/HT/50 (B.S. Flat Bottom Rails) shows 75R has Height = 5 1/16\" (128.59 mm) and Foot = 4 13/16\" (122.24 mm). Fig. 3 prints A = 5 7/16\" and B = 4 3/16\" (missing leading '1' in 13/16\").",
+      "printed": "Fig.3 75 Lbs: A = 5 7/16\", B = 4 3/16\"",
+      "corrected": "75R: Height = 5 1/16\", Foot = 4 13/16\"",
+      "action_in_svg": "Corrected Fig. 3 75 Lbs values to 5 1/16\" & 4 13/16\" and flagged."
+    },
+    {
+      "id": "INC-004-3",
+      "category": "Dimension Label Swap",
+      "severity": "High",
+      "summary": "Fig. 1 and Fig. 3 swap labels A and B on the rail profile: in the tables, A = rail height and B = foot width (e.g. 90R: A=5 5/8\", B=5 3/8\"), but Fig. 1 draws A horizontally while Fig. 3 draws A vertically.",
+      "printed": "Fig.1: A horizontal, B vertical; Fig.3: A vertical, B horizontal",
+      "corrected": "Consistent convention: Rail Height = A (vertical), Rail Foot Width = B (horizontal) in both views.",
+      "action_in_svg": "Aligned Fig. 1 and Fig. 3 dimension labels to match table columns (A=Height, B=Foot Width)."
+    },
+    {
+      "id": "INC-004-4",
+      "category": "Table Value Error",
+      "severity": "High",
+      "summary": "In Fig. 2 (C.I. Packing Piece), 90 LBS rail prints D = 3/4\" (impossible between 90.6 Lbs = 3 3/8\" and 75 Lbs = 3\"); missing leading integer '3' -> 3 1/4\". Top-left table also omits item numbers 1 & 2.",
+      "printed": "90 LBS -> D = 3/4\"; Top-left table rows both say 'ITEM'",
+      "corrected": "90 LBS -> D = 3 1/4\" (or 3 3/8\"); numbered ITEM 1 & ITEM 2.",
+      "action_in_svg": "Corrected D = 3 1/4\" in Fig. 2 table and numbered ITEM 1, ITEM 2."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/LF/10 dated 3-6-72 with revisions."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "page": 46,
+  "index_sl": "46",
+  "drg_no": "RE/HT/56",
+  "title": "GENERAL ARRANGEMENT OF SINGLE RAIL POLE SUPPORT AT INTERMEDIATE CORNER LOCATION FOR 33 KV OVERHEAD LINE",
+  "index_title": "G.A. of Single Rail Pole at Intermediate Corner Location for 33 Kv O.H. Line",
+  "scale": "1:20",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "3-7-90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/56 DATED 11-8-78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._051.jpg",
+  "svg_file": "SVG/046_RE-HT-56.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "E. MAXIMUM PERMISSIBLE DEVIATIONS",
+      "headers": [
+        "CONDUCTOR SIZE (ACSR, NOM. AL AREA)",
+        "100 SQ.MM",
+        "80 SQ.MM",
+        "50 SQ.MM"
+      ],
+      "rows": [
+        [
+          "MAXIMUM PERMISSIBLE DEVIATION",
+          "5 DEG",
+          "10 DEG",
+          "20 DEG"
+        ]
+      ]
+    },
+    {
+      "title": "F. NUMBER OF STAYS AND PINS REQUIRED",
+      "headers": [
+        "ITEM",
+        "100 SQ.MM UPTO 5 DEG",
+        "80 SQ.MM UPTO 10 DEG",
+        "50 SQ.MM UPTO 12 DEG",
+        "50 SQ.MM ABOVE 12 TO 20 DEG"
+      ],
+      "rows": [
+        [
+          "NO. OF STAYS REQUIRED",
+          "1",
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "NO. OF PINS REQUIRED",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "title": "G. DETAILS OF STAY FOUNDATION",
+      "headers": [
+        "ITEM",
+        "100 & 80 SQ.MM ACSR",
+        "50 SQ.MM ACSR"
+      ],
+      "rows": [
+        [
+          "STAY WIRE SIZE",
+          "7/4.00 MM",
+          "7/3.15 MM"
+        ],
+        [
+          "FOUNDATION SIZE",
+          "450 x 1050 x 150",
+          "300 x 1000 x 150"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-046-1",
+      "category": "Cross-Sheet Earthing Mismatch",
+      "severity": "Low",
+      "summary": "Earth wire on the stay foundation is printed as '3 mm G.S.' (partly legible) whereas the other earthing details in this series use 5 mm G.I. wire; verify the wire size against RE/LF/31.",
+      "printed": "3 mm G.S. earth wire (partly legible)",
+      "corrected": "Retained as printed; verify against RE/LF/31."
+    },
+    {
+      "id": "INC-046-2",
+      "category": "Dimension Legibility",
+      "severity": "Low",
+      "summary": "Anchor plate size is printed as '250 x 230 x 6' in one place and '230 x 230 x 6' in the stay specification; the difference should be confirmed.",
+      "printed": "Anchor plate 250 x 230 x 6 (drawing) vs 230 x 230 x 6 (Section B)",
+      "corrected": "Retained both as printed; confirm the correct plate size."
+    }
+  ],
+  "notes": [
+    "A. STAY WIRE SIZE AND SPECIFICATIONS (AS PER IS 2141-1979): (i) FOR 100 AND 80 SQ.MM ACSR CONDUCTORS: SIZE 7/4.00 MM GALVANISED STEEL, GRADE 2, 70 KGF/MM^2; (ii) FOR 50 SQ.MM ACSR CONDUCTOR: SIZE 7/3.15 MM GALVANISED STEEL, GRADE 2, 70 KGF/MM^2.",
+    "B. STAY SET SIZE AND SPECIFICATIONS (AS PER DRG. NO. RE/LF/3): (i) ROD LENGTH 1.83 M, DIA 20 MM, MINIMUM BREAKING LOAD 7900 KG; (ii) ANCHOR PLATE 230 x 230 MM SQUARE & 6 MM THICK; (iii) ONE STAY SET PER STAY.",
+    "C. INSULATOR PIN (AS PER IS 2486/PART II-1974): L300N, MINIMUM FAILING LOAD 10 KN (AS PER DRG. NO. RE/LF/33).",
+    "D. MINIMUM PERMISSIBLE ANGLE BETWEEN STAY AND SUPPORT = 45 DEG.",
+    "1. FOR FURTHER DETAILS SEE DRG. NO. RE/HT/55, 57.",
+    "2. FOR DETAILS OF CLAMP SEE DRG. NO. RE/HT/30.",
+    "3. THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/56 DATED 11-8-78 WITH REVISIONS.",
+    "4. ALL DIMENSIONS ARE IN MM.",
+    "Cross-arm span 1525; 330 (arm height); 513; 400; 730 (pole top); 4220 (pole top to lower bracket); 3660; 300; 1800 (below ground to base); 1000 & 600 (planting depth to stay); 2000 (stay offset); 450 x 450 base; 450 x 1050 x 150 stay foundation; stay length 1830; anchor plate 250 x 230 x 6 (as read); concrete mix 1:2:4 (stay) & 1:3:6 (earth electrode); 3 mm G.S. earth wire (as read)."
+  ]
+}

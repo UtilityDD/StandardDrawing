@@ -1,0 +1,224 @@
+{
+  "page": 41,
+  "index_sl": "41",
+  "drg_no": "RE/HT/52",
+  "title": "GENERAL ARRANGEMENT OF SAL WOOD SUPPORT AT TANGENT LOCATIONS FOR 11 KV OVERHEAD LINES",
+  "index_title": "Single Salwood Pole Support for 11 Kv O.H. Line at Tangent Location",
+  "scale": "1:20",
+  "units": "ALL DIMENSIONS ARE IN mm.",
+  "date": "24.7.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/52 DATED 8.7.78 WITH REVISION.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._047.jpg",
+  "svg_file": "SVG/041_RE-HT-52.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "TREATED SAL WOOD POLE",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "DRG. NO. RE/HT/51",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "WOODEN CROSS ARM (TREATED)",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "DRG. NO. RE/HT/51",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "WOODEN CROSS BRACING (TREATED)",
+      "specification": "",
+      "material": "",
+      "qty": "2",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "M.S. ANGLE - TOP ADOPTER",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "F.I. STRAPS",
+      "specification": "",
+      "material": "",
+      "qty": "2 x 2",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "11 KV PIN INSULATOR WITH SPINDLE",
+      "specification": "",
+      "material": "",
+      "qty": "3",
+      "unit": "",
+      "ref_drg": "DRG. RE/HT/32, 33",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "BARBED WIRE, SIZE DESIGNATION 6 TYPE B (0.8 KG/10 M)",
+      "specification": "",
+      "material": "",
+      "qty": "0.8 KG/10 M",
+      "unit": "",
+      "ref_drg": "IS 278/1978",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "HEX NUT & BOLT 20 MM DIA, 250 MM LONG (WITH STD. WASHERS)",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "IS-1363",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "HEX NUT & BOLT 16 MM DIA, 200 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "HEX NUT & BOLT 12 MM DIA, 75 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "8",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "HEX NUT & BOLT 12 MM DIA, 100 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "2",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "12",
+      "item_name": "NUMBER PLATE (150 x 100 MM, 0.914 MM THK)",
+      "specification": "",
+      "material": "",
+      "qty": "1",
+      "unit": "",
+      "ref_drg": "DRG. RE/LF/42",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "13",
+      "item_name": "50 MM NAILS",
+      "specification": "",
+      "material": "",
+      "qty": "2",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "14",
+      "item_name": "JHAMA KHOA 50 MM SIZE",
+      "specification": "",
+      "material": "",
+      "qty": "0.29 CU.M",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "15",
+      "item_name": "FLAT ARMOUR WIRE 1.3 x 7.6 MM",
+      "specification": "",
+      "material": "",
+      "qty": "0.2 KG",
+      "unit": "",
+      "ref_drg": "DRG. RE/LF/20",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "16",
+      "item_name": "ROUND TIE WIRE 5.18 MM DIA",
+      "specification": "",
+      "material": "",
+      "qty": "0.3 KG",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [
+    {
+      "title": "A. PERMISSIBLE MAXIMUM SPAN FOR 11 KV LINES ON WOOD POLE (WIND ZONE 100 KG/M^2)",
+      "headers": [
+        "ITEM",
+        "50 SQ.MM ACSR",
+        "30 SQ.MM ACSR"
+      ],
+      "rows": [
+        [
+          "Height of pole in metre",
+          "8.0 m",
+          "8.0 m"
+        ],
+        [
+          "Factor of safety",
+          "3.0",
+          "3.0"
+        ],
+        [
+          "Conductor size ACSR (nominal Al area, sq.mm)",
+          "50",
+          "30"
+        ],
+        [
+          "Permissible maximum span (m)",
+          "118",
+          "140"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-041-1",
+      "category": "Legibility / Dimension Check",
+      "severity": "Low",
+      "summary": "Material Mark 15 reads '1.3 x 7.6 MM' flat armour wire; the size is hard to read on the scan and does not match a standard flat-section designation. Verify before procurement.",
+      "printed": "FLAT ARMOUR WIRE 1.3 x 7.6 MM, 0.2 KG",
+      "corrected": "Retained as printed; flagged for verification against DRG. RE/LF/20."
+    }
+  ],
+  "notes": [
+    "NIL.",
+    "1. AGGREGATE TO BE MIXED WITH EARTH AND RAMMED WITH WATER (JHAMA KHOA : EARTH = 60 : 40).",
+    "2. PADDING WITH JHAMA KHOA.",
+    "3. THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/52 DATED 8.7.78 WITH REVISION."
+  ]
+}

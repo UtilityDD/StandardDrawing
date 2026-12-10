@@ -1,0 +1,87 @@
+{
+  "page": 55,
+  "index_sl": "55",
+  "drg_no": "RE/PCC/11B",
+  "title": "REVISED EARTHING ARRANGEMENT FOR 8.0 M LONG P.C.C. POLE",
+  "index_title": "Revised Earthing Arrangement for 8.0 M Long P.C.C. Pole (Index misstates Details of 8.00M x 200Kg P.C.C. Pole)",
+  "scale": "N.T.S.",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "15.6.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/PCC/11B DATED 4.6.86 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._056.jpg",
+  "svg_file": "SVG/055_RE-PCC-11B.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "SECTION DIMENSIONS (AS PRINTED, mm)",
+      "headers": [
+        "ITEM",
+        "TYPE A",
+        "TYPE B"
+      ],
+      "rows": [
+        [
+          "Top section width",
+          "150",
+          "150"
+        ],
+        [
+          "Top section depth",
+          "100",
+          "100"
+        ],
+        [
+          "Section at G.L. (width x depth)",
+          "256 x 100",
+          "256 x 130"
+        ],
+        [
+          "Bottom section width x depth",
+          "280 x 100",
+          "280 x 100"
+        ],
+        [
+          "Earthing wire (both types)",
+          "6 SWG G.I. WIRE",
+          "6 SWG G.I. WIRE"
+        ],
+        [
+          "Overall pole length",
+          "8000",
+          "8000"
+        ],
+        [
+          "Buried length below G.L.",
+          "1500",
+          "1500"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-055-1",
+      "category": "Pretension Ratio Check",
+      "severity": "Low",
+      "summary": "Note 6 gives pretension 1758 kg for 4 mm HT wire (about 80 % of UTS at 175 kg/mm^2 = 2199 kg) but 2435 kg for 5 mm HT wire (about 71 % of UTS = 3436 kg). The two pretension values are not on the same basis; verify the 5 mm figure.",
+      "printed": "4 mm = 1758 kg; 5 mm = 2435 kg",
+      "corrected": "Retained as printed; verify against IS 1343 pretension practice."
+    }
+  ],
+  "notes": [
+    "1. WORKING LOAD 200 KG ACTING AT 600 MM BELOW THE TOP OF THE POLE.",
+    "2. MINIMUM FACTOR OF SAFETY = 2.5.",
+    "3. DEPTH OF PLANTING BELOW G.L. = 1500 MM.",
+    "4. QUALITY OF CONCRETE: 6000 P.S.I. CUBE CRUSHING STRENGTH ON 150 MM CUBE AT 28 DAYS (ZM 423 DAYS).",
+    "5. HT WIRE USED: 15 NOS. 4 MM DIA HAVING A MIN. U.T.S. OF 175 KG/MM^2 AS PER IS 1343-1980.",
+    "6. PRETENSION TO BE APPLIED: 4 MM DIA HT WIRE = 1758 KG; PRETENSION APPLIED 5 MM DIA HT WIRE = 2435 KG.",
+    "7. 3/4\" (20 MM) THICK CAPPING WITH 1:2 CEMENT MORTAR TO BE PROVIDED AT THE END OF THE POLE.",
+    "8. 6 MM M.S. ROUNDS OR 4 MM DIA HT WIRE STIRRUPS ARE TO BE PLACED @ 150 MM C/C FOR THE DISTANCES OF 600 MM FROM THE TOP & FROM THE BOTTOM; IN REMAINING CENTRAL POSITION ANOTHER 4 NOS. STIRRUPS SHALL BE PLACED EQUALLY SPACED.",
+    "9. THIS DRG. REPRODUCED FROM DRG. NO. RE/PCC/11B DATED 4.6.86 WITH REVISIONS.",
+    "1. TYPE 'A' IS FOR MANUFACTURING THE PCC POLES WITH 5 MM DIA HT WIRES.",
+    "2. TYPE 'B' IS FOR MANUFACTURING THE PCC POLES WITH 4 MM DIA HT WIRES.",
+    "3. EITHER OF THE TWO TYPES 'A' OR 'B' CAN BE EMPLOYED.",
+    "ALL DIMENSIONS ARE IN MM."
+  ]
+}

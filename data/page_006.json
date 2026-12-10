@@ -1,0 +1,99 @@
+{
+  "page": 6,
+  "index_sl": "6",
+  "drg_no": "RE/LF/17",
+  "title": "GENERAL ARRANGEMENT OF SAFETY DEVICE FOR MEDIUM VOLTAGE DISTRIBUTION LINE",
+  "index_title": "Safety Device for M & LV Line",
+  "scale": "N.T.S.",
+  "units": "cm (porcelain tube in mm)",
+  "date": "10-6-90",
+  "reproduced_from": "RE/LF/17 DATED 1.7.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._025.jpg",
+  "svg_file": "SVG/006_RE-LF-17.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "Safety Guard Wire",
+      "specification": "8 SWG G.I. wire formed into loop (22.5x20 cm per phase horizontal, or 5 cm x 82.5 cm vertical)",
+      "material": "Galvanised Iron (8 SWG)",
+      "qty": "1",
+      "unit": "Assy.",
+      "ref_drg": "RE/LF/17",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "Porcelain Insulating Tube",
+      "specification": "O.D. 20 mm, I.D. 13 mm, 15 cm long",
+      "material": "Glazed Porcelain",
+      "qty": "3 (Horiz) / 6 (Vert)",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/17",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "Binding Wire",
+      "specification": "22 SWG G.I. wire (15 cm close-wound turns on neutral conductor & loop joints)",
+      "material": "Galvanised Iron (22 SWG)",
+      "qty": "As reqd.",
+      "unit": "Lot",
+      "ref_drg": "RE/LF/17",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Neutral Reel / Shackle Insulator",
+      "specification": "L.T. Reel Insulator (printed 'C1. REEL') for Neutral conductor support",
+      "material": "Porcelain & G.I./C.I.",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/17",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-006-1",
+      "category": "Dimension Conflict",
+      "severity": "High",
+      "summary": "In Horizontal Configuration, gap between adjacent guard frames is labeled '15' cm at top (22.5 + 15 = 37.5 cm phase pitch) but '10' cm at bottom (22.5 + 10 = 32.5 cm != 37.5 cm).",
+      "printed": "Top gap = 15 cm; Bottom gap = 10 cm",
+      "corrected": "15 cm gap (22.5 + 15 = 37.5 cm pitch).",
+      "action_in_svg": "Modeled 37.5 cm phase pitch with 22.5 cm frame and 15 cm gap; flagged conflicting 10 cm."
+    },
+    {
+      "id": "INC-006-2",
+      "category": "Dimension / Pitch Conflict",
+      "severity": "High",
+      "summary": "Horizontal detail labels gap from right edge of 3rd phase frame to Neutral as '15' cm (yielding 11.25 + 15 = 26.25 cm pitch), conflicting with uniform 37.5 cm pitch shown in G.A. view.",
+      "printed": "Right end to Neutral = 15 cm (26.25 cm c/c)",
+      "corrected": "26.25 cm clear gap (37.5 - 11.25 = 26.25 cm) for 37.5 cm c/c pitch.",
+      "action_in_svg": "Drawn to uniform 37.5 cm c/c spacing and flagged 26.25 cm clear gap."
+    },
+    {
+      "id": "INC-006-3",
+      "category": "Legibility / Wire Gauge",
+      "severity": "Medium",
+      "summary": "Vertical guard wire detail callout appears as '3 SWG G.I. WIRE' due to smudged '8', whereas Horizontal Configuration clearly specifies '8 SWG G.I. WIRE' (standard guard wire).",
+      "printed": "3 SWG G.I. WIRE (Vertical Detail)",
+      "corrected": "8 SWG G.I. WIRE (4.06 mm dia).",
+      "action_in_svg": "Standardized guard wire callout to 8 SWG G.I. WIRE across all views."
+    },
+    {
+      "id": "INC-006-4",
+      "category": "Title vs Index & Label Typo",
+      "severity": "Low",
+      "summary": "Index Sl. 6 lists 'Safety Device for M & LV Line' while Title Block omits L.V. ('MEDIUM VOLTAGE DISTRIBUTION LINE'). Perspective view prints 'C1. REEL' instead of 'C.I. REEL' / Reel Insulator.",
+      "printed": "M & LV (Index) vs MEDIUM VOLTAGE (Sheet); C1. REEL",
+      "corrected": "MEDIUM & LOW VOLTAGE; REEL INSULATOR (C.I. REEL).",
+      "action_in_svg": "Noted M & LV applicability and clarified Reel Insulator label."
+    }
+  ],
+  "notes": [
+    "The turns of binding shall be as close as possible.",
+    "Safety devices shown are for Multiple Earthed Neutral system.",
+    "Reproduced from Drg. No. RE/LF/17 dated 1.7.72 with revisions."
+  ]
+}

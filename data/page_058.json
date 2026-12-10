@@ -1,0 +1,87 @@
+{
+  "page": 58,
+  "index_sl": "58",
+  "drg_no": "RE/PCC/27",
+  "title": "DETAILS OF 9 MTR. x 400 KG SOLID P.C.C. POLE",
+  "index_title": "Details of 9.00 M x 400 Kg Solid P.C.C. Pole",
+  "scale": "AS STATED",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "(ILLEGIBLE ON SCAN)",
+  "reproduced_from": "",
+  "source_jpg": "JPEG/Microsoft Word - drawing_2_005.jpg",
+  "svg_file": "SVG/058_RE-PCC-27.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "DIMENSIONS CALLED OUT (mm)",
+      "headers": [
+        "ITEM",
+        "DIMENSION (mm)"
+      ],
+      "rows": [
+        [
+          "Overall pole length",
+          "9000"
+        ],
+        [
+          "Length above ground line (G.L. to top)",
+          "7500"
+        ],
+        [
+          "Buried length below G.L.",
+          "1500"
+        ],
+        [
+          "Stirrup zone at each end",
+          "600"
+        ],
+        [
+          "Stirrup spacing in end zones",
+          "150 c/c"
+        ],
+        [
+          "Bottom section (width x depth)",
+          "410 x 400"
+        ],
+        [
+          "Top section (width x depth)",
+          "250 x 400"
+        ],
+        [
+          "Capping thickness at end",
+          "20"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-058-1",
+      "category": "Title Block Legibility",
+      "severity": "Low",
+      "summary": "The date in the title block is illegible on the scan; no date is transcribed.",
+      "printed": "DATE: (illegible)",
+      "corrected": "Left blank; confirm the drawing date from the original."
+    },
+    {
+      "id": "INC-058-2",
+      "category": "Design Basis Note",
+      "severity": "Low",
+      "summary": "This 9 m pole uses FoS 2.0 (note 2) whereas the 8 m P.C.C. pole sheets (RE/PCC/11B, RE/PCC/15) use FoS 2.5. Different pole classes may justify this, but the basis should be confirmed.",
+      "printed": "FACTOR OF SAFETY = 2.0 AS ADOPTED BY R.E.C.",
+      "corrected": "Retained as printed; confirm design basis."
+    }
+  ],
+  "notes": [
+    "1. WORKING LOAD 400 KG ACTING AT 600 MM BELOW THE TOP OF THE POLE.",
+    "2. FACTOR OF SAFETY = 2.0 AS ADOPTED BY R.E.C.",
+    "3. DEPTH OF PLANTING BELOW G.L. = 1500 MM.",
+    "4. HT WIRE USED: 20 NOS. 4 MM DIA HAVING A MINIMUM U.T.S. OF 175 KG/MM^2 AS PER IS 1343-1980.",
+    "5. PRETENSION TO BE APPLIED: 4 MM DIA HT WIRE = 1758 KG.",
+    "6. 20 MM THICK CAPPING WITH 1:2 CEMENT MORTAR & 5 COAT BLACK JAPAN BITUMEN PAINT TO BE PROVIDED AT THE END OF THE POLE.",
+    "7. 6 MM M.S. ROUND OR 4 MM DIA HT WIRE STIRRUPS ARE TO BE PLACED @ 150 MM C/C FOR THE DISTANCES OF 600 MM FROM THE TOP AND BOTTOM; IN REMAINING CENTRAL POSITION ANOTHER 6 NOS. STIRRUPS SHALL BE PLACED EQUALLY SPACED. TOTAL STIRRUPS = 16 NOS.",
+    "8. GRADE OF CONCRETE = M 425.",
+    "9. ALL DIMENSIONS ARE IN MM."
+  ]
+}

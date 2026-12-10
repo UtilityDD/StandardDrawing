@@ -1,0 +1,170 @@
+{
+  "page": 35,
+  "index_sl": "35",
+  "drg_no": "RE/HT/47",
+  "title": "GENERAL ARRANGEMENT OF SALWOOD D.P. SUPPORTS AT INTERMEDIATE CORNER LOCATIONS FOR 33 KV. OVERHEAD LINE",
+  "index_title": "Salwood D.P. Support for 33 Kv O.H. Line at Intermediate Corner Location",
+  "scale": "N.T.S. (Detail X 1:10, Stay Clamp 1:5)",
+  "units": "mm",
+  "date": "13.10.90",
+  "reproduced_from": "RE/HT/47 DT. 10.10.75 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._042.jpg",
+  "svg_file": "SVG/035_RE-HT-47.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "M.S. Channel Cross-Arm",
+      "specification": "100 x 50 mm, 2890 mm long",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "M.S. Angle Iron (Horizontal Bracing)",
+      "specification": "65 x 65 x 6 mm, 2180 mm long",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "M.S. Angle Iron (Diagonal X-Bracing)",
+      "specification": "65 x 65 x 6 mm, 3200 mm long",
+      "material": "Mild Steel",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "Stay Clamps",
+      "specification": "75 x 8 mm M.S. flat clamp (18 phi holes)",
+      "material": "Mild Steel",
+      "qty": "5 (for 5 stays; 6 if 6 stays)",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "Tie Piece for D.P. X-Arm",
+      "specification": "75 x 8 mm M.S. flat, 240 mm long, 26 phi pin hole + two 18x25 slots",
+      "material": "Mild Steel",
+      "qty": "6",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "Barbed Wire",
+      "specification": "Type-B IS 278/1978 Size 6",
+      "material": "Galvanised Steel",
+      "qty": "As reqd. (qty blank)",
+      "unit": "m",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "Hexagonal Bolts & Nuts with Std. Washers",
+      "specification": "20 mm dia, 200 mm long (channel clamping)",
+      "material": "Mild Steel / Galvd",
+      "qty": "4",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "Hexagonal Bolts & Nuts with Std. Washers",
+      "specification": "16 mm dia, 250 mm long (bracing clamping)",
+      "material": "Mild Steel / Galvd",
+      "qty": "8",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "Hexagonal Bolt & Nut with Std. Washers",
+      "specification": "16 mm dia, 50 mm long (X-brace intersection)",
+      "material": "Mild Steel / Galvd",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "Hexagonal Bolts & Nuts with Std. Washers",
+      "specification": "16 mm dia, 70 mm long (stay clamps)",
+      "material": "Mild Steel / Galvd",
+      "qty": "10 (for 5 stays; 12 if 6 stays)",
+      "unit": "Nos.",
+      "ref_drg": "RE/HT/47",
+      "bom_source": "Explicit Table B"
+    },
+    {
+      "mark_no": "11",
+      "item_name": "Earthing Set",
+      "specification": "With 4 mm G.I. wire (flagged vs 5 mm on RE/HT/46)",
+      "material": "Galvanised Iron",
+      "qty": "2",
+      "unit": "Nos.",
+      "ref_drg": "RE/LF/31",
+      "bom_source": "Explicit Table B"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-035-1",
+      "category": "Geometry / Dimension Error",
+      "severity": "High",
+      "summary": "Detail at 'X' dimensions 300 mm between wooden pins (25+300+25 = 350 mm), which is ~2x the Salwood pole diameter (~140-160 mm at 1.2 m from top) and conflicts with 180 mm channel spacing in Plan View.",
+      "printed": "Detail at 'X': 25 + 300 + 25 mm",
+      "corrected": "Highlighted 300 mm as erroneous in Detail at 'X' (actual pole dia ~145 mm; channel gap ~180 mm).",
+      "action_in_svg": "Flagged 300 mm dimension in Detail at 'X' in amber."
+    },
+    {
+      "id": "INC-035-2",
+      "category": "BOM Omission / Count",
+      "severity": "High",
+      "summary": "BOM lists Mark 5 Tie Piece (6 nos., 18x25 slots) but omits the vertical clamping bolts (16 mm dia); Mark 4 (5 nos.) & Mark 10 (10 nos.) cover only 5 stays (<=45 deg), whereas Table A.4 requires 6 stays for 50 sq.mm at 45-60 deg; Mark 6 qty blank.",
+      "printed": "Tie piece bolts omitted; Stay clamps fixed at 5 nos.; Mark 6 qty blank",
+      "corrected": "Flagged missing Tie Piece bolts and 5 vs 6 stay clamp scaling in BOM & Flag Box.",
+      "action_in_svg": "Annotated BOM rows Marks 4, 5, 6, 10 with audit flags."
+    },
+    {
+      "id": "INC-035-3",
+      "category": "Cross-Sheet Earthing Mismatch",
+      "severity": "Medium",
+      "summary": "Note 2 references RE/HT/46 for earthing details (which specifies 5 mm G.I. earth wire), whereas BOM Mark 11 specifies 4 mm G.I. wire.",
+      "printed": "BOM Mark 11: 4 mm G.I. wire; RE/HT/46: 5 mm G.I. earth wire",
+      "corrected": "Retained 4 mm in BOM and flagged conflict with 5 mm on RE/HT/46.",
+      "action_in_svg": "Highlighted 4 mm in BOM Mark 11."
+    },
+    {
+      "id": "INC-035-4",
+      "category": "Annotation / Typo",
+      "severity": "Low",
+      "summary": "Stay Clamp detail prints '16 phi BOLT TO LONG' missing '70 MM' length (BOM Mark 10); Clause A.1 prints '7/400 mm' (7/4.00 mm); Clause A.2 'Dreaking' (Breaking); Note 2 'metalic' (metallic).",
+      "printed": "16 phi BOLT TO LONG; 7/400 mm; Dreaking; metalic",
+      "corrected": "16 phi BOLT 70 MM LONG; 7/4.00 mm; Breaking; metallic",
+      "action_in_svg": "Corrected bolt callout & text in SVG."
+    }
+  ],
+  "notes": [
+    "1. For details of stay foundation refer to Drg. No. RE/HT/46.",
+    "2. All metallic parts & stays should be earthed (RE/HT/46).",
+    "3. Use stoutest poles for corner support.",
+    "4. Reproduced from Drg. No. RE/HT/47 dt. 10.10.75 with revisions."
+  ]
+}

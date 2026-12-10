@@ -1,0 +1,225 @@
+{
+  "page": 38,
+  "index_sl": "38",
+  "drg_no": "RE/HT/50",
+  "title": "BRITISH STANDARD FLAT BOTTOM RAILWAY RAILS",
+  "index_title": "British Standard Flat Bottom Railway Rail",
+  "scale": "AS STATED",
+  "units": "",
+  "date": "24.8.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/50 DATED 25.2.82 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._044.jpg",
+  "svg_file": "SVG/038_RE-HT-50.svg",
+  "bom_type": "None",
+  "bom_items": [],
+  "data_tables": [
+    {
+      "title": "PROPERTIES",
+      "headers": [
+        "PROPERTY",
+        "UNIT",
+        "50 R",
+        "60 R",
+        "75 R",
+        "90 R"
+      ],
+      "rows": [
+        [
+          "Weight per metre",
+          "kg",
+          "24.80",
+          "29.76",
+          "37.13",
+          "44.61"
+        ],
+        [
+          "Area of section",
+          "cm^2",
+          "31.66",
+          "38.00",
+          "47.37",
+          "58.95"
+        ],
+        [
+          "Moment of inertia - horizontal axis",
+          "cm^4",
+          "476.17",
+          "676.79",
+          "1055.56",
+          "1600.00"
+        ],
+        [
+          "Moment of inertia - vertical axis",
+          "cm^4",
+          "106.97",
+          "145.68",
+          "230.18",
+          "320.91"
+        ],
+        [
+          "Section modulus (horiz.) - for compression",
+          "cm^3",
+          "88.98",
+          "115.36",
+          "159.28",
+          "213.85"
+        ],
+        [
+          "Section modulus (horiz.) - for tension",
+          "cm^3",
+          "93.08",
+          "121.92",
+          "169.44",
+          "235.65"
+        ],
+        [
+          "Max. distance from neutral horiz. axis - compression side",
+          "mm",
+          "53.59",
+          "58.67",
+          "66.29",
+          "74.93"
+        ],
+        [
+          "Max. distance from neutral horiz. axis - tension side",
+          "mm",
+          "51.18",
+          "55.63",
+          "62.30",
+          "67.95"
+        ]
+      ]
+    },
+    {
+      "title": "DIMENSIONS (KEY TO TABLE: A-N, SEE SCAN)",
+      "headers": [
+        "DIM.",
+        "UNIT",
+        "50 R",
+        "60 R",
+        "75 R",
+        "90 R"
+      ],
+      "rows": [
+        [
+          "A",
+          "mm",
+          "104.78",
+          "114.30",
+          "128.59",
+          "142.88"
+        ],
+        [
+          "B",
+          "mm",
+          "100.01",
+          "109.54",
+          "122.24",
+          "136.53"
+        ],
+        [
+          "C",
+          "mm",
+          "52.39",
+          "57.15",
+          "61.91",
+          "66.68"
+        ],
+        [
+          "D",
+          "mm",
+          "9.92",
+          "11.11",
+          "13.10",
+          "13.89"
+        ],
+        [
+          "E",
+          "mm",
+          "32.94",
+          "35.72",
+          "39.69",
+          "43.66"
+        ],
+        [
+          "F",
+          "mm",
+          "15.08",
+          "16.67",
+          "18.65",
+          "20.64"
+        ],
+        [
+          "G",
+          "mm",
+          "43.66",
+          "47.63",
+          "53.98",
+          "59.93"
+        ],
+        [
+          "H",
+          "mm",
+          "3.97",
+          "3.97",
+          "4.76",
+          "4.76"
+        ],
+        [
+          "J",
+          "mm",
+          "9.53",
+          "9.53",
+          "11.11",
+          "12.70"
+        ],
+        [
+          "K",
+          "mm",
+          "5.56",
+          "5.56",
+          "6.35",
+          "9.53"
+        ],
+        [
+          "L",
+          "mm",
+          "8.73",
+          "8.73",
+          "9.53",
+          "9.53"
+        ],
+        [
+          "M",
+          "mm",
+          "228.60",
+          "228.60",
+          "304.80",
+          "381.00"
+        ],
+        [
+          "N",
+          "mm",
+          "24.21",
+          "26.20",
+          "29.37",
+          "32.55"
+        ]
+      ]
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-038-1",
+      "category": "Weight / Area Consistency",
+      "severity": "Medium",
+      "summary": "For 90R, area 58.95 cm^2 x 7.85 g/cm^3 gives about 46.3 kg/m, but the printed weight is 44.61 kg/m (about 3.7 % lower). The 50R, 60R and 75R rows agree within about 0.3 %. Either the area or the weight is misprinted for 90R.",
+      "printed": "90R: area 58.95 cm^2; weight 44.61 kg/m",
+      "corrected": "Retained as printed; verify against the Ministry of Railways source (note 2)."
+    }
+  ],
+  "notes": [
+    "1. THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/50 DATE 25.2.82 WITH REVISIONS.",
+    "2. DRAWING TRACED FROM MINISTRY OF RAILWAYS, LUCKNOW-226011."
+  ]
+}

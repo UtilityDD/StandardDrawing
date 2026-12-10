@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1131" width="1600" height="1131">
+
+  <defs>
+    <style>
+      .outline { stroke: #0f172a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-bold { stroke: #0f172a; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #334155; stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+      .hidden { stroke: #475569; stroke-width: 0.95; stroke-dasharray: 5,3.5; fill: none; }
+      .center { stroke: #2563eb; stroke-width: 0.85; stroke-dasharray: 14,4,3,4; fill: none; }
+      .dim-line { stroke: #0f172a; stroke-width: 0.95; fill: none; }
+      .dim-flag { stroke: #b45309; stroke-width: 1.15; fill: none; }
+      .ext-line { stroke: #64748b; stroke-width: 0.7; fill: none; }
+      .dim-text { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+      .dim-text-flag { paint-order: stroke; stroke: #fffbeb; stroke-width: 4px; stroke-linejoin: round; fill: #b45309; }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-flag-end" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-flag-start" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <marker id="leader-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#0f172a"/>
+    </marker>
+    <marker id="leader-flag-arrow" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="8" markerHeight="5" orient="auto">
+      <path d="M10,0 L0,3 L10,6 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-concrete" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#64748b"/>
+      <circle cx="12" cy="11" r="0.9" fill="#64748b"/>
+      <polygon points="8,3 11,7 6,7" fill="none" stroke="#64748b" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch-ballast" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="none" stroke="#64748b" stroke-width="0.7"/>
+      <circle cx="10" cy="10" r="1.2" fill="#94a3b8"/>
+      <circle cx="11" cy="3" r="0.7" fill="#64748b"/>
+    </pattern>
+    <pattern id="hatch-wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0,4 Q6,2 12,4 M0,9 Q6,11 12,9" fill="none" stroke="#94a3b8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1131" fill="#ffffff"/>
+  <text x="1572" y="20" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">PAGE 73</text>
+  <rect x="28" y="28" width="1544" height="1075" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="36" y="36" width="1528" height="1059" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <line x1="800.0" y1="28" x2="800.0" y2="36" stroke="#0f172a" stroke-width="1"/>
+  <line x1="800.0" y1="1095" x2="800.0" y2="1103" stroke="#0f172a" stroke-width="1"/>
+  <line x1="28" y1="565.5" x2="36" y2="565.5" stroke="#0f172a" stroke-width="1"/>
+  <line x1="1564" y1="565.5" x2="1572" y2="565.5" stroke="#0f172a" stroke-width="1"/>
+  <text x="60" y="68" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">DISTRIBUTION BOARD ASSEMBLY (AS CALLED OUT)</text>
+  <rect x="60" y="74" width="730" height="17" class="outline" fill="#f1f5f9"/>
+  <text x="129.89" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">VIEW</text>
+  <line x1="199.79" y1="74" x2="199.79" y2="91" class="thin"/>
+  <text x="370.64" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">COMPONENT</text>
+  <line x1="541.49" y1="74" x2="541.49" y2="91" class="thin"/>
+  <text x="665.74" y="84.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a">DIMENSIONS (mm)</text>
+  <rect x="60" y="91" width="730" height="28.8" class="thin" fill="#ffffff"/>
+  <text x="64" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">1</text>
+  <line x1="199.79" y1="91" x2="199.79" y2="119.8" class="thin"/>
+  <text x="203.79" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Distribution board at service tee-off pole</text>
+  <line x1="541.49" y1="91" x2="541.49" y2="119.8" class="thin"/>
+  <text x="545.49" y="101.4" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Width 225; height 100; depth 25 (board); 150</text>
+  <text x="545.49" y="113.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">(side); 20 edges; roofing-bolt hole</text>
+  <rect x="60" y="119.8" width="730" height="28.8" class="thin" fill="#f8fafc"/>
+  <text x="64" y="130.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">2</text>
+  <line x1="199.79" y1="119.8" x2="199.79" y2="148.6" class="thin"/>
+  <text x="203.79" y="130.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Cut-outs on distribution board</text>
+  <line x1="541.49" y1="119.8" x2="541.49" y2="148.6" class="thin"/>
+  <text x="545.49" y="130.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Width 225; 3 cut-out positions; 100 height; 25</text>
+  <text x="545.49" y="142" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">depth</text>
+  <rect x="60" y="148.6" width="730" height="28.8" class="thin" fill="#ffffff"/>
+  <text x="64" y="159" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">3</text>
+  <line x1="199.79" y1="148.6" x2="199.79" y2="177.4" class="thin"/>
+  <text x="203.79" y="159" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Hood for distribution board</text>
+  <line x1="541.49" y1="148.6" x2="541.49" y2="177.4" class="thin"/>
+  <text x="545.49" y="159" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Width 225; 75 / 75 offsets; 25 depth; 50 / 75</text>
+  <text x="545.49" y="170.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">side; wood-screw hole</text>
+  <rect x="60" y="177.4" width="730" height="17" class="thin" fill="#f8fafc"/>
+  <text x="64" y="187.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">4</text>
+  <line x1="199.79" y1="177.4" x2="199.79" y2="194.4" class="thin"/>
+  <text x="203.79" y="187.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Complete assembly - distribution board, cut-out and hood</text>
+  <line x1="541.49" y1="177.4" x2="541.49" y2="194.4" class="thin"/>
+  <text x="545.49" y="187.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Board 225 x 150; 3 cut-outs; 20 edges; 25 offset</text>
+  <rect x="60" y="194.4" width="730" height="28.8" class="thin" fill="#ffffff"/>
+  <text x="64" y="204.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">5a</text>
+  <line x1="199.79" y1="194.4" x2="199.79" y2="223.2" class="thin"/>
+  <text x="203.79" y="204.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Clamping arrangement - to suit wood pole</text>
+  <line x1="541.49" y1="194.4" x2="541.49" y2="223.2" class="thin"/>
+  <text x="545.49" y="204.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Clamp to suit pole size at fixing point; 225 base;</text>
+  <text x="545.49" y="216.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">25 / 20 offsets</text>
+  <rect x="60" y="223.2" width="730" height="17" class="thin" fill="#f8fafc"/>
+  <text x="64" y="233.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">5b</text>
+  <line x1="199.79" y1="223.2" x2="199.79" y2="240.2" class="thin"/>
+  <text x="203.79" y="233.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">Clamping arrangement - to suit concrete pole</text>
+  <line x1="541.49" y1="223.2" x2="541.49" y2="240.2" class="thin"/>
+  <text x="545.49" y="233.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#0f172a">225 base; 25 / 20 offsets</text>
+  <rect x="60" y="74" width="730" height="166.2" class="outline" fill="none"/>
+  <text x="830" y="70" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-decoration="underline">NOTE:</text>
+  <text x="830" y="86" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#1e293b">THIS DRG. REPRODUCED FROM DRG. NO. RE/SC/21 SHEET NO. 7 OF 8 DATED 11.8.76 WITH REVISIONS.</text>
+  <text x="830" y="101.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#1e293b">ALL DIMENSIONS ARE IN MM.</text>
+  <text x="1560" y="912" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-decoration="underline">ALL DIMENSIONS ARE IN MM.</text>
+  <text x="1122" y="1083" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#334155">NOTE: THIS DRG. REPRODUCED FROM DRG. NO. RE/SC/21 SHEET NO. 7 OF 8 DATED 11.8.76 WITH REVISIONS.</text>
+  <rect x="1134" y="920" width="430" height="175" class="outline-bold" fill="#ffffff"/>
+  <line x1="1134" y1="954" x2="1564" y2="954" class="outline"/>
+  <text x="1349" y="934" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">M/S. NORTH EASTERN CABLES &amp; CONDUCTORS PVT. LTD., A.T.</text>
+  <text x="1349" y="947" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">ROAD, JORHAT (ASSAM)</text>
+  <line x1="1134" y1="974" x2="1564" y2="974" class="outline"/>
+  <text x="1349" y="968" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">WBSEB / WBSEDCL — R.E. (HQ)</text>
+  <line x1="1134" y1="1036" x2="1564" y2="1036" class="outline"/>
+  <text x="1349" y="996" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">DETAILS OF DISTRIBUTION BOARD AT SERVICE TEE-</text>
+  <text x="1349" y="1011" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">OFF POLE (SHEET 7 OF 8)</text>
+  <line x1="1392" y1="1036" x2="1392" y2="1095" class="outline"/>
+  <line x1="1134" y1="1050.75" x2="1392" y2="1050.75" class="thin"/>
+  <line x1="1134" y1="1065.5" x2="1392" y2="1065.5" class="thin"/>
+  <line x1="1134" y1="1080.25" x2="1392" y2="1080.25" class="thin"/>
+  <text x="1140" y="1047" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">DRAWN BY : -</text>
+  <text x="1140" y="1061.75" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">CHECKED BY : -</text>
+  <text x="1140" y="1076.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#0f172a">APPROVED BY : DE (TECH)</text>
+  <text x="1140" y="1091.25" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a">SCALE : N.T.S.</text>
+  <line x1="1392" y1="1074.35" x2="1564" y2="1074.35" class="outline"/>
+  <text x="1478" y="1049" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">DRG. NO.</text>
+  <text x="1478" y="1066" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">RE/SC/21 (SH 7/8)</text>
+  <text x="1398" y="1088.35" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0f172a">DATE : 10.7.90</text>
+</svg>

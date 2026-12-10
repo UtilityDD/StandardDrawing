@@ -1,0 +1,69 @@
+{
+  "page": 11,
+  "index_sl": "11",
+  "drg_no": "RE/LF/22",
+  "title": "PARALLEL GROOVE CLAMPS FOR ALUMINIUM TO ALUMINIUM CONNECTIONS.",
+  "index_title": "P.G. Clamp",
+  "scale": "N.T.S.",
+  "units": "inch / lb",
+  "date": "25.7.90.",
+  "reproduced_from": "RE/LF/22 DT. 4.8.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._009.jpg",
+  "svg_file": "SVG/011_RE-LF-22.svg",
+  "bom_type": "Spec/Reference",
+  "bom_items": [
+    {
+      "mark_no": "A-80",
+      "item_name": "Parallel Groove Clamp (Alcan Cat. A-80)",
+      "specification": "Max cond. dia 0.398\"; A=3.125\", B=1.875\", C=0.875\", D=0.500\", E=1.750\", 2 bolts, Wt: 0.33 lb Al / 0.38 lb Steel",
+      "material": "Aluminium Alloy Body, Steel Bolts",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/22",
+      "bom_source": "Spec/Reference Table"
+    },
+    {
+      "mark_no": "A-81",
+      "item_name": "Parallel Groove Clamp (Alcan Cat. A-81)",
+      "specification": "Max cond. dia 0.569\"; A=3.750\", B=2.250\", C=1.187\", D=0.500\", E=2.000\", 2 bolts, Wt: 0.56 lb Al / 0.40 lb Steel",
+      "material": "Aluminium Alloy Body, Steel Bolts",
+      "qty": "1",
+      "unit": "No.",
+      "ref_drg": "RE/LF/22",
+      "bom_source": "Spec/Reference Table"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-011-1",
+      "category": "Drawing vs Table Bolt Count",
+      "severity": "High",
+      "summary": "Elevation view draws a 3-bolt Parallel Groove Clamp, whereas the specification table lists 'NO. OF BOLTS = 2' for both Cat. No. A-80 and A-81.",
+      "printed": "3 bolts drawn in elevation; Table = 2 bolts",
+      "corrected": "2-bolt P.G. clamp matching A-80 & A-81 table specification.",
+      "action_in_svg": "Redrawn clamp elevation with 2 bolts matching table and flagged."
+    },
+    {
+      "id": "INC-011-2",
+      "category": "Clashing Notes (Al-Al vs Cu-Al)",
+      "severity": "Medium",
+      "summary": "Title specifies 'ALUMINIUM TO ALUMINIUM CONNECTIONS', yet Note (4) references 'tinned groove for a copper conductor' and Note (6) warns 'Do not abrade tinned grooves' (copied from bimetallic clamp spec).",
+      "printed": "Title: Al-to-Al; Notes 4 & 6: tinned groove for copper conductor",
+      "corrected": "Notes 4 & 6 apply only if bimetallic Al-Cu variant is supplied.",
+      "action_in_svg": "Retained verbatim notes with audit flag noting Al-Al vs Cu-Al contradiction."
+    },
+    {
+      "id": "INC-011-3",
+      "category": "Legibility / Spelling Typos",
+      "severity": "Low",
+      "summary": "Row A-80 'A = 3.125' and 'B = 1.875' have clipped/smudged digits; Note (5) cites unprinted 'A-50 to A-53' series; Note (6) prints 'efficent' (efficient) and 'Barbetia grease'.",
+      "printed": "efficent; Barbetia grease; A-50 to A-53 (unlisted)",
+      "corrected": "efficient; verified A-80 dims (3.125\", 1.875\", 0.875\", 0.500\", 1.750\").",
+      "action_in_svg": "Corrected 'efficient' spelling and verified decimal table digits."
+    }
+  ],
+  "notes": [
+    "Clamps are made of strong aluminium alloy.",
+    "Reproduced from Drg. No. RE/LF/22 dt. 4.8.72 with revisions."
+  ]
+}

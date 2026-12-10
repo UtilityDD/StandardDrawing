@@ -1,0 +1,154 @@
+{
+  "page": 49,
+  "index_sl": "49",
+  "drg_no": "RE/HT/59",
+  "title": "PROTECTIVE GUARDING ACROSS THE SMALL ROADS FOR 11 KV O.H. LINE",
+  "index_title": "Cradle Guard on 11 Kv Line",
+  "scale": "1:10",
+  "units": "ALL DIMENSIONS ARE IN MM.",
+  "date": "9.8.90",
+  "reproduced_from": "THIS DRG. REPRODUCED FROM DRG. NO. RE/HT/59 DT. 25.8.78 WITH REVISIONS.",
+  "source_jpg": "JPEG/Microsoft Word - drawing._054.jpg",
+  "svg_file": "SVG/049_RE-HT-59.svg",
+  "bom_type": "Explicit",
+  "bom_items": [
+    {
+      "mark_no": "1",
+      "item_name": "CROSS ARM L 65 x 65 x 6 MM, 1560 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "AS SHOWN",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "2",
+      "item_name": "TIE PIECE M.S. FLAT 65 x 8 MM, 534 MM LONG",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-do-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "3",
+      "item_name": "GUARD WIRE, 5 MM G.I. WIRE",
+      "specification": "",
+      "material": "",
+      "qty": "AS REQD.",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "4",
+      "item_name": "CROSS LACING 4 MM G.I. WIRE, 2 M LONG",
+      "specification": "",
+      "material": "",
+      "qty": "-do-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "5",
+      "item_name": "DOUBLE ENDED EYE BOLT, 20 DIA",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "RE/LF/6, FIG-2",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "6",
+      "item_name": "STAY SET AND STAY WIRE (Y-TYPE) 7/3.5 MM",
+      "specification": "",
+      "material": "",
+      "qty": "2 SETS",
+      "unit": "",
+      "ref_drg": "RE/LF/3",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "7",
+      "item_name": "G.I. THIMBLE, 20 MM",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "-",
+      "item_name": "M.S. HEX NUTS & BOLTS WITH STD WASHERS:",
+      "specification": "",
+      "material": "Mild Steel",
+      "qty": "-",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "8",
+      "item_name": "20 MM DIA, 200 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "9",
+      "item_name": "16 MM DIA, 200 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "2 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    },
+    {
+      "mark_no": "10",
+      "item_name": "12 MM DIA, 50 MM LONG",
+      "specification": "",
+      "material": "",
+      "qty": "4 NOS",
+      "unit": "",
+      "ref_drg": "-",
+      "bom_source": "Explicit (transcribed table)"
+    }
+  ],
+  "data_tables": [],
+  "inconsistencies": [
+    {
+      "id": "INC-049-1",
+      "category": "Cross-Reference Legibility",
+      "severity": "Low",
+      "summary": "Note 4 cites a drawing number for 'items not mentioned' that is partly illegible on the scan; the cross-reference cannot be confirmed.",
+      "printed": "ITEMS NOT MENTIONED ... AS PER DRG. NO. [illegible]",
+      "corrected": "Retained as printed; verify the reference."
+    },
+    {
+      "id": "INC-049-2",
+      "category": "BOM Omission",
+      "severity": "Low",
+      "summary": "Guard wire (Mark 3) and cross lacing (Mark 4) have quantities given only as 'as reqd' / '-do-'; actual quantities per crossing are not stated.",
+      "printed": "Mark 3: AS REQD.; Mark 4: -DO-",
+      "corrected": "Retained as printed; quantities to be fixed per crossing."
+    }
+  ],
+  "notes": [
+    "1. NO. OF CROSS LACING TO SUIT THE REQUIREMENTS: CROSS LACINGS BE PROVIDED FOR THE WIDTH OF ROAD PLUS ONE EACH NEAR THE SUPPORT.",
+    "2. STRUCTURES ON EITHER SIDE OF THE ROAD TO BE EARTHED.",
+    "3. CROSSING ANGLE SHOULD NOT BE LESS THAN 60 DEG.",
+    "4. ITEMS NOT MENTIONED, BUT SHOWN IN THE DRAWINGS ARE AS PER DRG. NO. [REF. PARTLY ILLEGIBLE].",
+    "5. MINIMUM CLEARANCE FROM THE LOWEST LEVEL OF THE CRADLE GUARD TO THE HIGHEST LEVEL OF THE ROAD SHOULD BE AS PER I.E. RULE.",
+    "6. THIS DRG. IS REPRODUCED FROM DRG. NO. RE/HT/59 DT. 25.8.78 WITH REVISIONS.",
+    "7. ALL DIMENSIONS ARE IN MM."
+  ]
+}

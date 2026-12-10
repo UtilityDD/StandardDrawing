@@ -1,0 +1,79 @@
+{
+  "page": 3,
+  "index_sl": "3",
+  "drg_no": "RE/LF/6",
+  "title": "M.S. EYE BOLTS (GALVD)",
+  "index_title": "M.S. Eye-Bolt",
+  "scale": "N.T.S.",
+  "units": "inch",
+  "date": "31.5.90",
+  "reproduced_from": "RE/LF/6 DT. 6.4.72 WITH REVISIONS",
+  "source_jpg": "JPEG/Microsoft Word - drawing._005.jpg",
+  "svg_file": "SVG/003_RE-LF-6.svg",
+  "bom_type": "Derived",
+  "bom_items": [
+    {
+      "mark_no": "Fig.1-I",
+      "item_name": "M.S. Eye Bolt (Item I)",
+      "specification": "D = 3/4\" dia, A = 3\", eye bore 1-1/4\" dia, with 2 hex nuts",
+      "material": "Galvanised Mild Steel",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/6",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.1-II",
+      "item_name": "M.S. Eye Bolt (Item II)",
+      "specification": "D = 3/4\" dia, A = 2-1/2\", eye bore 1-1/4\" dia, with 2 hex nuts",
+      "material": "Galvanised Mild Steel",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/6",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.1-III",
+      "item_name": "M.S. Eye Bolt (Item III)",
+      "specification": "D = 5/8\" dia, A = 3\", eye bore 1-1/4\" dia, with 2 hex nuts",
+      "material": "Galvanised Mild Steel",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/6",
+      "bom_source": "Derived from Drawing"
+    },
+    {
+      "mark_no": "Fig.2-1",
+      "item_name": "M.S. Double Ended Eye Bolt (Item 1)",
+      "specification": "D = 3/4\" dia, A = 2\", B = 3/4\", C = 1-1/2\", E = 1/2\" pin, F = 1-1/2\" clevis width, lock nut",
+      "material": "Galvanised Mild Steel",
+      "qty": "As reqd.",
+      "unit": "No.",
+      "ref_drg": "RE/LF/6",
+      "bom_source": "Derived from Drawing"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "id": "INC-003-1",
+      "category": "Title Typo & Missing Metadata",
+      "severity": "Low",
+      "summary": "Title prints '(GLAVD)' instead of '(GALVD)'; SCALE field is blank and general units note ('INCHES') is omitted.",
+      "printed": "M.S. EYE BOLTS (GLAVD); SCALE: [blank]",
+      "corrected": "M.S. EYE BOLTS (GALVD); SCALE: N.T.S.; ALL DIMENSIONS ARE IN INCHES.",
+      "action_in_svg": "Corrected title spelling, added N.T.S. scale and inches units note."
+    },
+    {
+      "id": "INC-003-2",
+      "category": "Dimension Notation Ambiguity",
+      "severity": "Medium",
+      "summary": "Eye inner hole labeled '1 1/4\" D' where 'D' collides with shank diameter symbol D in the dimension tables (should read '1 1/4\" DIA.'). Cross-check with RE/LF/11 confirms 1 1/4\" inner diameter.",
+      "printed": "1 1/4\" D",
+      "corrected": "1 1/4\" DIA. (31.75 mm) inner eye bore; ring wall thickness = D (3/4\" or 5/8\").",
+      "action_in_svg": "Relabeled bore explicitly as '1 1/4\" DIA.' and kept parametric eye ring wall = D."
+    }
+  ],
+  "notes": [
+    "Reproduced from Drg. No. RE/LF/6 dt. 6.4.72 with revisions."
+  ]
+}
